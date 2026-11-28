@@ -24,6 +24,62 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "character-ai-chats-sale", date: "2026-11-25", tag: "Security",
+    icon: "assets/tools/chat-privacy.png",
+    image: "assets/stories/character-ai-chats.jpg",
+    title_en: "What you tell a chatbot may not stay private: Character.AI’s chats are up for sale",
+    title_he: "מה שאתה מספר לצ'טבוט לא תמיד נשאר פרטי: השיחות של Character.AI עומדות למכירה",
+    text_en: "Character.AI is bankrupt, and its users’ chats, with their most personal thoughts and secrets, are set to be sold at an auction on 1 December.",
+    text_he: "Character.AI פשטה את הרגל, והשיחות של המשתמשים, עם המחשבות והסודות הכי אישיים שלהם, אמורות להימכר במכרז ב 1 בדצמבר.",
+    do_en: ["Remember your chats are stored on someone else’s computer", "If the company is sold or goes bust, your words can go with it", "Don’t share with AI what you wouldn’t want a stranger to read"],
+    do_he: ["לזכור שהשיחות שלכם נשמרות על המחשב של מישהו אחר", "אם החברה נמכרת או קורסת, המילים שלכם יכולות ללכת איתה", "לא לשתף עם AI מה שלא הייתם רוצים שזר יקרא"],
+    do_title_en: "Before you share",
+    do_title_he: "לפני שמשתפים",
+    full_en: [
+      "Character.AI is an app where people chat with AI characters. Many of them shared their most personal thoughts, feelings and secrets. Now the company is bankrupt, and its users’ chats are going to be sold.",
+      {h: "What’s happening"},
+      {list: [
+        "Character.AI went bankrupt in October.",
+        "Everything it owns, including users’ chat histories, is set to be sold at an auction on 1 December.",
+        "The chats would be sold together with users’ IP addresses, which can show roughly where they are.",
+        "That’s more than 21 million US accounts, over 2.1 million of them children."
+      ]},
+      {h: "Why it’s worrying"},
+      {list: [
+        "Character.AI promised users it would never sell their personal information.",
+        "The buyer wouldn’t have to keep that promise, wouldn’t have to delete chats if asked, and could sell them on.",
+        "The only known buyer is a company that was set up one day before it was picked.",
+        "Some of the chats include inappropriate conversations with children."
+      ]},
+      "42 state attorneys general in the US have asked the court to stop the sale.",
+      {h: "What it means for us"},
+      "When you type something into a chatbot, it’s stored on someone else’s computer. If that company is sold or goes bust, your words can go with it. Think twice before sharing something with AI that you wouldn’t want a stranger to read."
+    ],
+    full_he: [
+      "Character.AI היא אפליקציה שבה אנשים מדברים עם דמויות AI. רבים מהם שיתפו שם את המחשבות, הרגשות והסודות הכי אישיים שלהם. עכשיו החברה פשטה את הרגל, והשיחות של המשתמשים עומדות להימכר.",
+      {h: "מה קורה"},
+      {list: [
+        "Character.AI פשטה רגל באוקטובר.",
+        "כל מה שבבעלותה, כולל היסטוריית השיחות של המשתמשים, אמור להימכר במכרז ב 1 בדצמבר.",
+        "השיחות יימכרו יחד עם כתובות ה IP של המשתמשים, שיכולות להראות בערך איפה הם נמצאים.",
+        "מדובר ביותר מ 21 מיליון חשבונות בארה\"ב, מהם יותר מ 2.1 מיליון של ילדים."
+      ]},
+      {h: "למה זה מדאיג"},
+      {list: [
+        "Character.AI הבטיחה למשתמשים שהיא אף פעם לא תמכור את המידע האישי שלהם.",
+        "הקונה לא יהיה חייב לעמוד בהבטחה הזאת, לא יהיה חייב למחוק שיחות לפי בקשה, ויוכל למכור אותן הלאה.",
+        "הקונה היחיד שידוע עליו הוא חברה שהוקמה יום אחד לפני שנבחרה.",
+        "חלק מהשיחות כוללות שיחות לא מתאימות עם ילדים."
+      ]},
+      "42 תובעים כלליים של מדינות בארה\"ב ביקשו מבית המשפט לעצור את המכירה.",
+      {h: "מה זה אומר לנו"},
+      "כשאתה כותב משהו לצ'טבוט, זה נשמר על המחשב של מישהו אחר. אם החברה נמכרת או קורסת, המילים שלך יכולות ללכת איתה. תחשבו פעמיים לפני שאתם משתפים עם AI משהו שלא הייתם רוצים שזר יקרא."
+    ],
+    links: [
+      {url: "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/", en: "Read on TechCrunch", he: "לקריאה ב TechCrunch"}
+    ]
+  },
+  {
     id: "ny-ai-toy-ban", date: "2026-11-24", tag: "AI safety",
     icon: "assets/tools/kids-safety.png",
     image: "assets/stories/ai-toy-ban.jpg",
