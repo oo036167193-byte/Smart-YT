@@ -24,6 +24,61 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "nhs-edith-ai-screening", date: "2026-11-23", tag: "Health",
+    icon: "assets/tools/medical.png",
+    image: "assets/stories/nhs-ai-screening.jpg",
+    title_en: "Can AI help catch cancer earlier? The NHS is testing it on 700,000 women",
+    title_he: "האם AI יכול לעזור לגלות סרטן מוקדם יותר? ה NHS בודק את זה על 700,000 נשים",
+    text_en: "The first women in Cambridgeshire joined EDITH, the NHS’s biggest ever AI screening trial, with nearly 700,000 women at about 30 centres across the UK.",
+    text_he: "הנשים הראשונות בקיימברידג'שייר הצטרפו ל EDITH, ניסוי ה AI הגדול ביותר של ה NHS בבדיקות סקר, עם כמעט 700,000 נשים בכ 30 מרכזים בכל בריטניה.",
+    do_en: ["AI does not decide on its own, a doctor always checks", "The screening appointment itself doesn’t change", "Women can choose not to take part"],
+    do_he: ["ה AI לא מחליט לבד, רופא תמיד בודק", "הבדיקה עצמה לא משתנה", "נשים יכולות לבחור לא להשתתף"],
+    do_title_en: "Important",
+    do_title_he: "חשוב לדעת",
+    full_en: [
+      "Every year in the UK, about 2.1 million women go for a routine cancer screening. Each X-ray is usually checked by two specialists, and there aren’t enough of them. Now the NHS wants to see if AI can help.",
+      "On 23 November, the first women in Cambridgeshire joined EDITH, the NHS’s biggest ever AI screening trial. It will include nearly 700,000 women at about 30 screening centres across the UK.",
+      {h: "The trial tests two ways AI can help"},
+      {list: [
+        "A second pair of eyes: after the doctor checks the X-ray, the AI looks for anything the doctor might have missed.",
+        "First look: the AI checks the X-rays first and flags which ones need a closer look."
+      ]},
+      {h: "Important"},
+      {list: [
+        "AI does not decide on its own. Every X-ray is still checked by at least one doctor, and doctors make the final decision.",
+        "The screening appointment itself doesn’t change. The AI only looks at the images afterwards.",
+        "Women can choose not to take part."
+      ]},
+      {h: "Why there’s hope"},
+      "A large study in Sweden with over 105,000 women found that AI-assisted screening found more cancers and cut the doctors’ workload by almost half.",
+      {h: "What it means for us"},
+      "This is AI at its best. Not replacing doctors, but helping them catch more, sooner."
+    ],
+    full_he: [
+      "בכל שנה בבריטניה, כ 2.1 מיליון נשים עוברות בדיקת סקר שגרתית לגילוי סרטן. כל צילום רנטגן נבדק בדרך כלל על ידי שני מומחים, ואין מספיק כאלה. עכשיו ה NHS רוצה לבדוק אם AI יכול לעזור.",
+      "ב 23 בנובמבר הצטרפו הנשים הראשונות בקיימברידג'שייר ל EDITH, ניסוי ה AI הגדול ביותר של ה NHS בבדיקות סקר. הוא יכלול כמעט 700,000 נשים בכ 30 מרכזי בדיקה בכל בריטניה.",
+      {h: "הניסוי בודק שתי דרכים שבהן AI יכול לעזור"},
+      {list: [
+        "זוג עיניים נוסף: אחרי שהרופא בודק את הצילום, ה AI מחפש משהו שהרופא אולי פספס.",
+        "מבט ראשון: ה AI בודק את הצילומים קודם, ומסמן אילו צריכים בדיקה מעמיקה יותר."
+      ]},
+      {h: "חשוב לדעת"},
+      {list: [
+        "ה AI לא מחליט לבד. כל צילום עדיין נבדק על ידי לפחות רופא אחד, והרופאים מקבלים את ההחלטה הסופית.",
+        "הבדיקה עצמה לא משתנה. ה AI מסתכל רק על הצילומים אחר כך.",
+        "נשים יכולות לבחור לא להשתתף."
+      ]},
+      {h: "למה יש תקווה"},
+      "מחקר גדול בשוודיה, עם יותר מ 105,000 נשים, מצא שבדיקה בעזרת AI גילתה יותר מקרי סרטן, והפחיתה את העבודה של הרופאים כמעט בחצי.",
+      {h: "מה זה אומר לנו"},
+      "זה AI במיטבו. לא מחליף רופאים, אלא עוזר להם לגלות יותר, ומוקדם יותר."
+    ],
+    links: [
+      {url: "https://www.england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/", en: "Read on NHS England", he: "לקריאה ב NHS England"},
+      {url: "https://warwick.ac.uk/edith", en: "About the EDITH trial", he: "על ניסוי EDITH"}
+    ]
+  },
+  {
     id: "uk-banks-block-ai-agents", date: "2026-11-09", tag: "AI agents",
     icon: "assets/tools/bank-block.png",
     image: "assets/stories/uk-banks-ai-agents.jpg",
