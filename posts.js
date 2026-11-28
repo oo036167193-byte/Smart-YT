@@ -28,7 +28,7 @@ var POSTS = [
     icon: "assets/tools/bank-block.png",
     image: "assets/stories/uk-banks-ai-agents.jpg",
     title_en: "Your bank doesn’t trust AI agents. HSBC, Barclays, Lloyds, NatWest and Nationwide are locking them out",
-    title_he: "הבנק שלך לא סומך על סוכני AI. HSBC, ברקליס, לוידס, נטווסט ונשיונוויד נועלים להם את הדלת",
+    title_he: "הבנק שלך לא סומך על סוכני AI. HSBC, Barclays, Lloyds, NatWest ו Nationwide נועלים להם את הדלת",
     text_en: "AI agents can now shop, pay bills and move money for you. Britain’s biggest banks are saying: not in our accounts.",
     text_he: "סוכני AI יכולים היום לקנות, לשלם חשבונות ולהעביר כסף בשבילך. הבנקים הגדולים בבריטניה אומרים: לא בחשבונות שלנו.",
     do_en: ["AI that helps you understand your money is coming fast", "AI that moves your money will take longer", "Never give an AI tool your bank password"],
@@ -56,11 +56,11 @@ var POSTS = [
     ],
     full_he: [
       "סוכני AI יכולים היום לקנות, לשלם חשבונות ולהעביר כסף בשבילך. הבנקים הגדולים בבריטניה אומרים: לא בחשבונות שלנו.",
-      "לפי ה Telegraph, HSBC, ברקליס, לוידס, נטווסט ונשיונוויד פעלו כדי לחסום סוכני AI מחשבונות של לקוחות. חלקם אסרו על סוכנים לבצע תשלומים בלי שהלקוח מעורב ישירות.",
+      "לפי ה Telegraph, HSBC, Barclays, Lloyds, NatWest ו Nationwide פעלו כדי לחסום סוכני AI מחשבונות של לקוחות. חלקם אסרו על סוכנים לבצע תשלומים בלי שהלקוח מעורב ישירות.",
       {h: "למה?"},
       {list: [
         "מי משלם אם משהו משתבש? אם בוט AI עושה טעות עם הכסף שלך, עדיין אין תשובה ברורה מי אחראי.",
-        "כסף שזז מהר מדי: מקינזי מזהירה שייעוץ של AI יכול להוציא עד 700 מיליארד ליש\"ט מחשבונות עם ריבית נמוכה. אם אלפי סוכנים מעבירים כסף באותו רגע, בנק יכול להפסיד הרבה מהר מאוד."
+        "כסף שזז מהר מדי: McKinsey מזהירה שייעוץ של AI יכול להוציא עד 700 מיליארד ליש\"ט מחשבונות עם ריבית נמוכה. אם אלפי סוכנים מעבירים כסף באותו רגע, בנק יכול להפסיד הרבה מהר מאוד."
       ]},
       {h: "חשוב לדעת"},
       {list: [
