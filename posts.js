@@ -24,6 +24,60 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "ai-adverts-trust", date: "2026-11-26", tag: "Marketing",
+    icon: "assets/tools/ad-image.png",
+    image: "assets/stories/ai-adverts-trust.jpg",
+    title_en: "Made your advert with AI? Your customers might trust you less",
+    title_he: "עשיתם את המודעה עם AI? ייתכן שהלקוחות סומכים עליכם פחות",
+    text_en: "AI can make a beautiful product picture in seconds, for free. But new research shows customers are noticing, and they don’t like it.",
+    text_he: "AI יכול ליצור תמונת מוצר יפה בשניות, בחינם. אבל מחקר חדש מראה שהלקוחות שמים לב, וזה לא מוצא חן בעיניהם.",
+    do_en: ["Use AI behind the scenes: emails, planning, text, ideas", "Use real photos for what you sell", "Never let a picture mislead about how the product really looks"],
+    do_he: ["AI לעבודה מאחורי הקלעים: מיילים, תכנון, טקסטים, רעיונות", "תמונות אמיתיות למה שאתם מוכרים", "תמונה אף פעם לא צריכה להטעות לגבי איך המוצר באמת נראה"],
+    do_title_en: "The simple rule",
+    do_title_he: "הכלל הפשוט",
+    full_en: [
+      "AI can make a beautiful product picture in seconds, for free. So many small businesses stopped paying for photos. But new research shows customers are noticing, and they don’t like it.",
+      {h: "What the surveys found"},
+      {list: [
+        "1 in 5 British shoppers say they would not trust a product picture made by AI.",
+        "55% trust an online shop less when the product photos look AI made or heavily edited.",
+        "31% trust a brand less when they can see its marketing was made by AI."
+      ]},
+      "In Manchester, market traders even had to defend their AI posters after customers called for a boycott online.",
+      {h: "Good to know"},
+      "In the UK, you don’t have to say that you used AI in an advert. But the advert must not mislead people about what the product really looks like, however the picture was made.",
+      {h: "The simple rule"},
+      {list: [
+        "Use AI for the work behind the scenes: emails, planning, writing text, ideas.",
+        "Use real photos for what you sell: a product photo is a promise to the customer. If it looks fake, they start to wonder what else isn’t real."
+      ]},
+      {h: "What it means for us"},
+      "AI saves time and money. But when it comes to showing your product, the real thing still wins."
+    ],
+    full_he: [
+      "AI יכול ליצור תמונת מוצר יפה בשניות, בחינם. לכן הרבה עסקים קטנים הפסיקו לשלם על צילום. אבל מחקר חדש מראה שהלקוחות שמים לב, וזה לא מוצא חן בעיניהם.",
+      {h: "מה הסקרים מצאו"},
+      {list: [
+        "אחד מכל חמישה קונים בבריטניה אומר שהוא לא היה סומך על תמונת מוצר שנעשתה ב AI.",
+        "55% סומכים פחות על חנות אונליין כשתמונות המוצרים נראות כמו AI או ערוכות מאוד.",
+        "31% סומכים פחות על מותג כשרואים שהשיווק שלו נעשה ב AI."
+      ]},
+      "במנצ'סטר, סוחרים בשוק אפילו נאלצו להגן על הפוסטרים שעשו ב AI, אחרי שלקוחות קראו להחרים אותם ברשת.",
+      {h: "חשוב לדעת"},
+      "בבריטניה לא חייבים לציין שהשתמשתם ב AI בפרסומת. אבל הפרסומת לא יכולה להטעות לגבי איך המוצר באמת נראה, לא משנה איך התמונה נעשתה.",
+      {h: "הכלל הפשוט"},
+      {list: [
+        "AI לעבודה מאחורי הקלעים: מיילים, תכנון, כתיבת טקסטים, רעיונות.",
+        "תמונות אמיתיות למה שאתם מוכרים: תמונת מוצר היא הבטחה ללקוח. אם היא נראית מזויפת, הוא מתחיל לתהות מה עוד לא אמיתי."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "AI חוסך זמן וכסף. אבל כשמדובר בלהראות את המוצר שלכם, הדבר האמיתי עדיין מנצח."
+    ],
+    links: [
+      {url: "https://retailtimes.co.uk/shoppers-turn-against-ai-adverts-as-small-firms-count-the-cost/", en: "Read on Retail Times", he: "לקריאה ב Retail Times"}
+    ]
+  },
+  {
     id: "nhs-edith-ai-screening", date: "2026-11-23", tag: "Health",
     icon: "assets/tools/medical.png",
     image: "assets/stories/nhs-ai-screening.jpg",
