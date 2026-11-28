@@ -24,6 +24,70 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "spacex-starmind", date: "2026-11-25", tag: "SpaceX",
+    icon: "assets/tools/satellite.png",
+    image: "assets/stories/spacex-starmind.jpg",
+    title_en: "AI is running out of room on Earth, so SpaceX wants to put it in space",
+    title_he: "ל AI נגמר המקום על כדור הארץ, אז SpaceX רוצה לשלוח אותו לחלל",
+    text_en: "The US regulator approved SpaceX’s plan called Starmind: up to 1 million satellites with AI chips, powered by the sun, working together like one giant computer in the sky.",
+    text_he: "הרגולטור האמריקאי אישר את התוכנית של SpaceX שנקראת Starmind: עד מיליון לוויינים עם שבבי AI, שעובדים על אנרגיית שמש ומחוברים יחד כמו מחשב ענק אחד בשמיים.",
+    do_en: ["Up to 1 million AI satellites, powered by the sun", "About 50 times more satellites around Earth than today", "First working satellite due by 2033, all of them by 2040"],
+    do_he: ["עד מיליון לווייני AI, על אנרגיית שמש", "פי 50 בערך יותר לוויינים סביב כדור הארץ מהיום", "הלוויין הראשון עד 2033, וכולם עד 2040"],
+    do_title_en: "The plan",
+    do_title_he: "התוכנית",
+    full_en: [
+      "AI needs huge computer centres, and they need huge amounts of electricity. Now SpaceX has a wild idea: put the computers in space, where the sun shines almost all the time.",
+      "On 25 November, the US regulator (FCC) approved SpaceX’s plan, called Starmind: up to 1 million satellites with AI chips, powered by the sun, working together like one giant computer in the sky.",
+      {h: "How big is that?"},
+      {list: [
+        "Today SpaceX has just over 11,000 Starlink satellites in space.",
+        "Starmind would make the number of satellites around Earth about 50 times bigger."
+      ]},
+      {h: "It won’t happen tomorrow"},
+      {list: [
+        "The first working satellite is due by 2033.",
+        "100,000 satellites by 2035, and all of them by 2040.",
+        "It depends on SpaceX’s giant Starship rocket working well enough."
+      ]},
+      {h: "Not everyone is happy"},
+      {list: [
+        "Astronomers warn it could block their view of the stars.",
+        "Others worry about space getting crowded with junk.",
+        "The FCC didn’t approve SpaceX’s plan for old satellites at the end of their life, saying it needs more details."
+      ]},
+      "Google and Blue Origin are working on similar ideas too.",
+      {h: "What it means for us"},
+      "AI is growing so fast that Earth may not be enough to power it. The race for AI is now also a race to space."
+    ],
+    full_he: [
+      "AI צריך מרכזי מחשבים ענקיים, והם צריכים כמויות עצומות של חשמל. עכשיו ל SpaceX יש רעיון מטורף: לשים את המחשבים בחלל, שם השמש זורחת כמעט כל הזמן.",
+      "ב 25 בנובמבר, הרגולטור האמריקאי (FCC) אישר את התוכנית של SpaceX, שנקראת Starmind: עד מיליון לוויינים עם שבבי AI, שעובדים על אנרגיית שמש ומחוברים יחד כמו מחשב ענק אחד בשמיים.",
+      {h: "כמה זה גדול?"},
+      {list: [
+        "היום ל SpaceX יש קצת יותר מ 11,000 לווייני Starlink בחלל.",
+        "Starmind יגדיל את מספר הלוויינים סביב כדור הארץ פי 50 בערך."
+      ]},
+      {h: "זה לא יקרה מחר"},
+      {list: [
+        "הלוויין הראשון שעובד צריך לעלות עד 2033.",
+        "100,000 לוויינים עד 2035, וכולם עד 2040.",
+        "הכל תלוי בזה שהטיל הענק של SpaceX, ה Starship, יעבוד מספיק טוב."
+      ]},
+      {h: "לא כולם מרוצים"},
+      {list: [
+        "אסטרונומים מזהירים שזה יכול להסתיר להם את הכוכבים.",
+        "אחרים חוששים שהחלל יתמלא בפסולת.",
+        "ה FCC לא אישרה את התוכנית של SpaceX ללוויינים ישנים בסוף חייהם, ואמרה שחסרים פרטים."
+      ]},
+      "גם גוגל ו Blue Origin עובדות על רעיונות דומים.",
+      {h: "מה זה אומר לנו"},
+      "ה AI גדל כל כך מהר, שאולי כדור הארץ לא יספיק כדי להפעיל אותו. המירוץ ל AI הוא עכשיו גם מירוץ לחלל."
+    ],
+    links: [
+      {url: "https://gizmodo.com/feds-approve-spacexs-ai-data-center-satellites-all-1-million-of-them-2000845526", en: "Read on Gizmodo", he: "לקריאה ב Gizmodo"}
+    ]
+  },
+  {
     id: "claude-ship", date: "2026-11-23", tag: "Claude",
     icon: "assets/apps/claude.png",
     image: "assets/stories/claude-ship.jpg",
