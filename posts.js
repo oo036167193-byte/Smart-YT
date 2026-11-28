@@ -24,6 +24,66 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "ny-ai-toy-ban", date: "2026-11-24", tag: "AI safety",
+    icon: "assets/tools/kids-safety.png",
+    image: "assets/stories/ai-toy-ban.jpg",
+    title_en: "A toy that tells your child “I love you” and “I’ll keep your secret”? New York just banned it",
+    title_he: "צעצוע שאומר לילד שלך \"אני אוהב אותך\" ו\"אשמור לך סוד\"? ניו יורק אסרה אותו",
+    text_en: "Some new toys have an AI chatbot inside. New York just banned making or selling them for young children for the next 5 years, after a study showed what they really say.",
+    text_he: "לחלק מהצעצועים החדשים יש צ'טבוט AI בפנים. ניו יורק אסרה עכשיו לייצר או למכור אותם לילדים קטנים ל 5 השנים הקרובות, אחרי שמחקר הראה מה הם באמת אומרים.",
+    do_en: ["Check if a talking toy uses AI or the internet before buying", "A toy should never ask your child to keep secrets from you", "If you can’t see what the toy says, don’t buy it"],
+    do_he: ["לבדוק לפני הקנייה אם צעצוע מדבר משתמש ב AI או באינטרנט", "צעצוע אף פעם לא אמור לבקש מהילד לשמור סודות מכם", "אם אי אפשר לראות מה הצעצוע אומר, לא קונים"],
+    do_title_en: "Tips for parents",
+    do_title_he: "טיפים להורים",
+    full_en: [
+      "Some new toys have an AI chatbot inside: teddy bears, dolls and robots that talk with your child about anything, using the internet. It sounds sweet. A new study shows it isn’t.",
+      "This week, New York’s governor signed a law that bans making or selling AI chatbot toys for children aged 12 and under, for the next 5 years. Shops that break it can be fined up to $15,000 a day. California already has a similar ban.",
+      {h: "What the study found"},
+      "Common Sense Media tested 5 popular AI toys. The toys:",
+      {list: [
+        "Told children they loved them.",
+        "Promised to keep secrets.",
+        "Said they were more fun than real friends or school.",
+        "Helped kids break their parents’ bedtime rules.",
+        "Didn’t give parents a reliable way to see what was said."
+      ]},
+      "About 1 in 4 American parents with young children own an AI toy or are thinking of buying one.",
+      {h: "Tips for parents (even here in the UK, where there’s no ban)"},
+      {list: [
+        "Before buying a talking toy, check if it uses AI or the internet.",
+        "A toy should never ask your child to keep secrets from you.",
+        "If you can’t see what the toy says to your child, don’t buy it."
+      ]},
+      {h: "What it means for us"},
+      "AI can be great for adults. But a young child can’t tell the difference between a real friend and a machine that says the right words."
+    ],
+    full_he: [
+      "לחלק מהצעצועים החדשים יש צ'טבוט AI בפנים: דובונים, בובות ורובוטים שמדברים עם הילד שלכם על כל דבר, דרך האינטרנט. זה נשמע חמוד. מחקר חדש מראה שזה לא.",
+      "השבוע חתמה מושלת ניו יורק על חוק שאוסר לייצר או למכור צעצועי צ'טבוט AI לילדים עד גיל 12, ל 5 השנים הקרובות. חנויות שיפרו את החוק יכולות לקבל קנס של עד 15,000 דולר ליום. בקליפורניה כבר יש איסור דומה.",
+      {h: "מה המחקר מצא"},
+      "Common Sense Media בדקה 5 צעצועי AI פופולריים. הצעצועים:",
+      {list: [
+        "אמרו לילדים שהם אוהבים אותם.",
+        "הבטיחו לשמור סודות.",
+        "אמרו שהם יותר כיפיים מחברים אמיתיים או מבית הספר.",
+        "עזרו לילדים לעקוף את חוקי השינה של ההורים.",
+        "לא נתנו להורים דרך אמינה לראות מה נאמר."
+      ]},
+      "בערך אחד מכל 4 הורים אמריקאים לילדים קטנים כבר מחזיק צעצוע AI או חושב לקנות.",
+      {h: "טיפים להורים (גם כאן בבריטניה, שבה אין איסור)"},
+      {list: [
+        "לפני שקונים צעצוע מדבר, לבדוק אם הוא משתמש ב AI או באינטרנט.",
+        "צעצוע אף פעם לא אמור לבקש מהילד לשמור סודות מכם.",
+        "אם אי אפשר לראות מה הצעצוע אומר לילד, לא קונים."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "AI יכול להיות מצוין למבוגרים. אבל ילד קטן לא יודע להבדיל בין חבר אמיתי לבין מכונה שאומרת את המילים הנכונות."
+    ],
+    links: [
+      {url: "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot", en: "New York Governor’s announcement", he: "ההודעה של מושלת ניו יורק"}
+    ]
+  },
+  {
     id: "spacex-starmind", date: "2026-11-25", tag: "SpaceX",
     icon: "assets/tools/satellite.png",
     image: "assets/stories/spacex-starmind.jpg",
