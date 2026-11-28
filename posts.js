@@ -24,6 +24,60 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "uk-banks-block-ai-agents", date: "2026-11-09", tag: "AI agents",
+    icon: "assets/tools/bank-block.png",
+    image: "assets/stories/uk-banks-ai-agents.jpg",
+    title_en: "Your bank doesn’t trust AI agents. HSBC, Barclays, Lloyds, NatWest and Nationwide are locking them out",
+    title_he: "הבנק שלך לא סומך על סוכני AI. HSBC, ברקליס, לוידס, נטווסט ונשיונוויד נועלים להם את הדלת",
+    text_en: "AI agents can now shop, pay bills and move money for you. Britain’s biggest banks are saying: not in our accounts.",
+    text_he: "סוכני AI יכולים היום לקנות, לשלם חשבונות ולהעביר כסף בשבילך. הבנקים הגדולים בבריטניה אומרים: לא בחשבונות שלנו.",
+    do_en: ["AI that helps you understand your money is coming fast", "AI that moves your money will take longer", "Never give an AI tool your bank password"],
+    do_he: ["AI שעוזר להבין את הכסף שלך מגיע מהר", "AI שמזיז את הכסף שלך ייקח יותר זמן", "אף פעם לא נותנים לכלי AI את הסיסמה לבנק"],
+    do_title_en: "What it means for you",
+    do_title_he: "מה זה אומר לך",
+    full_en: [
+      "AI agents can now shop, pay bills and move money for you. Britain’s biggest banks are saying: not in our accounts.",
+      "According to The Telegraph, HSBC, Barclays, Lloyds, NatWest and Nationwide have moved to block AI agents from customer accounts. Some have banned agents from making payments without the customer being directly involved.",
+      {h: "Why?"},
+      {list: [
+        "Who pays if it goes wrong? If an AI bot makes a mistake with your money, there’s no clear answer yet on who is responsible.",
+        "Money moving too fast: McKinsey warns that AI advice could move up to £700 billion out of low interest accounts. If thousands of agents move money at the same moment, a bank could lose a lot very fast."
+      ]},
+      {h: "Good to know"},
+      {list: [
+        "It’s a precaution. There’s no sign yet of AI agents getting into UK accounts.",
+        "Big US banks like JP Morgan and Bank of America did the same.",
+        "In the UK, most payments already need your face or fingerprint in the bank app, which slows agents down.",
+        "AI tools that only read your account, like Claude’s Personal Finance, are a different story from tools that act.",
+        "The FCA is working on rules for AI agents in finance."
+      ]},
+      {h: "What it means for us"},
+      "AI that helps you understand your money is coming fast. AI that moves your money will take longer. And never give an AI tool your bank password."
+    ],
+    full_he: [
+      "סוכני AI יכולים היום לקנות, לשלם חשבונות ולהעביר כסף בשבילך. הבנקים הגדולים בבריטניה אומרים: לא בחשבונות שלנו.",
+      "לפי ה Telegraph, HSBC, ברקליס, לוידס, נטווסט ונשיונוויד פעלו כדי לחסום סוכני AI מחשבונות של לקוחות. חלקם אסרו על סוכנים לבצע תשלומים בלי שהלקוח מעורב ישירות.",
+      {h: "למה?"},
+      {list: [
+        "מי משלם אם משהו משתבש? אם בוט AI עושה טעות עם הכסף שלך, עדיין אין תשובה ברורה מי אחראי.",
+        "כסף שזז מהר מדי: מקינזי מזהירה שייעוץ של AI יכול להוציא עד 700 מיליארד ליש\"ט מחשבונות עם ריבית נמוכה. אם אלפי סוכנים מעבירים כסף באותו רגע, בנק יכול להפסיד הרבה מהר מאוד."
+      ]},
+      {h: "חשוב לדעת"},
+      {list: [
+        "זה צעד זהירות. אין עדיין סימן שסוכני AI נכנסו לחשבונות בבריטניה.",
+        "בנקים גדולים בארה\"ב, כמו JP Morgan ו Bank of America, עשו אותו דבר.",
+        "בבריטניה רוב התשלומים כבר דורשים פנים או טביעת אצבע באפליקציית הבנק, וזה מאט את הסוכנים.",
+        "כלי AI שרק קוראים את החשבון, כמו Personal Finance של קלוד, הם סיפור אחר מכלים שעושים פעולות.",
+        "ה FCA עובדת על כללים לסוכני AI בעולם הפיננסי."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "AI שעוזר להבין את הכסף שלך מגיע מהר. AI שמזיז את הכסף שלך ייקח יותר זמן. ואף פעם לא נותנים לכלי AI את הסיסמה לבנק."
+    ],
+    links: [
+      {url: "https://www.resultsense.com/news/2026-11-09-uk-banks-block-ai-agents-customer-accounts/", en: "Read on Resultsense", he: "לקריאה ב Resultsense"}
+    ]
+  },
+  {
     id: "find-skills", date: "2026-11-28", tag: "AI agents",
     icon: "assets/tools/skills-search.png",
     image: "assets/stories/find-skills.jpg",
