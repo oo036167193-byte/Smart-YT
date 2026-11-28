@@ -24,6 +24,64 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "find-skills", date: "2026-11-28", tag: "AI agents",
+    icon: "assets/tools/skills-search.png",
+    image: "assets/stories/find-skills.jpg",
+    title_en: "The most installed AI skill in the world finds other skills for you. But be careful",
+    title_he: "סקיל ה AI המותקן ביותר בעולם מוצא בשבילך סקילים אחרים. אבל תיזהרו",
+    text_en: "find-skills is a free skill from Vercel Labs and number one on skills.sh. You tell it what you want to do, and it finds the right skill for your AI agent.",
+    text_he: "find-skills הוא סקיל חינמי של Vercel Labs, ובמקום הראשון ב skills.sh. אומרים לו מה רוצים לעשות, והוא מוצא את הסקיל המתאים לסוכן ה AI שלכם.",
+    do_en: ["Check the safety checks on the skill’s page", "Read the skill file. If you don’t understand why it asks for something, don’t install it", "Install for one project first, not your whole computer"],
+    do_he: ["לבדוק את בדיקות האבטחה בעמוד של הסקיל", "לקרוא את קובץ הסקיל. אם לא מבינים למה הוא מבקש משהו, לא מתקינים", "להתקין קודם לפרויקט אחד, לא לכל המחשב"],
+    do_title_en: "Before you say yes",
+    do_title_he: "לפני שאומרים כן",
+    full_en: [
+      "A “skill” is a set of instructions that teaches an AI agent, like Claude Code, how to do a job. There are now over a million of them online. The hard part is finding the right one.",
+      "That’s what find-skills does. It’s a free skill from Vercel Labs, and it’s number one on skills.sh with over 4 million installs. You tell it what you want to do, and it:",
+      {list: [
+        "Searches skills.sh for a matching skill.",
+        "Prefers skills with more installs and from known companies.",
+        "Shows you a few options: what each one does, how many installs, and who made it.",
+        "Installs one only if you say yes."
+      ]},
+      "It works with Claude Code, Codex, Cursor and many other AI tools.",
+      {h: "But here’s the catch"},
+      "The skills.sh list is ranked by how many people installed a skill, not by how good or safe it is. Anyone can publish a skill.",
+      {h: "Before you say yes, check"},
+      {list: [
+        "The safety checks on the skill’s page on skills.sh.",
+        "The skill file itself. It’s plain text. If you don’t understand why it asks for something, don’t install it.",
+        "Install for one project first, not for your whole computer."
+      ]},
+      {h: "What it means for us"},
+      "Tools like this save a lot of time. But you’re still the one who decides what goes into your computer."
+    ],
+    full_he: [
+      "\"סקיל\" הוא סט הוראות שמלמד סוכן AI, כמו Claude Code, איך לעשות עבודה מסוימת. יש היום יותר ממיליון כאלה ברשת. החלק הקשה הוא למצוא את הנכון.",
+      "זה בדיוק מה ש find-skills עושה. זה סקיל חינמי של Vercel Labs, והוא במקום הראשון ב skills.sh עם יותר מ 4 מיליון התקנות. אומרים לו מה רוצים לעשות, והוא:",
+      {list: [
+        "מחפש ב skills.sh סקיל שמתאים.",
+        "מעדיף סקילים עם יותר התקנות ומחברות מוכרות.",
+        "מציג כמה אפשרויות: מה כל אחד עושה, כמה התקנות, ומי יצר אותו.",
+        "מתקין רק אם אתם אומרים כן."
+      ]},
+      "הוא עובד עם Claude Code, Codex, Cursor והרבה כלי AI אחרים.",
+      {h: "אבל יש מלכודת"},
+      "הרשימה של skills.sh מדורגת לפי כמה אנשים התקינו סקיל, לא לפי כמה הוא טוב או בטוח. כל אחד יכול לפרסם סקיל.",
+      {h: "לפני שאומרים כן, תבדקו"},
+      {list: [
+        "בדיקות האבטחה בעמוד של הסקיל ב skills.sh.",
+        "את קובץ הסקיל עצמו. זה טקסט רגיל. אם אתם לא מבינים למה הוא מבקש משהו, אל תתקינו.",
+        "להתקין קודם לפרויקט אחד, לא לכל המחשב."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "כלים כאלה חוסכים הרבה זמן. אבל אתם עדיין אלה שמחליטים מה נכנס למחשב שלכם."
+    ],
+    links: [
+      {url: "https://skills.sh/", en: "skills.sh", he: "skills.sh"}
+    ]
+  },
+  {
     id: "character-ai-chats-sale", date: "2026-11-25", tag: "Security",
     icon: "assets/tools/chat-privacy.png",
     image: "assets/stories/character-ai-chats.jpg",
