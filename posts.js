@@ -368,8 +368,8 @@ var POSTS = [
     title_he: "ל AI נגמר המקום על כדור הארץ, אז SpaceX רוצה לשלוח אותו לחלל",
     text_en: "The US regulator approved SpaceX’s plan called Starmind: up to 1 million satellites with AI chips, powered by the sun, working together like one giant computer in the sky.",
     text_he: "הרגולטור האמריקאי אישר את התוכנית של SpaceX שנקראת Starmind: עד מיליון לוויינים עם שבבי AI, שעובדים על אנרגיית שמש ומחוברים יחד כמו מחשב ענק אחד בשמיים.",
-    do_en: ["Up to 1 million AI satellites, powered by the sun", "About 50 times more satellites around Earth than today", "First working satellite due by 2033, all of them by 2040"],
-    do_he: ["עד מיליון לווייני AI, על אנרגיית שמש", "פי 50 בערך יותר לוויינים סביב כדור הארץ מהיום", "הלוויין הראשון עד 2033, וכולם עד 2040"],
+    do_en: ["Up to 1 million AI satellites, powered by the sun", "Today there are only about 17,000 satellites in space in total", "SpaceX must start by November 2033, all by 2040"],
+    do_he: ["עד מיליון לווייני AI, על אנרגיית שמש", "היום יש בחלל רק כ 17,000 לוויינים בסך הכל", "SpaceX צריכה להתחיל עד נובמבר 2033, וכולם עד 2040"],
     do_title_en: "The plan",
     do_title_he: "התוכנית",
     full_en: [
@@ -377,16 +377,24 @@ var POSTS = [
       "On 25 November, the US regulator (FCC) approved SpaceX’s plan, called Starmind: up to 1 million satellites with AI chips, powered by the sun, working together like one giant computer in the sky.",
       {h: "How big is that?"},
       {list: [
-        "Today SpaceX has just over 11,000 Starlink satellites in space.",
-        "Starmind would make the number of satellites around Earth about 50 times bigger."
+        "Today there are only about 17,000 satellites in space in total.",
+        "SpaceX’s own Starlink network has just over 11,000 of them.",
+        "1 million would be a huge jump."
       ]},
       {h: "It won’t happen tomorrow"},
       {list: [
-        "The first working satellite is due by 2033.",
-        "100,000 satellites by 2035, and all of them by 2040.",
-        "It depends on SpaceX’s giant Starship rocket working well enough."
+        "SpaceX must start by November 2033.",
+        "100,000 satellites by 2035, half by 2038, and all of them by 2040.",
+        "It depends on SpaceX’s giant Starship rocket working well and cheaply."
+      ]},
+      {h: "Will they really launch 1 million?"},
+      {list: [
+        "Not sure. Companies often ask for more than they plan to launch, to keep their options open.",
+        "For Starlink, SpaceX asked for 42,000 satellites and has about 11,000 so far.",
+        "Amazon, a rival, said it could take hundreds of years."
       ]},
       {h: "Not everyone is happy"},
+      {img: "assets/stories/starlink-satellites.jpg", alt: "Satellite trails across the night sky"},
       {list: [
         "Astronomers warn it could block their view of the stars.",
         "Others worry about space getting crowded with junk.",
@@ -401,16 +409,24 @@ var POSTS = [
       "ב 25 בנובמבר, הרגולטור האמריקאי (FCC) אישר את התוכנית של SpaceX, שנקראת Starmind: עד מיליון לוויינים עם שבבי AI, שעובדים על אנרגיית שמש ומחוברים יחד כמו מחשב ענק אחד בשמיים.",
       {h: "כמה זה גדול?"},
       {list: [
-        "היום ל SpaceX יש קצת יותר מ 11,000 לווייני Starlink בחלל.",
-        "Starmind יגדיל את מספר הלוויינים סביב כדור הארץ פי 50 בערך."
+        "היום יש בחלל רק כ 17,000 לוויינים בסך הכל.",
+        "לרשת Starlink של SpaceX עצמה יש קצת יותר מ 11,000 מהם.",
+        "מיליון זו קפיצה ענקית."
       ]},
       {h: "זה לא יקרה מחר"},
       {list: [
-        "הלוויין הראשון שעובד צריך לעלות עד 2033.",
-        "100,000 לוויינים עד 2035, וכולם עד 2040.",
-        "הכל תלוי בזה שהטיל הענק של SpaceX, ה Starship, יעבוד מספיק טוב."
+        "SpaceX צריכה להתחיל עד נובמבר 2033.",
+        "100,000 לוויינים עד 2035, חצי עד 2038, וכולם עד 2040.",
+        "הכל תלוי בזה שהטיל הענק של SpaceX, ה Starship, יעבוד טוב ובזול."
+      ]},
+      {h: "האם באמת ישגרו מיליון?"},
+      {list: [
+        "לא בטוח. חברות מבקשות לפעמים יותר ממה שהן מתכננות, כדי להשאיר לעצמן גמישות.",
+        "ל Starlink, SpaceX ביקשה 42,000 לוויינים, ועד היום יש לה כ 11,000.",
+        "אמזון, המתחרה, טענה שזה יכול לקחת מאות שנים."
       ]},
       {h: "לא כולם מרוצים"},
+      {img: "assets/stories/starlink-satellites.jpg", alt: "שובלים של לוויינים בשמי הלילה"},
       {list: [
         "אסטרונומים מזהירים שזה יכול להסתיר להם את הכוכבים.",
         "אחרים חוששים שהחלל יתמלא בפסולת.",
