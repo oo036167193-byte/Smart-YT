@@ -24,6 +24,65 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "cloudflare-search-for-agents", date: "2026-11-25", tag: "AI agents",
+    icon: "assets/tools/agent-search.png",
+    image: "assets/stories/cloudflare-search-agents.jpg",
+    title_en: "AI agents are already shopping for your customers. Can they find you?",
+    title_he: "סוכני AI כבר קונים בשביל הלקוחות שלכם. הם מוצאים אתכם?",
+    text_en: "Cloudflare launched Search for Agents: one switch that turns your website into a search engine for AI agents.",
+    text_he: "Cloudflare השיקה את Search for Agents: כפתור אחד שהופך את האתר שלכם למנוע חיפוש לסוכני AI.",
+    do_en: ["Turn it on in your Cloudflare dashboard", "Available on all plans, including free", "Check the usage limits and prices first"],
+    do_he: ["מדליקים את זה בלוח הבקרה של Cloudflare", "זמין בכל המסלולים, כולל החינמי", "בודקים קודם את מגבלות השימוש והמחירים"],
+    full_en: [
+      "More and more people ask an AI agent to find a product or a service for them. The agent goes to websites, searches, and comes back with an answer. If it can’t find what it needs on your site, it moves on to the next one.",
+      "On 25 November, Cloudflare launched Search for Agents: one switch that turns your website into a search engine for AI agents.",
+      {h: "How it works"},
+      {list: [
+        "You turn it on in your Cloudflare dashboard.",
+        "Cloudflare reads all the content on your site and builds a search for it.",
+        "AI agents can search your site directly, through your own web address.",
+        "They get the real content from your site, not a made up answer."
+      ]},
+      {h: "Who can use it"},
+      {list: [
+        "Available now for all Cloudflare customers, including the free plan.",
+        "The free plan has usage limits.",
+        "Already on Cloudflare? It’s a few clicks.",
+        "Not on Cloudflare? You can connect your domain to Cloudflare without moving your website hosting."
+      ]},
+      {h: "Good to know"},
+      "Before you switch it on, check the usage limits and prices, so you don’t get a surprise bill.",
+      {h: "What it means for us"},
+      "Soon it won’t be enough that people can find your website on Google. AI agents need to find you too."
+    ],
+    full_he: [
+      "יותר ויותר אנשים מבקשים מסוכן AI למצוא להם מוצר או שירות. הסוכן נכנס לאתרים, מחפש, וחוזר עם תשובה. אם הוא לא מוצא באתר שלכם מה שהוא צריך, הוא עובר לאתר הבא.",
+      "ב 25 בנובמבר השיקה Cloudflare את Search for Agents: כפתור אחד שהופך את האתר שלכם למנוע חיפוש לסוכני AI.",
+      {h: "איך זה עובד"},
+      {list: [
+        "מדליקים את זה בלוח הבקרה של Cloudflare.",
+        "Cloudflare קוראת את כל התוכן באתר ובונה לו מנוע חיפוש.",
+        "סוכני AI יכולים לחפש באתר שלכם ישירות, דרך הכתובת שלכם.",
+        "הם מקבלים את התוכן האמיתי מהאתר, לא תשובה מומצאת."
+      ]},
+      {h: "מי יכול להשתמש"},
+      {list: [
+        "זמין עכשיו לכל לקוחות Cloudflare, כולל המסלול החינמי.",
+        "במסלול החינמי יש מגבלות שימוש.",
+        "האתר כבר מחובר ל Cloudflare? כמה לחיצות.",
+        "לא מחובר? אפשר לחבר את הדומיין ל Cloudflare בלי להעביר את אחסון האתר."
+      ]},
+      {h: "טוב לדעת"},
+      "לפני שמדליקים, שווה להציץ במגבלות השימוש ובמחירים, כדי שלא תהיה הפתעה בחשבון.",
+      {h: "מה זה אומר לנו"},
+      "בקרוב כבר לא יספיק שימצאו את האתר שלכם בגוגל. גם סוכני AI צריכים למצוא אתכם."
+    ],
+    links: [
+      {url: "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/", en: "Try it", he: "לנסות בעצמכם"}
+    ]
+  },
+  {
     id: "ai-adverts-trust", date: "2026-11-26", tag: "Marketing",
     icon: "assets/tools/ad-image.png",
     image: "assets/stories/ai-adverts-trust.jpg",
