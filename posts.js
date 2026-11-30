@@ -51,7 +51,8 @@ var POSTS = [
         "Not on Cloudflare? You can connect your domain to Cloudflare without moving your website hosting."
       ]},
       {h: "Good to know"},
-      "Before you switch it on, check the usage limits and prices, so you don’t get a surprise bill.",
+      "Before you switch it on, check the usage limits and prices, so you don’t get a surprise bill. Billing for usage starts on 1 December.",
+      "On the free plan, Cloudflare reads up to 500 pages a day, so a big site can take a few days to be ready.",
       {h: "What it means for us"},
       "Soon it won’t be enough that people can find your website on Google. AI agents need to find you too."
     ],
@@ -73,7 +74,8 @@ var POSTS = [
         "לא מחובר? אפשר לחבר את הדומיין ל Cloudflare בלי להעביר את אחסון האתר."
       ]},
       {h: "טוב לדעת"},
-      "לפני שמדליקים, שווה להציץ במגבלות השימוש ובמחירים, כדי שלא תהיה הפתעה בחשבון.",
+      "לפני שמדליקים, שווה להציץ במגבלות השימוש ובמחירים, כדי שלא תהיה הפתעה בחשבון. החיוב על השימוש מתחיל ב 1 בדצמבר.",
+      "במסלול החינמי Cloudflare קוראת עד 500 עמודים ביום, אז באתר גדול זה יכול לקחת כמה ימים עד שהכל מוכן.",
       {h: "מה זה אומר לנו"},
       "בקרוב כבר לא יספיק שימצאו את האתר שלכם בגוגל. גם סוכני AI צריכים למצוא אתכם."
     ],
