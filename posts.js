@@ -24,6 +24,99 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "dwp-cyber-attack-ai", date: "2026-11-30", tag: "Security",
+    icon: "assets/tools/cyber-alert.png",
+    image: "assets/stories/dwp-disruption.jpg",
+    clip: "assets/stories/dwp-disruption.mp4",
+    title_en: "Universal Credit hit by a cyber attack. The Prime Minister says AI helped do it",
+    title_he: "מתקפת סייבר על Universal Credit. ראש הממשלה: AI עזר לבצע אותה",
+    text_en: "The DWP took Universal Credit and other online services offline after a cyber attack, and the Prime Minister says AI tools were likely used.",
+    text_he: "ה DWP הוריד את Universal Credit ושירותים נוספים מהאינטרנט אחרי מתקפת סייבר, וראש הממשלה אומר שכנראה השתמשו בה בכלי AI.",
+    do_en: ["Payments already set up are still paid as normal", "The DWP never asks for bank details or for you to click a link", "Go straight to GOV.UK instead"],
+    do_he: ["תשלומים שכבר מוגדרים ממשיכים כרגיל", "ה DWP אף פעם לא מבקש פרטי בנק או ללחוץ על קישור", "נכנסים ישר ל GOV.UK"],
+    do_title_en: "Good to know",
+    do_title_he: "חשוב לדעת",
+    full_en: [
+      "If you tried to log in to Universal Credit in the last few days, you may have seen that it wasn’t working. Now we know why: a cyber attack, and the Prime Minister says AI tools were likely used.",
+      {h: "What happened to Universal Credit"},
+      {list: [
+        "On Thursday evening, 26 November, the Department for Work and Pensions (DWP) took its online services offline, as a precaution after a cyber attack.",
+        "Universal Credit, State Pension, PIP and Tell Us Once could not be used online.",
+        "Payments that were already set up are still being paid as normal.",
+        "The phone lines got very busy: on Monday morning, 9,500 people were waiting in the Universal Credit queue. By the afternoon it was down to 470.",
+        "The online services are still closed, and there is no date yet for when they come back. The DWP says it will only open them again when it is safe."
+      ]},
+      {h: "What the Prime Minister said"},
+      "On Monday 30 November, Prime Minister Andy Burnham told a committee of MPs:",
+      {list: [
+        "The “speed and nature” of the attack show it was likely “enabled using AI tools”.",
+        "“We were prepared for this scenario.”",
+        "There is no evidence personal data was taken.",
+        "In November alone, more AI cyber attacks were reported than in the 6 months before.",
+        "He warned AI is at a “tipping point” and could soon move faster than people can control it."
+      ]},
+      "Not everyone agrees: opposition leader Kemi Badenoch said the attack “was done by humans”, and the bigger danger is bad people using AI, not AI itself.",
+      {h: "How Anthropic responded"},
+      "On Shabbos, the Prime Minister spoke with Dario Amodei, the head of Anthropic (the company behind Claude). After the speech, Amodei wrote:",
+      {list: [
+        "“The Prime Minister is right that humans must remain in control of AI.”",
+        "“No single company or country can tackle this challenge alone.”"
+      ]},
+      "On the same day, Anthropic said it is delaying work on its next big model by at least 6 weeks, until January, to make it safer.",
+      {h: "What happens next"},
+      {list: [
+        "An urgent inquiry into the DWP attack, and a check of cyber protection in every government department.",
+        "A new National Cyber Action Plan on 9 December.",
+        "£500m more for AI testing and cyber protection for schools, hospitals and councils.",
+        "Next year the UK leads the G20, and wants world leaders to sign a “Manchester Compact” on AI safety."
+      ]},
+      {h: "What it means for us"},
+      "Until now, the warnings that AI can be dangerous came mostly from scientists and experts. Now the Prime Minister himself is saying it, and one of the biggest AI companies agrees. This is no longer only a story about the future. It already hit a service that millions of people here use every day.",
+      "And one practical thing: be careful with any message about your benefits or pension. The DWP never asks for bank details or asks you to click a link in a message. Go straight to GOV.UK instead."
+    ],
+    full_he: [
+      "אם ניסיתם להיכנס ל Universal Credit בימים האחרונים, אולי ראיתם שזה לא עובד. עכשיו יודעים למה: מתקפת סייבר, וראש הממשלה אומר שכנראה השתמשו בה בכלי AI.",
+      {h: "מה קרה ל Universal Credit"},
+      {list: [
+        "ביום חמישי בערב, 26 בנובמבר, משרד העבודה והפנסיות (DWP) הוריד את השירותים שלו מהאינטרנט, כאמצעי זהירות אחרי מתקפת סייבר.",
+        "אי אפשר היה להשתמש אונליין ב Universal Credit, בפנסיה הממלכתית, ב PIP וב Tell Us Once.",
+        "תשלומים שכבר מוגדרים ממשיכים להיות משולמים כרגיל.",
+        "הטלפונים היו עמוסים מאוד: ביום שני בבוקר חיכו 9,500 איש בתור של Universal Credit. אחר הצהריים זה ירד ל 470.",
+        "השירותים האונליין עדיין סגורים, ואין עדיין תאריך חזרה. ה DWP אומר שיפתח אותם רק כשזה יהיה בטוח."
+      ]},
+      {h: "מה אמר ראש הממשלה"},
+      "ביום שני, 30 בנובמבר, ראש הממשלה אנדי ברנהאם אמר מול ועדה של חברי פרלמנט:",
+      {list: [
+        "\"המהירות והאופי\" של המתקפה מראים שהיא כנראה \"התאפשרה בעזרת כלי AI\".",
+        "\"היינו מוכנים לתרחיש הזה.\"",
+        "אין עדות שמידע אישי נלקח.",
+        "בנובמבר לבד דווחו יותר מתקפות סייבר בעזרת AI מאשר בששת החודשים שלפני.",
+        "הוא הזהיר שה AI נמצא ב\"נקודת מפנה\", ובקרוב עלול להתקדם מהר יותר ממה שבני אדם יכולים לשלוט בו."
+      ]},
+      "לא כולם מסכימים: ראשת האופוזיציה קמי באדנוק אמרה שבני אדם ביצעו את המתקפה, ושהסכנה הגדולה יותר היא אנשים רעים שמשתמשים ב AI, לא ה AI עצמו.",
+      {h: "איך הגיבה Anthropic"},
+      "בשבת ראש הממשלה דיבר עם דריו אמודי, ראש Anthropic (החברה שמאחורי Claude). אחרי הנאום אמודי כתב:",
+      {list: [
+        "\"ראש הממשלה צודק שבני אדם חייבים להישאר בשליטה על ה AI.\"",
+        "\"אף חברה ואף מדינה לא יכולות להתמודד עם האתגר הזה לבד.\""
+      ]},
+      "באותו יום Anthropic הודיעה שהיא דוחה את העבודה על המודל הגדול הבא שלה בלפחות 6 שבועות, עד ינואר, כדי להפוך אותו לבטוח יותר.",
+      {h: "מה הלאה"},
+      {list: [
+        "חקירה דחופה של המתקפה על ה DWP, ובדיקה של הגנת הסייבר בכל משרדי הממשלה.",
+        "תוכנית סייבר לאומית חדשה ב 9 בדצמבר.",
+        "עוד 500 מיליון ליש\"ט לבדיקות AI ולהגנת סייבר על בתי ספר, בתי חולים ורשויות.",
+        "בשנה הבאה בריטניה עומדת בראש ה G20, ורוצה שמנהיגי העולם יחתמו על \"Manchester Compact\" לבטיחות AI."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "עד עכשיו, את האזהרות שה AI יכול להיות מסוכן שמענו בעיקר ממדענים ומומחים. עכשיו ראש הממשלה בעצמו אומר את זה, ואחת מחברות ה AI הגדולות מסכימה איתו. זה כבר לא סיפור על העתיד. זה כבר פגע בשירות שמיליוני אנשים כאן משתמשים בו כל יום.",
+      "ועוד דבר מעשי: היזהרו מכל הודעה על הקצבה או הפנסיה שלכם. ה DWP אף פעם לא מבקש פרטי בנק ולא מבקש ללחוץ על קישור בהודעה. היכנסו ישר ל GOV.UK."
+    ],
+    links: [
+      {url: "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai", en: "Read on GOV.UK", he: "לקריאה ב GOV.UK"}
+    ]
+  },
+  {
     id: "cloudflare-search-for-agents", date: "2026-11-25", tag: "AI agents",
     icon: "assets/tools/agent-search.png",
     image: "assets/stories/cloudflare-search-agents.jpg",
