@@ -24,6 +24,68 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "post-quantum-encryption", date: "2026-12-02", tag: "Security",
+    icon: "assets/tools/lock.png",
+    image: "assets/stories/post-quantum-encryption.jpg",
+    title_en: "Someone may be saving your private data now, to open it in a few years",
+    title_he: "מישהו אולי שומר עכשיו את המידע הפרטי שלכם, כדי לפתוח אותו בעוד כמה שנים",
+    text_en: "8 of the biggest tech companies signed a rare joint statement asking everyone to move as fast as possible to new, stronger digital locks.",
+    text_he: "8 מחברות הטכנולוגיה הגדולות בעולם חתמו על הצהרה משותפת נדירה, וביקשו מכולם לעבור כמה שיותר מהר למנעולים דיגיטליים חדשים וחזקים יותר.",
+    do_en: ["Use well known services that get regular security updates", "Keep your computers and phones updated", "Ask your IT provider if they have a plan for the new encryption"],
+    do_he: ["להשתמש בשירותים מוכרים שמקבלים עדכוני אבטחה קבועים", "לעדכן את המחשבים והטלפונים", "לשאול את איש המחשבים אם יש לו תוכנית להצפנה החדשה"],
+    do_title_en: "What to do",
+    do_title_he: "מה לעשות",
+    full_en: [
+      "Everything we send online, from bank details to emails, is protected by digital “locks” called encryption. Today these locks are very strong. But the big tech companies say it’s time to change them, before it’s too late.",
+      "On 2 December, 8 of the biggest tech companies (Google, Apple, Microsoft, Amazon, Anthropic, OpenAI, Cloudflare and Oracle) signed a rare joint statement. They asked everyone to move as fast as possible to new, stronger locks, called post quantum encryption.",
+      {h: "Why now?"},
+      {list: [
+        "The US government (the NSA and other agencies) warned the same day that AI models have solved maths problems that people couldn’t solve for years.",
+        "On 30 November, Anthropic published research, found with Claude, showing a way in theory to attack even the new locks. Anthropic and experts say it’s not a real danger today.",
+        "In the future, very strong computers (quantum computers) may be able to open today’s locks."
+      ]},
+      {h: "The trick to watch out for"},
+      {list: [
+        "Hackers can copy and save locked data now, and wait until they can open it later.",
+        "This is called “steal now, open later”.",
+        "Data that stays important for years, like customer files and contracts, is most at risk."
+      ]},
+      {h: "Good to know"},
+      {list: [
+        "The US government says there is no immediate danger, and today’s locks still work.",
+        "Most of the change happens behind the scenes, in browsers, banks, cloud services and email. Cloudflare says more than two thirds of human traffic on its network is already protected."
+      ]},
+      {h: "What it means for us"},
+      "No need to panic or change systems tomorrow morning. Make sure your business uses well known services that get regular security updates, keep your computers and phones updated, and ask your IT provider if they have a plan for the new encryption."
+    ],
+    full_he: [
+      "כל מה שאנחנו שולחים ברשת, מפרטי בנק ועד מיילים, מוגן ב\"מנעולים\" דיגיטליים שנקראים הצפנה. היום המנעולים האלה חזקים מאוד. אבל חברות הטכנולוגיה הגדולות אומרות שהגיע הזמן להחליף אותם, לפני שיהיה מאוחר מדי.",
+      "ב 2 בדצמבר, 8 מחברות הטכנולוגיה הגדולות בעולם (גוגל, אפל, מיקרוסופט, אמזון, Anthropic, OpenAI, Cloudflare ו Oracle) חתמו על הצהרה משותפת נדירה. הן ביקשו מכולם לעבור כמה שיותר מהר למנעולים חדשים וחזקים יותר, שנקראים הצפנה פוסט קוונטית.",
+      {h: "למה עכשיו?"},
+      {list: [
+        "ממשלת ארה\"ב (ה NSA וסוכנויות נוספות) הזהירה באותו יום שמודלים של AI פתרו בעיות מתמטיות שבני אדם לא הצליחו לפתור במשך שנים.",
+        "ב 30 בנובמבר Anthropic פרסמה מחקר, שנעשה עם Claude, שמראה דרך תיאורטית לתקוף אפילו את המנעולים החדשים. Anthropic ומומחים אומרים שזו לא סכנה אמיתית היום.",
+        "בעתיד, מחשבים חזקים מאוד (מחשבים קוונטיים) אולי יוכלו לפתוח את המנעולים של היום."
+      ]},
+      {h: "השיטה שצריך להכיר"},
+      {list: [
+        "האקרים יכולים להעתיק ולשמור מידע נעול כבר עכשיו, ולחכות עד שיוכלו לפתוח אותו.",
+        "קוראים לזה \"גנוב עכשיו, פתח אחר כך\".",
+        "מידע שנשאר חשוב שנים, כמו תיקי לקוחות וחוזים, נמצא בסיכון הכי גדול."
+      ]},
+      {h: "טוב לדעת"},
+      {list: [
+        "ממשלת ארה\"ב אומרת שאין סכנה מיידית, והמנעולים של היום עדיין עובדים.",
+        "רוב השינוי קורה מאחורי הקלעים, בדפדפנים, בבנקים, בשירותי הענן ובמייל. Cloudflare אומרת שיותר משני שליש מהתנועה של בני אדם ברשת שלה כבר מוגנים."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "אין סיבה להיכנס ללחץ או להחליף מערכות מחר בבוקר. תוודאו שהעסק משתמש בשירותים מוכרים שמקבלים עדכוני אבטחה קבועים, תעדכנו את המחשבים והטלפונים, ותשאלו את איש המחשבים שלכם אם יש לו תוכנית להצפנה החדשה."
+    ],
+    links: [
+      {url: "https://officechai.com/ai/anthropic-openai-google-microsoft-apple-amazon-cloudflare-and-oracle-back-us-government-call-to-accelerate-post-quantum-cryptography-migration/", en: "Read on OfficeChai", he: "לקריאה ב OfficeChai"}
+    ]
+  },
+  {
     id: "dwp-cyber-attack-ai", date: "2026-11-30", tag: "Security",
     icon: "assets/tools/cyber-alert.png",
     image: "assets/stories/dwp-disruption.jpg",
