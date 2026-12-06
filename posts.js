@@ -24,6 +24,77 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "cari-heart-nhs", date: "2026-12-02", tag: "Health",
+    icon: "assets/tools/medical.png",
+    image: "assets/stories/cari-heart-ct.jpg",
+    title_en: "Your heart scan says “all clear”. AI can now see what doctors couldn’t",
+    title_he: "הסריקה אומרת שהלב בסדר. עכשיו AI רואה את מה שהרופאים לא ראו",
+    text_en: "NICE approved an AI tool called CaRi‑Heart for the NHS in England. It can warn about a heart attack up to 10 years before it happens.",
+    text_he: "NICE אישר כלי AI בשם CaRi‑Heart לשימוש ב NHS באנגליה. הכלי יכול להזהיר מהתקף לב עד 10 שנים לפני שהוא קורה.",
+    do_en: ["It looks at the same heart scan, no extra scan needed", "People at high risk can get medicine or lifestyle help early", "Only for people sent for a heart CT scan"],
+    do_he: ["בודק את אותה סריקת לב, בלי סריקה נוספת", "מי שבסיכון גבוה יכול לקבל תרופות או עזרה בזמן", "רק למי שנשלח לסריקת CT של הלב"],
+    do_title_en: "Good to know",
+    do_title_he: "חשוב לדעת",
+    full_en: [
+      "Many people have a heart attack without any warning. Even a heart scan that looks fine doesn’t always show the danger.",
+      "On 2 December, NICE (the body that decides which treatments the NHS uses) approved an AI tool called CaRi‑Heart for use on the NHS in England. It can warn about a heart attack up to 10 years before it happens.",
+      {h: "How it works"},
+      {list: [
+        "About 300,000 people in England have a heart CT scan every year because of chest pain.",
+        "In about 80% of them, the scan shows no blocked arteries, and many are sent home.",
+        "But some of these people still go on to have a heart attack.",
+        "CaRi‑Heart looks at the same scan and finds hidden inflammation around the heart arteries, an early warning sign.",
+        "No extra scan is needed."
+      ]},
+      {h: "What it can change"},
+      {list: [
+        "People found at high risk can get medicine (like statins) or help to change their lifestyle, early.",
+        "In an NHS trial of over 1,600 people, about half got new medicine or a higher dose after the check.",
+        "According to the Oxford team who built it, it may prevent 1 in 8 heart deaths among people who have the scan."
+      ]},
+      {h: "Good to know"},
+      {list: [
+        "It’s only for people who are sent for a heart CT scan, not a general check for everyone.",
+        "The numbers on lives saved are a forecast by the team, not yet proven.",
+        "NICE will keep checking how well it works in real life."
+      ]},
+      "The tool was developed at the University of Oxford over 15 years, with support from the British Heart Foundation.",
+      {h: "What it means for us"},
+      "AI is not only for business and phones. It is starting to save lives, by seeing things in a scan that the human eye can’t see."
+    ],
+    full_he: [
+      "הרבה אנשים עוברים התקף לב בלי שום אזהרה. אפילו סריקת לב שנראית תקינה לא תמיד מראה את הסכנה.",
+      "ב 2 בדצמבר, NICE (הגוף שמחליט באילו טיפולים ה NHS משתמש) אישר כלי AI בשם CaRi‑Heart לשימוש ב NHS באנגליה. הכלי יכול להזהיר מהתקף לב עד 10 שנים לפני שהוא קורה.",
+      {h: "איך זה עובד"},
+      {list: [
+        "כ 300,000 איש באנגליה עוברים כל שנה סריקת CT של הלב בגלל כאבים בחזה.",
+        "אצל כ 80% מהם הסריקה לא מראה עורקים חסומים, ורבים נשלחים הביתה.",
+        "אבל חלק מהאנשים האלה בכל זאת עוברים אחר כך התקף לב.",
+        "CaRi‑Heart בודק את אותה סריקה ומוצא דלקת נסתרת סביב עורקי הלב, סימן אזהרה מוקדם.",
+        "לא צריך סריקה נוספת."
+      ]},
+      {h: "מה זה יכול לשנות"},
+      {list: [
+        "מי שנמצא בסיכון גבוה יכול לקבל תרופות (כמו סטטינים) או עזרה לשנות את אורח החיים, בזמן.",
+        "בניסוי של ה NHS עם יותר מ 1,600 איש, כחצי קיבלו תרופה חדשה או מינון גבוה יותר אחרי הבדיקה.",
+        "לפי הצוות מאוקספורד שפיתח אותו, הכלי עשוי למנוע 1 מכל 8 מקרי מוות מהלב אצל מי שעובר את הסריקה."
+      ]},
+      {h: "טוב לדעת"},
+      {list: [
+        "הכלי מיועד רק למי שנשלח לסריקת CT של הלב, הוא לא בדיקה כללית לכולם.",
+        "המספרים על חיים שיינצלו הם תחזית של הצוות, ועדיין לא הוכחו.",
+        "NICE תמשיך לבדוק כמה טוב הוא עובד בפועל."
+      ]},
+      "הכלי פותח באוניברסיטת אוקספורד במשך 15 שנה, בתמיכת קרן הלב הבריטית.",
+      {h: "מה זה אומר לנו"},
+      "AI הוא לא רק לעסקים ולטלפונים. הוא מתחיל להציל חיים, כי הוא רואה בסריקה דברים שהעין האנושית לא רואה."
+    ],
+    links: [
+      {url: "https://www.bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2026/december/ai-technology-that-predicts-heart-attacks-approved-for-nhs-use", en: "Read on the British Heart Foundation", he: "לקריאה בקרן הלב הבריטית"},
+      {url: "https://ox.ac.uk/news/2026-12-02-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use", en: "University of Oxford", he: "אוניברסיטת אוקספורד"}
+    ]
+  },
+  {
     id: "universal-credit-ai-checks", date: "2026-11-19", tag: "AI in government",
     icon: "assets/tools/claim-check.png",
     image: "assets/stories/universal-credit-ai-checks.jpg",
