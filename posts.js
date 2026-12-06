@@ -24,6 +24,66 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "universal-credit-ai-checks", date: "2026-11-19", tag: "AI in government",
+    icon: "assets/tools/claim-check.png",
+    image: "assets/stories/universal-credit-ai-checks.jpg",
+    title_en: "Is your Universal Credit next? AI now helps pick who gets checked",
+    title_he: "האם ה UC שלכם הבא בתור? AI עוזר עכשיו לבחור את מי בודקים",
+    text_en: "The DWP is running a “limited live test” of an AI model that helps decide which Universal Credit claims should be checked first.",
+    text_he: "ה DWP מריץ \"ניסוי חי מוגבל\" של מודל AI, שעוזר להחליט אילו תביעות של Universal Credit לבדוק קודם.",
+    do_en: ["A check usually starts with a message in your online journal", "Most checks end with no change", "Reply in time, normally within 14 days"],
+    do_he: ["בדיקה מתחילה בדרך כלל בהודעה ביומן של ה Universal Credit", "רוב הבדיקות מסתיימות בלי שום שינוי", "לענות בזמן, בדרך כלל תוך 14 יום"],
+    do_title_en: "If you get a check",
+    do_title_he: "אם מגיעה אליכם בדיקה",
+    full_en: [
+      "Every year the DWP checks more than a million Universal Credit claims to make sure people are paid the right amount. Until now, staff and simple data checks chose which claims to look at.",
+      "In a letter to Parliament made public in November, the DWP said it is running a “limited live test” of an AI model. The model helps decide which Universal Credit claims should be checked first.",
+      {h: "What the AI does, and what it doesn’t"},
+      {list: [
+        "It puts claims in order, from the most likely to have a mistake to the least likely.",
+        "It does not decide your payment, cut your money or close your claim. DWP staff make those decisions.",
+        "The DWP has not published how the model chooses."
+      ]},
+      {h: "The numbers"},
+      {list: [
+        "More than a million claims are checked every year, by about 6,000 staff.",
+        "About one check in five finds a mistake. Some of those mistakes mean the person was paid too little.",
+        "The DWP says these checks have saved about £1.7 billion."
+      ]},
+      {h: "Not everyone is happy"},
+      "Researchers and charities say it is hard to know if the model is fair, because the rules are kept secret.",
+      {h: "What it means for us"},
+      "A check usually starts with a message in your Universal Credit online journal asking for bank statements. Most checks end with no change. Reply in time (normally 14 days), or write in your journal before the deadline if you need more time.",
+      {h: "My take"},
+      "If AI has reached even Universal Credit, a big and careful government office, it is reaching everywhere. It’s like the switch from paper forms to online forms: at first only a few used them, and in the end nobody had a choice. AI isn’t coming one day. It’s already here."
+    ],
+    full_he: [
+      "כל שנה ה DWP בודק יותר ממיליון תביעות של Universal Credit, כדי לוודא שכל אחד מקבל את הסכום הנכון. עד עכשיו עובדים ובדיקות נתונים פשוטות בחרו את מי לבדוק.",
+      "במכתב לפרלמנט שפורסם בנובמבר, ה DWP גילה שהוא מריץ \"ניסוי חי מוגבל\" של מודל AI. המודל עוזר להחליט אילו תביעות לבדוק קודם.",
+      {h: "מה ה AI עושה, ומה לא"},
+      {list: [
+        "מסדר את התביעות לפי הסיכוי שיש בהן טעות.",
+        "לא מחליט על התשלום, לא מוריד כסף ולא סוגר תביעה. את זה עושים עובדי ה DWP.",
+        "ה DWP לא פרסם לפי מה המודל בוחר."
+      ]},
+      {h: "המספרים"},
+      {list: [
+        "יותר ממיליון תביעות נבדקות בשנה, על ידי כ 6,000 עובדים.",
+        "בערך בדיקה אחת מכל חמש מוצאת טעות, ולפעמים מתברר שהאדם קיבל פחות ממה שמגיע לו.",
+        "לפי ה DWP, הבדיקות חסכו כבר כ 1.7 מיליארד ליש\"ט."
+      ]},
+      {h: "לא כולם מרוצים"},
+      "חוקרים וארגוני צדקה אומרים שקשה לדעת אם המודל הוגן כשהכללים שלו סודיים.",
+      {h: "מה זה אומר לנו"},
+      "בדיקה מתחילה בדרך כלל בהודעה ביומן (journal) של ה Universal Credit, עם בקשה לדפי בנק. רוב הבדיקות מסתיימות בלי שום שינוי. חשוב לענות בזמן (בדרך כלל תוך 14 יום), ואם צריך עוד זמן, לכתוב את זה ביומן לפני שהמועד עובר.",
+      {h: "דעתי"},
+      "אם ה AI הגיע אפילו ל Universal Credit, משרד ממשלתי גדול וזהיר, הוא מגיע לכל מקום. זה כמו המעבר מטפסים בנייר לטפסים באינטרנט: בהתחלה רק מעטים השתמשו, ובסוף לא היתה ברירה. ה AI לא \"יגיע מתישהו\". הוא כבר כאן."
+    ],
+    links: [
+      {url: "https://www.publictechnology.net/2026/11/19/society-and-welfare/dwp-reveals-trials-of-ai-in-universal-credit-claim-reviews/", en: "Read on PublicTechnology", he: "לקריאה ב PublicTechnology"}
+    ]
+  },
+  {
     id: "post-quantum-encryption", date: "2026-12-02", tag: "Security",
     icon: "assets/tools/lock.png",
     image: "assets/stories/post-quantum-encryption.jpg",
