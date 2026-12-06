@@ -24,6 +24,81 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "chatgpt-dots-uk", date: "2026-12-02", tag: "ChatGPT",
+    icon: "assets/tools/chatgpt.png",
+    image: "assets/stories/chatgpt-dots.jpg",
+    title_en: "ChatGPT’s “personal assistant” is now in the UK, and it works even when you don’t ask",
+    title_he: "ה\"עוזר האישי\" של ChatGPT הגיע לבריטניה, והוא עובד גם כשלא מבקשים",
+    text_en: "OpenAI brought “dots”, its personal AI assistant, to ChatGPT Plus users around the world, and for the first time to the UK and Europe.",
+    text_he: "OpenAI הביאה את ה\"dots\", העוזר האישי מבוסס ה AI שלה, למנויי ChatGPT Plus בכל העולם, ולראשונה גם לבריטניה ולאירופה.",
+    do_en: ["Spot a price drop and help ask for a refund", "Track what you promised each customer and draft follow ups", "Send you a morning summary of your day"],
+    do_he: ["לראות שמשהו ירד במחיר ולעזור לבקש החזר", "לעקוב אחרי מה שהבטחתם לכל לקוח ולנסח מיילי המשך", "לשלוח לכם סיכום בוקר של היום"],
+    full_en: [
+      "Until now, you had to open ChatGPT and ask it for help. Now OpenAI wants ChatGPT to notice what needs doing and come to you first.",
+      "On 2 December, OpenAI brought “dots”, its personal AI assistant, to ChatGPT Plus users around the world, and for the first time to the UK and Europe.",
+      {h: "What can a dot do?"},
+      {list: [
+        "Spot that your internet bill went up, and look for a better deal.",
+        "Notice that something you bought is now cheaper, and help ask for a refund.",
+        "Keep looking for a flat that fits your budget, across many websites.",
+        "At work: track what you promised each customer, flag quiet deals and draft follow up emails.",
+        "Send you a morning summary: who you’re meeting and what you need to do."
+      ]},
+      {h: "How it works"},
+      {list: [
+        "You connect your email and calendar (Google, Microsoft or iCloud) and Google Drive.",
+        "It works with over 10,000 apps and websites.",
+        "It can log in to websites for you, with your approval.",
+        "It asks before doing important things, like sending an email."
+      ]},
+      {h: "Who can use it"},
+      {list: [
+        "ChatGPT Plus (£20 a month in the UK), Pro and Business plans.",
+        "It is rolling out slowly, so you may not see it yet.",
+        "Only for people aged 18 and over.",
+        "Paying for you with ChatGPT Wallet works only in the US."
+      ]},
+      {h: "Good to know"},
+      "A dot only helps if you give it access to your email, calendar and files. Check the new Privacy Center to see what it can see and do.",
+      {h: "What it means for us"},
+      "AI is moving from a tool you ask questions, to an assistant that works for you in the background. The question is how much of your life you’re happy to let it see."
+    ],
+    full_he: [
+      "עד עכשיו היה צריך לפתוח את ChatGPT ולבקש ממנו עזרה. עכשיו OpenAI רוצה ש ChatGPT ישים לב בעצמו מה צריך לעשות, ויבוא אליכם ראשון.",
+      "ב 2 בדצמבר, OpenAI הביאה את ה\"dots\", העוזר האישי מבוסס ה AI שלה, למנויי ChatGPT Plus בכל העולם, ולראשונה גם לבריטניה ולאירופה.",
+      {h: "מה dot יכול לעשות?"},
+      {list: [
+        "לשים לב שחשבון האינטרנט עלה, ולחפש עסקה טובה יותר.",
+        "לראות שמשהו שקניתם ירד במחיר, ולעזור לבקש החזר.",
+        "להמשיך לחפש דירה שמתאימה לתקציב שלכם, בהרבה אתרים.",
+        "בעבודה: לעקוב אחרי מה שהבטחתם לכל לקוח, לסמן עסקאות שנתקעו ולנסח מיילי המשך.",
+        "לשלוח לכם סיכום בוקר: עם מי אתם נפגשים ומה צריך לעשות היום."
+      ]},
+      {h: "איך זה עובד"},
+      {list: [
+        "מחברים את המייל ואת היומן (Google, Microsoft או iCloud) ואת Google Drive.",
+        "הוא עובד עם יותר מ 10,000 אפליקציות ואתרים.",
+        "הוא יכול להתחבר לאתרים בשבילכם, באישור שלכם.",
+        "הוא שואל לפני דברים חשובים, כמו שליחת מייל."
+      ]},
+      {h: "מי יכול להשתמש"},
+      {list: [
+        "מנויי ChatGPT Plus (20 ליש\"ט לחודש בבריטניה), Pro ו Business.",
+        "ההשקה הדרגתית, אז ייתכן שעוד לא תראו את זה.",
+        "רק מגיל 18 ומעלה.",
+        "תשלום בשבילכם עם ChatGPT Wallet עובד רק בארה\"ב."
+      ]},
+      {h: "טוב לדעת"},
+      "dot עוזר רק אם נותנים לו גישה למייל, ליומן ולקבצים. כדאי להיכנס למרכז הפרטיות החדש ולראות מה הוא רואה ומה הוא יכול לעשות.",
+      {h: "מה זה אומר לנו"},
+      "ה AI עובר מכלי ששואלים אותו שאלות, לעוזר שעובד בשבילכם ברקע. השאלה היא כמה מהחיים שלכם אתם מוכנים שהוא יראה."
+    ],
+    links: [
+      {url: "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://chatgpt.com/dots", en: "Try it", he: "לנסות בעצמכם"}
+    ]
+  },
+  {
     id: "cari-heart-nhs", date: "2026-12-02", tag: "Health",
     icon: "assets/tools/medical.png",
     image: "assets/stories/cari-heart-ct.jpg",
