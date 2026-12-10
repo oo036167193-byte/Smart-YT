@@ -24,6 +24,85 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "chatgpt-ads-3bn",
+    date: "2026-12-03",
+    tag: "ChatGPT",
+    icon: "assets/apps/chatgpt.png",
+    image: "assets/stories/chatgpt-ads-run-rate.jpg",
+    title_en: "Your customers are already seeing adverts in ChatGPT. Should yours be there?",
+    title_he: "הלקוחות שלכם כבר רואים פרסומות ב ChatGPT. גם שלכם צריכה להיות שם?",
+    text_en: "Most of us know Google ads. Now there is a new place to advertise: inside ChatGPT.",
+    text_he: "את הפרסומות של גוגל רובנו מכירים. עכשיו יש מקום חדש לפרסם בו: בתוך ChatGPT.",
+    do_title_en: "What this means in the UK",
+    do_title_he: "מה זה אומר בבריטניה",
+    do_en: [
+      "Adverts have been running in the UK since June.",
+      "Only people on the free and Go plans see adverts.",
+      "Any business, big or small, can now sign up and advertise by itself."
+    ],
+    do_he: [
+      "הפרסומות רצות בבריטניה מאז יוני.",
+      "רק משתמשי החינם ו Go רואים פרסומות.",
+      "כל עסק, גדול או קטן, יכול עכשיו להירשם ולפרסם לבד."
+    ],
+    full_en: [
+      "Most of us know Google ads. Now there is a new place to advertise: inside ChatGPT.",
+      "On 3 December, OpenAI's finance chief, Sarah Friar, said ChatGPT's advert business reached a pace of $3 billion a year, less than a month after it hit $2 billion.",
+      {h: "The number comes with a catch"},
+      {list: [
+        "It is based on one day only: Cyber Monday, 30 November, one of the busiest shopping days of the year.",
+        "They took that day's sales and multiplied by 365.",
+        "Friar herself said she doesn't want to \"oversell it\", and it will take time to become steady.",
+        "Some experts said this makes the number look bigger than it really is."
+      ]},
+      {h: "But the growth is real"},
+      {list: [
+        "Adverts in ChatGPT started in February 2026, and now run in about 90 countries.",
+        "More than 100,000 businesses have already advertised there."
+      ]},
+      {h: "What this means in the UK"},
+      {list: [
+        "Adverts have been running in the UK since June.",
+        "Only people on the free and Go plans see adverts. Plus and Pro users don't.",
+        "OpenAI says adverts don't change ChatGPT's answers, and they are always marked as adverts.",
+        "Any business, big or small, can now sign up and advertise by itself at ads.openai.com.",
+        "At the start you had to spend at least $50,000. That minimum is gone."
+      ]},
+      {h: "What it means for us"},
+      "People now ask ChatGPT what to buy, not only Google. Business owners who learn this new advert channel early may get cheaper clicks, before everyone else arrives."
+    ],
+    full_he: [
+      "את הפרסומות של גוגל רובנו מכירים. עכשיו יש מקום חדש לפרסם בו: בתוך ChatGPT.",
+      "ב 3 בדצמבר אמרה מנהלת הכספים של OpenAI, שרה פריאר, שעסקי הפרסום של ChatGPT הגיעו לקצב של 3 מיליארד דולר בשנה, פחות מחודש אחרי שהגיעו ל 2 מיליארד.",
+      {h: "אבל למספר יש כוכבית"},
+      {list: [
+        "הוא מבוסס על יום אחד בלבד: Cyber Monday, 30 בנובמבר, אחד מימי הקניות העמוסים בשנה.",
+        "לקחו את ההכנסות של אותו יום והכפילו ב 365.",
+        "פריאר עצמה אמרה שהיא לא רוצה \"להגזים\", ושייקח זמן עד שזה יהיה קבוע.",
+        "מומחים אמרו שכך המספר נראה גדול יותר ממה שהוא באמת."
+      ]},
+      {h: "אבל הצמיחה אמיתית"},
+      {list: [
+        "הפרסומות ב ChatGPT התחילו בפברואר 2026, ועכשיו הן רצות בכ 90 מדינות.",
+        "יותר מ 100,000 עסקים כבר פרסמו שם."
+      ]},
+      {h: "מה זה אומר בבריטניה"},
+      {list: [
+        "הפרסומות רצות בבריטניה מאז יוני.",
+        "רק משתמשי החינם ו Go רואים פרסומות. מנויי Plus ו Pro לא רואים.",
+        "OpenAI אומרת שהפרסומות לא משנות את התשובות של ChatGPT, ושהן תמיד מסומנות כפרסומת.",
+        "כל עסק, גדול או קטן, יכול עכשיו להירשם ולפרסם לבד ב ads.openai.com.",
+        "בהתחלה היה צריך להוציא לפחות 50,000 דולר. המינימום הזה בוטל."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "אנשים שואלים היום את ChatGPT מה לקנות, ולא רק את גוגל. בעלי עסקים שילמדו את ערוץ הפרסום החדש מוקדם עשויים לקבל קליקים זולים יותר, לפני שכולם מגיעים."
+    ],
+    links: [
+      {url: "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://ads.openai.com", en: "Advertise on ChatGPT", he: "לפרסם ב ChatGPT"}
+    ]
+  },
+  {
     id: "quickbooks-in-claude",
     date: "2026-12-08",
     tag: "Claude",
