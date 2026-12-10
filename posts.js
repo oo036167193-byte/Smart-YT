@@ -24,6 +24,69 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "nano-banana-3-layers", date: "2026-12-08", tag: "Google",
+    icon: "assets/apps/gemini.png",
+    image: "assets/stories/nano-banana-3-layers.gif",
+    title_en: "Change one thing in an AI image, without ruining the rest",
+    title_he: "לשנות דבר אחד בתמונת AI, בלי להרוס את כל השאר",
+    text_en: "Google launched Nano Banana 3, an image model that splits any picture into layers, so you can change one part and the rest stays exactly the same.",
+    text_he: "גוגל השיקה את Nano Banana 3, מודל תמונות שמפרק כל תמונה לשכבות, כך שאפשר לשנות חלק אחד וכל השאר נשאר בדיוק אותו דבר.",
+    do_en: ["Edit one part of an image without changing the rest", "Use your exact brand colour code", "Make images with a clear background for logos and stickers"],
+    do_he: ["לערוך חלק אחד בתמונה בלי לשנות את השאר", "להשתמש בקוד הצבע המדויק של המותג", "ליצור תמונות עם רקע שקוף ללוגו ולמדבקות"],
+    full_en: [
+      "Anyone who makes images with AI knows the problem: you ask to change just the colour, and the whole person changes. You ask for a different font, and it changes the words too.",
+      "On 8 December, Google launched Nano Banana 3, its new image model, built to fix exactly this.",
+      {h: "What’s new"},
+      {list: [
+        "It splits any image into layers: the background, each object, and the text.",
+        "You can edit one part, and the rest stays exactly the same.",
+        "It even fills in what was hidden behind each object.",
+        "Tap on an object, draw around it, or just ask in words.",
+        "Exact colours: give it your brand colour code, and it uses it.",
+        "Images with a clear (see through) background, ready for logos and stickers.",
+        "Shadows and reflections update by themselves when you move something."
+      ]},
+      {h: "Where you can use it"},
+      {list: [
+        "Free in the Gemini app and Google Search.",
+        "Google AI Pro and Ultra subscribers also get it in Google Docs, Slides and Drive.",
+        "Some features, like saving each layer as a separate file, work only in Google Flow or for developers."
+      ]},
+      {h: "Good to know"},
+      "Every image made or edited with it carries a hidden Google watermark, so people can check it was made with AI.",
+      {h: "What it means for us"},
+      "Making an advert or a flyer with AI just got much easier. Instead of starting again every time, you fix only the part you want, just like in a real design program."
+    ],
+    full_he: [
+      "כל מי שיוצר תמונות עם AI מכיר את הבעיה: מבקשים לשנות רק את הצבע, והוא מחליף את כל הדמות. מבקשים גופן אחר, והוא משנה גם את המילים.",
+      "ב 8 בדצמבר גוגל השיקה את Nano Banana 3, מודל התמונות החדש שלה, שנבנה בדיוק בשביל לפתור את זה.",
+      {h: "מה חדש"},
+      {list: [
+        "הוא מפרק כל תמונה לשכבות: הרקע, כל אובייקט, והטקסט.",
+        "אפשר לערוך חלק אחד, וכל השאר נשאר בדיוק אותו דבר.",
+        "הוא אפילו משלים את מה שהיה מוסתר מאחורי כל אובייקט.",
+        "לוחצים על אובייקט, מסמנים סביבו, או פשוט מבקשים במילים.",
+        "צבעים מדויקים: נותנים לו את קוד הצבע של המותג, והוא משתמש בו.",
+        "תמונות עם רקע שקוף, מוכנות ללוגו ולמדבקות.",
+        "צללים והשתקפויות מתעדכנים לבד כשמזיזים משהו."
+      ]},
+      {h: "איפה אפשר להשתמש בו"},
+      {list: [
+        "בחינם באפליקציית Gemini ובחיפוש של גוגל.",
+        "מנויי Google AI Pro ו Ultra מקבלים אותו גם ב Google Docs, Slides ו Drive.",
+        "חלק מהתכונות, כמו שמירת כל שכבה כקובץ נפרד, עובדות רק ב Google Flow או למפתחים."
+      ]},
+      {h: "טוב לדעת"},
+      "כל תמונה שנוצרת או נערכת איתו מקבלת סימן מים נסתר של גוגל, כך שאפשר לבדוק שהיא נוצרה עם AI.",
+      {h: "מה זה אומר לנו"},
+      "להכין מודעה או פלייר עם AI נהיה הרבה יותר קל. במקום להתחיל מחדש כל פעם, מתקנים רק את החלק שרוצים, בדיוק כמו בתוכנת עיצוב אמיתית."
+    ],
+    links: [
+      {url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://gemini.google.com", en: "Try it", he: "לנסות בעצמכם"}
+    ]
+  },
+  {
     id: "chatgpt-dots-uk", date: "2026-12-02", tag: "ChatGPT",
     icon: "assets/tools/chatgpt.png",
     image: "assets/stories/chatgpt-dots.jpg",
