@@ -24,6 +24,90 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "quickbooks-in-claude",
+    date: "2026-12-08",
+    tag: "Claude",
+    icon: "assets/tools/quickbooks.png",
+    image: "assets/stories/quickbooks-claude.jpg",
+    title_en: "Claude can now do your bookkeeping in QuickBooks. But not in the UK, yet",
+    title_he: "Claude יכול עכשיו לנהל את הספרים שלכם ב QuickBooks. אבל עדיין לא בבריטניה",
+    text_en: "In December, Anthropic and Intuit launched a new QuickBooks plugin for Claude. For the first time, Claude can work directly inside your books, not just read reports.",
+    text_he: "בדצמבר, Anthropic ו Intuit השיקו פלאגין חדש של QuickBooks ל Claude. בפעם הראשונה, Claude יכול לעבוד ישירות בתוך הספרים שלכם, ולא רק לקרוא דוחות.",
+    do_title_en: "What it can do",
+    do_title_he: "מה הוא יכול לעשות",
+    do_en: [
+      "Sort your bank transactions into the right categories, even months of backlog.",
+      "Tell you which customers owe you money, and write a reminder email.",
+      "Check if you have enough cash to pay wages and bills."
+    ],
+    do_he: [
+      "למיין את תנועות הבנק לקטגוריות הנכונות, גם חודשים של פיגור.",
+      "להגיד לכם אילו לקוחות חייבים לכם כסף, ולכתוב מייל תזכורת.",
+      "לבדוק אם יש מספיק כסף לשלם משכורות וחשבונות."
+    ],
+    full_en: [
+      "Many business owners fall months behind on their books. Sorting hundreds of bank lines into the right category is slow and boring work.",
+      "In December, Anthropic and Intuit launched a new QuickBooks plugin for Claude. For the first time, Claude can work directly inside your books, not just read reports.",
+      {h: "What it can do"},
+      {list: [
+        "Sort your bank transactions into the right categories, even months of backlog.",
+        "Match payments to invoices and bills, and check your books against your bank statement.",
+        "Tell you which customers owe you money, and write a reminder email.",
+        "Check if you have enough cash to pay wages and bills.",
+        "Answer questions like \"Why did my expenses go up this month?\"",
+        "Remember your rules, for example \"this supplier always goes under fuel\"."
+      ]},
+      {h: "You stay in control"},
+      {list: [
+        "Claude suggests the changes, and you approve each one before it's saved.",
+        "Every change is linked to the chat behind it, so you can see what was done.",
+        "Your books stay in QuickBooks, and you can disconnect at any time."
+      ]},
+      "There is also a separate version for accountants, to manage all their clients in one place.",
+      {h: "Not in the UK yet"},
+      {list: [
+        "It is available only in the US for now.",
+        "UK users who tried to connect got a message that it isn't set up for the UK.",
+        "The QuickBooks team confirmed it is not available in the UK region.",
+        "No date yet for when it comes here."
+      ]},
+      {h: "What it means for us"},
+      "AI is moving from answering questions to doing real office work, like bookkeeping. When it arrives in the UK, it could save small businesses many hours every month."
+    ],
+    full_he: [
+      "הרבה בעלי עסקים מפגרים חודשים בהנהלת החשבונות. למיין מאות שורות בנק לקטגוריה הנכונה זו עבודה איטית ומשעממת.",
+      "בדצמבר, Anthropic ו Intuit השיקו פלאגין חדש של QuickBooks ל Claude. בפעם הראשונה, Claude יכול לעבוד ישירות בתוך הספרים שלכם, ולא רק לקרוא דוחות.",
+      {h: "מה הוא יכול לעשות"},
+      {list: [
+        "למיין את תנועות הבנק לקטגוריות הנכונות, גם חודשים של פיגור.",
+        "להתאים תשלומים לחשבוניות ולחשבונות, ולבדוק את הספרים מול דף הבנק.",
+        "להגיד לכם אילו לקוחות חייבים לכם כסף, ולכתוב מייל תזכורת.",
+        "לבדוק אם יש מספיק כסף לשלם משכורות וחשבונות.",
+        "לענות על שאלות כמו: למה ההוצאות שלי עלו החודש?",
+        "לזכור את הכללים שלכם, למשל: הספק הזה תמיד הולך לדלק."
+      ]},
+      {h: "אתם נשארים בשליטה"},
+      {list: [
+        "Claude מציע את השינויים, ואתם מאשרים כל אחד לפני שהוא נשמר.",
+        "כל שינוי מקושר לשיחה שבה הוא נעשה, כך שאפשר לראות מה בוצע.",
+        "הספרים נשארים ב QuickBooks, ואפשר להתנתק בכל רגע."
+      ]},
+      "יש גם גרסה נפרדת לרואי חשבון, לנהל את כל הלקוחות שלהם במקום אחד.",
+      {h: "עדיין לא בבריטניה"},
+      {list: [
+        "כרגע זה זמין רק בארה\"ב.",
+        "משתמשים מבריטניה שניסו להתחבר קיבלו הודעה שזה לא מוגדר לבריטניה.",
+        "צוות QuickBooks אישר שזה לא זמין באזור של בריטניה.",
+        "אין עדיין תאריך מתי זה יגיע לכאן."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "ה AI עובר מלענות על שאלות לעשות עבודה משרדית אמיתית, כמו הנהלת חשבונות. כשזה יגיע לבריטניה, זה יכול לחסוך לעסקים קטנים הרבה שעות כל חודש."
+    ],
+    links: [
+      {url: "https://claude.com/blog/intuit-quickbooks-in-claude", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "nano-banana-3-layers", date: "2026-12-08", tag: "Google",
     icon: "assets/apps/gemini.png",
     image: "assets/stories/nano-banana-3-layers.gif",
