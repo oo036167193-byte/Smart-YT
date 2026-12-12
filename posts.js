@@ -24,6 +24,136 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "two-bank-accounts",
+    date: "2026-12-02",
+    tag: "Security",
+    icon: "assets/tools/bank-block.png",
+    image: "assets/stories/two-bank-accounts.jpg",
+    title_en: "The AI minister has two bank accounts. Should you?",
+    title_he: "לשר ה AI יש שני חשבונות בנק. גם לכם כדאי?",
+    text_en: "If your bank's app or cards stop working for a day, how would you pay for food? With AI cyber attacks growing, the UK's AI minister says it's worth thinking about.",
+    text_he: "אם האפליקציה או הכרטיסים של הבנק שלכם יפסיקו לעבוד ליום אחד, איך תשלמו על אוכל? עם הגידול במתקפות סייבר של AI, שר ה AI של בריטניה אומר שכדאי לחשוב על זה.",
+    do_title_en: "If you open a second account",
+    do_title_he: "אם פותחים חשבון שני",
+    do_en: [
+      "Choose a bank from a different group.",
+      "Keep a small amount of money in it, enough for a few days.",
+      "Check the fees before you open it."
+    ],
+    do_he: [
+      "לבחור בנק מקבוצה אחרת.",
+      "להשאיר בו סכום קטן, מספיק לכמה ימים.",
+      "לבדוק את העמלות לפני שפותחים."
+    ],
+    full_en: [
+      "If your bank's app or cards stop working for a day, how would you pay for food? With AI cyber attacks growing, the UK's AI minister says it's worth thinking about.",
+      "On 2 December, Kanishka Narayan, the Minister for AI, told BBC Radio 4: \"I personally do have two bank accounts, and to add a bit of resilience I think people might consider doing that as well.\"",
+      {h: "What else he said"},
+      {list: [
+        "UK banks are \"some of the best protected institutions globally\".",
+        "But everyone should take some responsibility for their own safety.",
+        "Update your phone and apps quickly, and use two step login."
+      ]},
+      "Downing Street later said this was his personal view, and \"not official government guidance\".",
+      {h: "Good to know"},
+      "A normal IT failure at a bank is more likely than a cyber attack. In both cases, a second account means you can still pay and take out cash.",
+      {h: "If you open a second account"},
+      {list: [
+        "Choose a bank from a different group. For example, Lloyds and Halifax are the same group, and so are NatWest and RBS.",
+        "If you can, pick a card from a different network (Visa or Mastercard).",
+        "Keep a small amount of money in it, enough for a few days.",
+        "Check the fees before you open it."
+      ]},
+      {h: "What it means for us"},
+      "AI makes cyber attacks bigger and faster, so a little backup goes a long way. A second account is a simple step that can help on the day something goes wrong."
+    ],
+    full_he: [
+      "אם האפליקציה או הכרטיסים של הבנק שלכם יפסיקו לעבוד ליום אחד, איך תשלמו על אוכל? עם הגידול במתקפות סייבר של AI, שר ה AI של בריטניה אומר שכדאי לחשוב על זה.",
+      "ב 2 בדצמבר אמר קנישקה נאראיאן, השר ל AI, בראיון ל BBC Radio 4: \"אישית יש לי שני חשבונות בנק, וכדי להוסיף קצת עמידות, אני חושב שגם אנשים אחרים יכולים לשקול את זה\".",
+      {h: "מה עוד הוא אמר"},
+      {list: [
+        "הבנקים בבריטניה הם \"מהמוסדות המוגנים ביותר בעולם\".",
+        "אבל כל אחד צריך לקחת קצת אחריות על הביטחון של עצמו.",
+        "לעדכן מהר את הטלפון והאפליקציות, ולהשתמש בכניסה בשני שלבים."
+      ]},
+      "אחר כך אמרו ב Downing Street שזו דעה אישית שלו, ו\"לא הנחיה רשמית של הממשלה\".",
+      {h: "טוב לדעת"},
+      "תקלת מחשבים רגילה בבנק סבירה יותר ממתקפת סייבר. בשני המקרים, חשבון שני אומר שעדיין תוכלו לשלם ולמשוך מזומן.",
+      {h: "אם פותחים חשבון שני"},
+      {list: [
+        "לבחור בנק מקבוצה אחרת. למשל, Lloyds ו Halifax שייכים לאותה קבוצה, וגם NatWest ו RBS שייכים לאותה קבוצה.",
+        "אם אפשר, לבחור כרטיס של רשת אחרת, Visa או Mastercard, ממה שיש לכם.",
+        "להשאיר בו סכום קטן, מספיק לכמה ימים.",
+        "לבדוק את העמלות לפני שפותחים."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "AI הופך מתקפות סייבר לגדולות ומהירות יותר, אז קצת גיבוי עוזר הרבה. חשבון שני הוא צעד פשוט שיכול לעזור ביום שמשהו משתבש."
+    ],
+    links: [
+      {url: "https://www.itv.com/news/2026-12-02/ai-minister-suggests-precaution-people-can-take-amid-threat-of-cyber-attacks", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
+    id: "ai-encryption-risk",
+    date: "2026-12-01",
+    tag: "Security",
+    icon: "assets/tools/lock.png",
+    image: "assets/stories/ai-encryption-risk.jpg",
+    title_en: "\"We thought the danger would come from quantum computers. Now it's AI\"",
+    title_he: "\"חשבנו שהסכנה תגיע ממחשבים קוונטיים. עכשיו היא מגיעה מ AI\"",
+    text_en: "The \"locks\" that protect online banking were expected to be at risk one day from super strong computers. Now the people who watch over the banks say the danger may come sooner, from AI.",
+    text_he: "על ה\"מנעולים\" שמגנים על הבנקאות באינטרנט חשבו שיום אחד יאיימו מחשבים חזקים במיוחד. עכשיו מי ששומרים על הבנקים אומרים שהסכנה עלולה להגיע מוקדם יותר, מה AI.",
+    do_title_en: "What happened",
+    do_title_he: "מה קרה",
+    do_en: [
+      "The PRA told banks and insurers to make backup plans to protect their encryption.",
+      "There were rumours that AI had broken RSA-2048, a lock used widely in banking.",
+      "These rumours now appear to be untrue."
+    ],
+    do_he: [
+      "ה PRA ביקשה מהבנקים ומחברות הביטוח להכין תוכניות גיבוי להגנה על ההצפנה שלהם.",
+      "הסתובבו שמועות ש AI פיצח את RSA-2048, מנעול שבשימוש נרחב בבנקאות.",
+      "עכשיו נראה שהשמועות האלה לא נכונות."
+    ],
+    full_en: [
+      "The \"locks\" that protect online banking were expected to be at risk one day from super strong computers. Now the people who watch over the banks say the danger may come sooner, from AI.",
+      "On 1 December, Katharine Braddick, head of the PRA (the body that watches over UK banks), told MPs she is \"very concerned\". She said: \"We had thought decryption was a risk arising from quantum computing. Now it seems it's a risk arising from frontier AI.\"",
+      {h: "What happened"},
+      {list: [
+        "The PRA told banks and insurers to make backup plans to protect their encryption.",
+        "Over the weekend before, there were rumours that AI had broken RSA-2048, a lock used widely in banking.",
+        "These rumours now appear to be untrue."
+      ]},
+      {h: "The banks' answer"},
+      {list: [
+        "The head of Lloyds, Charlie Nunn, said the bank has seen no new security problems from AI.",
+        "But he also said banks should move faster to the new, stronger locks."
+      ]},
+      {h: "What it means for us"},
+      "There is no sign that anyone has broken into the banks. But the experts are worried enough to start fixing the locks now, before it's too late."
+    ],
+    full_he: [
+      "על ה\"מנעולים\" שמגנים על הבנקאות באינטרנט חשבו שיום אחד יאיימו מחשבים חזקים במיוחד. עכשיו מי ששומרים על הבנקים אומרים שהסכנה עלולה להגיע מוקדם יותר, מה AI.",
+      "ב 1 בדצמבר אמרה קת'רין בראדיק, ראשת ה PRA (הגוף שמפקח על הבנקים בבריטניה), לחברי פרלמנט שהיא \"מאוד מודאגת\". היא אמרה: \"חשבנו שפיצוח ההצפנה הוא סיכון שמגיע ממחשבים קוונטיים. עכשיו נראה שזה סיכון שמגיע מ AI מתקדם\".",
+      {h: "מה קרה"},
+      {list: [
+        "ה PRA ביקשה מהבנקים ומחברות הביטוח להכין תוכניות גיבוי להגנה על ההצפנה שלהם.",
+        "בסוף השבוע שלפני הסתובבו שמועות ש AI פיצח את RSA-2048, מנעול שבשימוש נרחב בבנקאות.",
+        "עכשיו נראה שהשמועות האלה לא נכונות."
+      ]},
+      {h: "התשובה של הבנקים"},
+      {list: [
+        "מנכ\"ל Lloyds, צ'רלי נאן, אמר שהבנק לא ראה בעיות אבטחה חדשות בגלל AI.",
+        "אבל הוא גם אמר שהבנקים צריכים לעבור מהר יותר למנעולים החדשים והחזקים."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "אין שום סימן שמישהו פרץ לבנקים. אבל המומחים מודאגים מספיק כדי להתחיל לתקן את המנעולים כבר עכשיו, לפני שיהיה מאוחר מדי."
+    ],
+    links: [
+      {url: "https://insurancejournal.com/news/international/2026/12/02/894071.htm", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "boe-systemic-resilience-council",
     date: "2026-12-09",
     tag: "Security",
