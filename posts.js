@@ -24,6 +24,84 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "boe-systemic-resilience-council",
+    date: "2026-12-09",
+    tag: "Security",
+    icon: "assets/tools/cyber-alert.png",
+    image: "assets/stories/boe-resilience-council.jpg",
+    title_en: "The Bank of England is getting ready for AI cyber attacks on our banks",
+    title_he: "בנק אנגליה מתכונן למתקפות סייבר של AI על הבנקים שלנו",
+    text_en: "AI can help hackers attack many places at once, faster than ever before. Now the Bank of England is getting the biggest banks ready, before something happens.",
+    text_he: "AI יכול לעזור להאקרים לתקוף הרבה מקומות בבת אחת, מהר יותר מאי פעם. עכשיו בנק אנגליה מכין את הבנקים הגדולים, לפני שמשהו קורה.",
+    do_title_en: "What they will work on",
+    do_title_he: "על מה הם יעבדו",
+    do_en: [
+      "How to get banking and payments back up fast after a serious cyber attack.",
+      "The risks, and the help, that advanced AI brings to cyber protection.",
+      "Stronger \"locks\" (encryption) for banks, ready for future computers and AI."
+    ],
+    do_he: [
+      "איך להחזיר מהר את הבנקים והתשלומים לעבודה אחרי מתקפת סייבר חמורה.",
+      "הסיכונים, וגם העזרה, ש AI מתקדם מביא להגנת סייבר.",
+      "\"מנעולים\" (הצפנה) חזקים יותר לבנקים, מוכנים למחשבים ול AI של העתיד."
+    ],
+    full_en: [
+      "AI can help hackers attack many places at once, faster than ever before. Now the Bank of England is getting the biggest banks ready, before something happens.",
+      "On 9 December, the Bank of England announced a new group called the Systemic Resilience Council. It first met on 2 December.",
+      {h: "Who is in it?"},
+      {list: [
+        "20 big financial companies, including Barclays, HSBC, Lloyds, NatWest, Nationwide, Santander and Visa Europe.",
+        "The Treasury, the National Cyber Security Centre and the money regulators.",
+        "It is led by two deputy governors of the Bank of England."
+      ]},
+      {h: "What they will work on"},
+      {list: [
+        "How to get banking and payments back up fast after a serious cyber attack.",
+        "The risks, and the help, that advanced AI brings to cyber protection.",
+        "Stronger \"locks\" (encryption) for banks, ready for future computers and AI."
+      ]},
+      {h: "What's next"},
+      {list: [
+        "This month, the authorities will practise, on paper, how they would respond to several AI cyber attacks at the same time.",
+        "In summer 2027, there will be a bigger test for financial companies, based on a disruption linked to advanced AI."
+      ]},
+      "\"We are not waiting for that stress test to take action,\" said Katharine Braddick, a deputy governor of the Bank of England.",
+      {h: "Good to know"},
+      "This is practice and planning, not a real attack. Your bank account and payments are not affected.",
+      {h: "What it means for us"},
+      "Just a few weeks after the Universal Credit attack, the banks are getting ready too. It's a good moment to check that your bank app is updated, and to be extra careful with messages that ask for your details."
+    ],
+    full_he: [
+      "AI יכול לעזור להאקרים לתקוף הרבה מקומות בבת אחת, מהר יותר מאי פעם. עכשיו בנק אנגליה מכין את הבנקים הגדולים, לפני שמשהו קורה.",
+      "ב 9 בדצמבר הודיע בנק אנגליה על קבוצה חדשה בשם Systemic Resilience Council. היא נפגשה לראשונה ב 2 בדצמבר.",
+      {h: "מי חבר בה?"},
+      {list: [
+        "20 חברות פיננסיות גדולות, ביניהן Barclays, HSBC, Lloyds, NatWest, Nationwide, Santander ו Visa Europe.",
+        "משרד האוצר, המרכז הלאומי לסייבר והרגולטורים של הכסף.",
+        "בראשה עומדים שני סגני נגיד של בנק אנגליה."
+      ]},
+      {h: "על מה הם יעבדו"},
+      {list: [
+        "איך להחזיר מהר את הבנקים והתשלומים לעבודה אחרי מתקפת סייבר חמורה.",
+        "הסיכונים, וגם העזרה, ש AI מתקדם מביא להגנת סייבר.",
+        "\"מנעולים\" (הצפנה) חזקים יותר לבנקים, מוכנים למחשבים ול AI של העתיד."
+      ]},
+      {h: "מה הלאה"},
+      {list: [
+        "החודש הרשויות יתאמנו, על הנייר, איך הן יגיבו לכמה מתקפות סייבר של AI בבת אחת.",
+        "בקיץ 2027 יגיע מבחן גדול יותר לחברות הפיננסיות, שמבוסס על שיבוש שקשור ל AI מתקדם."
+      ]},
+      "\"אנחנו לא מחכים למבחן כדי לפעול\", אמרה קת'רין בראדיק, סגנית נגיד בנק אנגליה.",
+      {h: "טוב לדעת"},
+      "זה אימון ותכנון, לא מתקפה אמיתית. חשבון הבנק והתשלומים שלכם לא נפגעים.",
+      {h: "מה זה אומר לנו"},
+      "כמה שבועות בלבד אחרי המתקפה על Universal Credit, גם הבנקים מתכוננים. זה זמן טוב לבדוק שאפליקציית הבנק מעודכנת, ולהיזהר במיוחד מהודעות שמבקשות את הפרטים שלכם."
+    ],
+    links: [
+      {url: "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "chatgpt-ads-3bn",
     date: "2026-12-03",
     tag: "ChatGPT",
