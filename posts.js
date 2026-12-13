@@ -29,21 +29,21 @@ var POSTS = [
     tag: "AI agents",
     icon: "assets/apps/whatsapp.png",
     image: "assets/stories/whatsapp-ai-block-2.jpg",
-    title_en: "WhatsApp is closing the door on rival AI assistants. Your business bot is safe",
-    title_he: "וואטסאפ סוגרת את הדלת בפני עוזרי AI מתחרים. הבוט של העסק שלכם בטוח",
+    title_en: "WhatsApp is closing the door on rival AI assistants. Official business bots are safe",
+    title_he: "וואטסאפ סוגרת את הדלת בפני עוזרי AI מתחרים. בוטים עסקיים רשמיים בטוחים",
     text_en: "Many people use AI assistants inside WhatsApp, to book things, pay bills or plan their day. From 14 December, in most countries, only Meta's own assistants are allowed to stay.",
     text_he: "הרבה אנשים משתמשים בעוזרי AI בתוך וואטסאפ, כדי להזמין דברים, לשלם חשבונות או לתכנן את היום. מ 14 בדצמבר, ברוב המדינות, רק העוזרים של מטא עצמה רשאים להישאר.",
     do_title_en: "Good to know",
     do_title_he: "טוב לדעת",
     do_en: [
-      "Business bots are not affected.",
-      "A bot that answers customers, books appointments or takes orders keeps working as normal.",
-      "The block is only for general AI assistants that compete with Meta's own."
+      "Official business bots are not affected.",
+      "Make sure your bot runs on the official WhatsApp Business Platform.",
+      "Unofficial bots can be blocked at any time."
     ],
     do_he: [
-      "בוטים של עסקים לא נפגעים.",
-      "בוט שעונה ללקוחות, קובע תורים או מקבל הזמנות ממשיך לעבוד כרגיל.",
-      "החסימה היא רק על עוזרי AI כלליים שמתחרים בעוזרים של מטא."
+      "בוטים עסקיים רשמיים לא נפגעים.",
+      "תוודאו שהבוט שלכם עובד דרך המערכת העסקית הרשמית של וואטסאפ.",
+      "בוטים לא רשמיים יכולים להיחסם בכל רגע."
     ],
     full_en: [
       "Many people use AI assistants inside WhatsApp, to book things, pay bills or plan their day. From 14 December, in most countries, only Meta's own assistants are allowed to stay.",
@@ -69,9 +69,9 @@ var POSTS = [
         "You can keep using it on Telegram, Signal, or its own Android app."
       ]},
       {h: "Good to know"},
-      "Business bots are not affected. A bot that answers customers, books appointments or takes orders for your business keeps working as normal. The block is only for general AI assistants that compete with Meta's own.",
+      "Business bots are not affected, but only if they are official. A bot that answers customers, books appointments or takes orders for your business keeps working, as long as it runs on the official WhatsApp Business Platform, directly through Meta or through an approved provider. Bots that connect to WhatsApp in an unofficial way, for example through a normal WhatsApp number, can be blocked at any time, and the number can be banned too. The new block is only for general AI assistants that compete with Meta's own.",
       {h: "What it means for us"},
-      "Whoever owns the app decides who gets in. If you build on WhatsApp, use it for what it's meant for, like talking to your customers, and always have a backup channel."
+      "Whoever owns the app decides who gets in. If you build on WhatsApp, use it for what it's meant for, like talking to your customers, and always have a backup channel. If you spend money on a customer service bot, make sure it is official and allowed by WhatsApp, not an unofficial third party tool."
     ],
     full_he: [
       "הרבה אנשים משתמשים בעוזרי AI בתוך וואטסאפ, כדי להזמין דברים, לשלם חשבונות או לתכנן את היום. מ 14 בדצמבר, ברוב המדינות, רק העוזרים של מטא עצמה רשאים להישאר.",
@@ -97,9 +97,9 @@ var POSTS = [
         "אפשר להמשיך להשתמש בו בטלגרם, ב Signal או באפליקציה שלו לאנדרואיד."
       ]},
       {h: "טוב לדעת"},
-      "בוטים של עסקים לא נפגעים. בוט שעונה ללקוחות, קובע תורים או מקבל הזמנות לעסק שלכם ממשיך לעבוד כרגיל. החסימה היא רק על עוזרי AI כלליים שמתחרים בעוזרים של מטא.",
+      "בוטים של עסקים לא נפגעים, אבל רק אם הם רשמיים. בוט שעונה ללקוחות, קובע תורים או מקבל הזמנות לעסק שלכם ממשיך לעבוד, כל עוד הוא עובד דרך המערכת העסקית הרשמית של וואטסאפ, ישירות דרך מטא או דרך ספק מאושר. בוטים שמתחברים לוואטסאפ בדרך לא רשמית, למשל דרך מספר וואטסאפ רגיל, יכולים להיחסם בכל רגע, וגם המספר עצמו עלול להיחסם. החסימה החדשה היא רק על עוזרי AI כלליים שמתחרים בעוזרים של מטא.",
       {h: "מה זה אומר לנו"},
-      "מי שמחזיק באפליקציה מחליט מי נכנס. אם אתם בונים על וואטסאפ, תשתמשו בה למה שהיא נועדה, כמו לדבר עם הלקוחות שלכם, ותמיד תחזיקו ערוץ גיבוי."
+      "מי שמחזיק באפליקציה מחליט מי נכנס. אם אתם בונים על וואטסאפ, תשתמשו בה למה שהיא נועדה, כמו לדבר עם הלקוחות שלכם, ותמיד תחזיקו ערוץ גיבוי. אם אתם משקיעים כסף בבוט לשירות לקוחות, תוודאו שהוא רשמי ומאושר על ידי וואטסאפ, ולא כלי לא רשמי של צד שלישי."
     ],
     links: [
       {url: "https://digitaltrends.com/social-media/instinct-could-lose-whatsapp-on-december-14-but-you-can-still-text-it-elsewhere", en: "Read more", he: "לקריאה נוספת"},
