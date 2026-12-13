@@ -28,7 +28,7 @@ var POSTS = [
     date: "2026-12-10",
     tag: "AI agents",
     icon: "assets/apps/whatsapp.png",
-    image: "assets/stories/whatsapp-ai-block-2.jpg",
+    image: "assets/stories/instinct-noah-shinn-post.jpg",
     title_en: "WhatsApp is closing the door on rival AI assistants. Official business bots are safe",
     title_he: "וואטסאפ סוגרת את הדלת בפני עוזרי AI מתחרים. בוטים עסקיים רשמיים בטוחים",
     text_en: "Many people use AI assistants inside WhatsApp, to book things, pay bills or plan their day. From 14 December, in most countries, only Meta's own assistants are allowed to stay.",
@@ -69,6 +69,7 @@ var POSTS = [
         "You can keep using it on Telegram, Signal, or its own Android app."
       ]},
       {h: "Good to know"},
+      {img: "assets/stories/whatsapp-ai-block-2.jpg", alt: "AI assistant blocked, official business bot still works"},
       "Business bots are not affected, but only if they are official. A bot that answers customers, books appointments or takes orders for your business keeps working, as long as it runs on the official WhatsApp Business Platform, directly through Meta or through an approved provider. Bots that connect to WhatsApp in an unofficial way, for example through a normal WhatsApp number, can be blocked at any time, and the number can be banned too. The new block is only for general AI assistants that compete with Meta's own.",
       {h: "What it means for us"},
       "Whoever owns the app decides who gets in. If you build on WhatsApp, use it for what it's meant for, like talking to your customers, and always have a backup channel. If you spend money on a customer service bot, make sure it is official and allowed by WhatsApp, not an unofficial third party tool."
@@ -97,6 +98,7 @@ var POSTS = [
         "אפשר להמשיך להשתמש בו בטלגרם, ב Signal או באפליקציה שלו לאנדרואיד."
       ]},
       {h: "טוב לדעת"},
+      {img: "assets/stories/whatsapp-ai-block-2.jpg", alt: "עוזר AI חסום, בוט עסקי רשמי ממשיך לעבוד"},
       "בוטים של עסקים לא נפגעים, אבל רק אם הם רשמיים. בוט שעונה ללקוחות, קובע תורים או מקבל הזמנות לעסק שלכם ממשיך לעבוד, כל עוד הוא עובד דרך המערכת העסקית הרשמית של וואטסאפ, ישירות דרך מטא או דרך ספק מאושר. בוטים שמתחברים לוואטסאפ בדרך לא רשמית, למשל דרך מספר וואטסאפ רגיל, יכולים להיחסם בכל רגע, וגם המספר עצמו עלול להיחסם. החסימה החדשה היא רק על עוזרי AI כלליים שמתחרים בעוזרים של מטא.",
       {h: "מה זה אומר לנו"},
       "מי שמחזיק באפליקציה מחליט מי נכנס. אם אתם בונים על וואטסאפ, תשתמשו בה למה שהיא נועדה, כמו לדבר עם הלקוחות שלכם, ותמיד תחזיקו ערוץ גיבוי. אם אתם משקיעים כסף בבוט לשירות לקוחות, תוודאו שהוא רשמי ומאושר על ידי וואטסאפ, ולא כלי לא רשמי של צד שלישי."
