@@ -28,7 +28,7 @@ var POSTS = [
     date: "2026-12-10",
     tag: "AI agents",
     icon: "assets/apps/whatsapp.png",
-    image: "assets/stories/instinct-noah-shinn-post.jpg",
+    image: "assets/stories/instinct-whatsapp-phone.jpg",
     title_en: "WhatsApp is closing the door on rival AI assistants. Official business bots are safe",
     title_he: "וואטסאפ סוגרת את הדלת בפני עוזרי AI מתחרים. בוטים עסקיים רשמיים בטוחים",
     text_en: "Many people use AI assistants inside WhatsApp, to book things, pay bills or plan their day. From 14 December, in most countries, only Meta's own assistants are allowed to stay.",
@@ -64,6 +64,7 @@ var POSTS = [
         "Israel: the competition authority said it will ask the court for an urgent order to stop the block."
       ]},
       {h: "If you use Instinct"},
+      {img: "assets/stories/instinct-noah-shinn-post.jpg", alt: "Post by Noah Shinn, founder of Instinct"},
       {list: [
         "The agent isn't closing, it's only leaving WhatsApp.",
         "You can keep using it on Telegram, Signal, or its own Android app."
@@ -93,6 +94,7 @@ var POSTS = [
         "ישראל: רשות התחרות הודיעה שתבקש מבית הדין צו דחוף שיעצור את החסימה."
       ]},
       {h: "אם אתם משתמשים ב Instinct"},
+      {img: "assets/stories/instinct-noah-shinn-post.jpg", alt: "הפוסט של Noah Shinn, המייסד של Instinct"},
       {list: [
         "הסוכן לא נסגר, הוא רק עוזב את וואטסאפ.",
         "אפשר להמשיך להשתמש בו בטלגרם, ב Signal או באפליקציה שלו לאנדרואיד."
