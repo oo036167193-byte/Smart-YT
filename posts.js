@@ -24,6 +24,89 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "whatsapp-blocks-ai-assistants",
+    date: "2026-12-10",
+    tag: "AI agents",
+    icon: "assets/apps/whatsapp.png",
+    image: "assets/stories/whatsapp-ai-block.jpg",
+    title_en: "WhatsApp is closing the door on rival AI assistants. Your business bot is safe",
+    title_he: "וואטסאפ סוגרת את הדלת בפני עוזרי AI מתחרים. הבוט של העסק שלכם בטוח",
+    text_en: "Many people use AI assistants inside WhatsApp, to book things, pay bills or plan their day. From 14 December, in most countries, only Meta's own assistants are allowed to stay.",
+    text_he: "הרבה אנשים משתמשים בעוזרי AI בתוך וואטסאפ, כדי להזמין דברים, לשלם חשבונות או לתכנן את היום. מ 14 בדצמבר, ברוב המדינות, רק העוזרים של מטא עצמה רשאים להישאר.",
+    do_title_en: "Good to know",
+    do_title_he: "טוב לדעת",
+    do_en: [
+      "Business bots are not affected.",
+      "A bot that answers customers, books appointments or takes orders keeps working as normal.",
+      "The block is only for general AI assistants that compete with Meta's own."
+    ],
+    do_he: [
+      "בוטים של עסקים לא נפגעים.",
+      "בוט שעונה ללקוחות, קובע תורים או מקבל הזמנות ממשיך לעבוד כרגיל.",
+      "החסימה היא רק על עוזרי AI כלליים שמתחרים בעוזרים של מטא."
+    ],
+    full_en: [
+      "Many people use AI assistants inside WhatsApp, to book things, pay bills or plan their day. From 14 December, in most countries, only Meta's own assistants are allowed to stay.",
+      {h: "What's happening"},
+      {list: [
+        "Meta (the owner of WhatsApp) is blocking \"general purpose AI assistants\" from the WhatsApp Business system.",
+        "The first big name is Instinct, a popular AI agent. It stops working on WhatsApp in the UK, the US, India and most other countries.",
+        "The French assistant Twin has been told to leave by 4 January 2027.",
+        "At the same time, Meta is pushing its own AI agent, Muse, inside WhatsApp. It came to the UK on 23 November."
+      ]},
+      {h: "Where it still works"},
+      {list: [
+        "In Europe, Brazil and Turkey, regulators have already forced Meta to keep WhatsApp open to other AI assistants."
+      ]},
+      {h: "The regulators are stepping in"},
+      {list: [
+        "UK: on 9 December, the CMA (the competition regulator) opened an investigation. It says it may order Meta to let rival AI agents back, but there is no order yet.",
+        "Israel: the competition authority said it will ask the court for an urgent order to stop the block."
+      ]},
+      {h: "If you use Instinct"},
+      {list: [
+        "The agent isn't closing, it's only leaving WhatsApp.",
+        "You can keep using it on Telegram, Signal, or its own Android app."
+      ]},
+      {h: "Good to know"},
+      "Business bots are not affected. A bot that answers customers, books appointments or takes orders for your business keeps working as normal. The block is only for general AI assistants that compete with Meta's own.",
+      {h: "What it means for us"},
+      "Whoever owns the app decides who gets in. If you build on WhatsApp, use it for what it's meant for, like talking to your customers, and always have a backup channel."
+    ],
+    full_he: [
+      "הרבה אנשים משתמשים בעוזרי AI בתוך וואטסאפ, כדי להזמין דברים, לשלם חשבונות או לתכנן את היום. מ 14 בדצמבר, ברוב המדינות, רק העוזרים של מטא עצמה רשאים להישאר.",
+      {h: "מה קורה"},
+      {list: [
+        "מטא (הבעלים של וואטסאפ) חוסמת \"עוזרי AI כלליים\" מהמערכת העסקית של וואטסאפ.",
+        "השם הגדול הראשון הוא Instinct, סוכן AI פופולרי. הוא מפסיק לעבוד בוואטסאפ בבריטניה, בארה\"ב, בהודו וברוב המדינות האחרות.",
+        "העוזר הצרפתי Twin קיבל הוראה לעזוב עד 4 בינואר 2027.",
+        "במקביל מטא דוחפת את סוכן ה AI שלה, Muse, לתוך וואטסאפ. הוא הגיע לבריטניה ב 23 בנובמבר."
+      ]},
+      {h: "איפה זה עדיין עובד"},
+      {list: [
+        "באירופה, בברזיל ובטורקיה הרגולטורים כבר חייבו את מטא להשאיר את וואטסאפ פתוחה לעוזרי AI אחרים."
+      ]},
+      {h: "הרגולטורים נכנסים לתמונה"},
+      {list: [
+        "בריטניה: ב 9 בדצמבר פתחה ה CMA (רשות התחרות) בחקירה. היא אומרת שאולי תחייב את מטא להחזיר את סוכני ה AI המתחרים, אבל עדיין אין צו.",
+        "ישראל: רשות התחרות הודיעה שתבקש מבית הדין צו דחוף שיעצור את החסימה."
+      ]},
+      {h: "אם אתם משתמשים ב Instinct"},
+      {list: [
+        "הסוכן לא נסגר, הוא רק עוזב את וואטסאפ.",
+        "אפשר להמשיך להשתמש בו בטלגרם, ב Signal או באפליקציה שלו לאנדרואיד."
+      ]},
+      {h: "טוב לדעת"},
+      "בוטים של עסקים לא נפגעים. בוט שעונה ללקוחות, קובע תורים או מקבל הזמנות לעסק שלכם ממשיך לעבוד כרגיל. החסימה היא רק על עוזרי AI כלליים שמתחרים בעוזרים של מטא.",
+      {h: "מה זה אומר לנו"},
+      "מי שמחזיק באפליקציה מחליט מי נכנס. אם אתם בונים על וואטסאפ, תשתמשו בה למה שהיא נועדה, כמו לדבר עם הלקוחות שלכם, ותמיד תחזיקו ערוץ גיבוי."
+    ],
+    links: [
+      {url: "https://digitaltrends.com/social-media/instinct-could-lose-whatsapp-on-december-14-but-you-can-still-text-it-elsewhere", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp", en: "CMA investigation", he: "החקירה של ה CMA"}
+    ]
+  },
+  {
     id: "two-bank-accounts",
     date: "2026-12-02",
     tag: "Security",
