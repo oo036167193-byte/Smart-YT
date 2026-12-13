@@ -28,7 +28,7 @@ var POSTS = [
     date: "2026-12-10",
     tag: "AI agents",
     icon: "assets/apps/whatsapp.png",
-    image: "assets/stories/whatsapp-ai-block.jpg",
+    image: "assets/stories/whatsapp-ai-block-2.jpg",
     title_en: "WhatsApp is closing the door on rival AI assistants. Your business bot is safe",
     title_he: "וואטסאפ סוגרת את הדלת בפני עוזרי AI מתחרים. הבוט של העסק שלכם בטוח",
     text_en: "Many people use AI assistants inside WhatsApp, to book things, pay bills or plan their day. From 14 December, in most countries, only Meta's own assistants are allowed to stay.",
