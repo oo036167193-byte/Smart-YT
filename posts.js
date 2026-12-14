@@ -24,6 +24,89 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "gpt-6-3-astra",
+    date: "2026-12-11",
+    tag: "ChatGPT",
+    icon: "assets/apps/chatgpt.png",
+    image: "assets/stories/gpt-6-3-astra.jpg",
+    title_en: "ChatGPT can now hear, see and make videos",
+    title_he: "ChatGPT שומע, רואה ועכשיו גם עושה סרטונים",
+    text_en: "On 11 December, OpenAI launched GPT-6.3 Astra, its new top model. It is the first one that watches and listens to video and audio directly.",
+    text_he: "ב 11 בדצמבר השיקה OpenAI את GPT-6.3 Astra, המודל המוביל החדש שלה. זה הראשון שצופה ומאזין לווידאו ולאודיו ישירות.",
+    do_en: [
+      "Make videos and animations, and edit a video by following a storyboard.",
+      "Upload a recording of a meeting or a sales call, and ask how the customer really felt.",
+      "Upload your video advert, and ask if the sound and the picture work well together."
+    ],
+    do_he: [
+      "ליצור סרטונים ואנימציות, ולערוך סרטון לפי סטוריבורד.",
+      "להעלות הקלטה של פגישה או של שיחת מכירה, ולשאול מה הלקוח באמת הרגיש.",
+      "להעלות את סרטון הפרסומת שלכם, ולשאול אם הסאונד והתמונה עובדים טוב ביחד."
+    ],
+    full_en: [
+      "Until now, when you gave ChatGPT a video, it read the words and looked at a few still pictures. It missed the tone of voice, the noises in the background and the movement.",
+      "On 11 December, OpenAI launched GPT-6.3 Astra, its new top model. It is the first one that watches and listens to video and audio directly.",
+      {h: "What it can pick up"},
+      {list: [
+        "The tone of voice, for example if someone sounds unsure or annoyed.",
+        "Background noises a written transcript would miss.",
+        "Small movements between frames.",
+        "Which sound goes with which action on the screen."
+      ]},
+      {h: "What you can do with it"},
+      {list: [
+        "Make videos and animations. OpenAI says it is much better at creating and editing them than before.",
+        "Edit a video by following a storyboard (a simple plan of the scenes).",
+        "Upload a recording of a meeting or a sales call, and ask how the customer really felt.",
+        "Upload your video advert, and ask if the sound and the picture work well together.",
+        "Design websites. Testers preferred its designs in nearly 4 out of 5 tests."
+      ]},
+      {h: "Who can use it"},
+      {list: [
+        "ChatGPT Plus, Pro, Business, Edu and Enterprise.",
+        "Paid users get 3 times more use than with the last model.",
+        "Not mentioned for the free plan."
+      ]},
+      {h: "Good to know"},
+      "OpenAI says it checks transcripts of uploaded audio and video, and some video frames, for safety. Think before you upload a private recording.",
+      {h: "What it means for us"},
+      "AI is starting to understand the world more like people do, by seeing and hearing together. For business owners, this can turn a long video or call into useful notes in minutes, and make a short video or animation without a video editor."
+    ],
+    full_he: [
+      "עד עכשיו, כשנתתם ל ChatGPT סרטון, הוא קרא את המילים והסתכל על כמה תמונות בודדות. הוא פספס את הטון, את הרעשים ברקע ואת התנועה.",
+      "ב 11 בדצמבר השיקה OpenAI את GPT-6.3 Astra, המודל המוביל החדש שלה. זה הראשון שצופה ומאזין לווידאו ולאודיו ישירות.",
+      {h: "מה הוא קולט"},
+      {list: [
+        "את הטון, למשל אם מישהו נשמע לא בטוח או מעוצבן.",
+        "רעשי רקע שתמלול כתוב היה מפספס.",
+        "תנועות קטנות בין הפריימים.",
+        "איזה צליל שייך לאיזו פעולה על המסך."
+      ]},
+      {h: "מה אפשר לעשות איתו"},
+      {list: [
+        "ליצור סרטונים ואנימציות. OpenAI אומרת שהוא הרבה יותר טוב ביצירה ובעריכה שלהם מאשר קודם.",
+        "לערוך סרטון לפי סטוריבורד (תוכנית פשוטה של הסצנות).",
+        "להעלות הקלטה של פגישה או של שיחת מכירה, ולשאול מה הלקוח באמת הרגיש.",
+        "להעלות את סרטון הפרסומת שלכם, ולשאול אם הסאונד והתמונה עובדים טוב ביחד.",
+        "לעצב אתרים. בודקים העדיפו את העיצובים שלו בכמעט 4 מתוך 5 בדיקות."
+      ]},
+      {h: "מי יכול להשתמש"},
+      {list: [
+        "מנויי ChatGPT במסלולים Plus, Pro, Business, Edu ו Enterprise יכולים להשתמש בו.",
+        "משתמשים בתשלום מקבלים פי 3 יותר שימוש מאשר במודל הקודם.",
+        "לא הוזכר למסלול החינמי."
+      ]},
+      {h: "טוב לדעת"},
+      "OpenAI אומרת שהיא בודקת תמלולים של אודיו ווידאו שמעלים, וחלק מהפריימים, לצורכי בטיחות. כדאי לחשוב פעמיים לפני שמעלים הקלטה פרטית.",
+      {h: "מה זה אומר לנו"},
+      "ה AI מתחיל להבין את העולם יותר כמו בני אדם, כשהוא רואה ושומע ביחד. לבעלי עסקים, זה יכול להפוך סרטון ארוך או שיחה להערות שימושיות תוך דקות, וליצור סרטון קצר או אנימציה בלי עורך וידאו."
+    ],
+    links: [
+      {url: "https://openai.com/index/introducing-gpt-6-3-astra/", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://chatgpt.com", en: "Try it", he: "לנסות בעצמכם"}
+    ]
+  },
+  {
     id: "whatsapp-blocks-ai-assistants",
     date: "2026-12-10",
     tag: "AI agents",
