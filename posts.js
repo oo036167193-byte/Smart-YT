@@ -24,6 +24,85 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "gemini-live-agent",
+    date: "2026-12-14",
+    tag: "Google",
+    icon: "assets/apps/gemini.png",
+    image: "assets/stories/gemini-live-agent.gif",
+    title_en: "Talk to Google's AI, hang up, and it finishes the job for you",
+    title_he: "מדברים עם ה AI של גוגל, מנתקים, והוא מסיים את העבודה בשבילכם",
+    text_en: "On 14 December, Google launched the biggest upgrade yet to Gemini Live, the voice mode in the Gemini app. It's moving from an assistant that answers questions to one that gets things done.",
+    text_he: "ב 14 בדצמבר השיקה גוגל את השדרוג הגדול ביותר עד היום ל Gemini Live, מצב הדיבור באפליקציית Gemini. הוא עובר מעוזר שעונה על שאלות לעוזר שעושה דברים בשבילכם.",
+    do_title_en: "What's new",
+    do_title_he: "מה חדש",
+    do_en: [
+      "It works on several tasks while you keep talking.",
+      "Point your camera at something, and it turns it into a list in Google Sheets.",
+      "Hang up or lock your phone, and it keeps working. It sends you a message when it's done."
+    ],
+    do_he: [
+      "הוא עובד על כמה משימות בזמן שאתם ממשיכים לדבר.",
+      "מכוונים את המצלמה על משהו, והוא הופך את זה לרשימה ב Google Sheets.",
+      "מנתקים או נועלים את הטלפון, והוא ממשיך לעבוד. הוא שולח הודעה כשהוא מסיים."
+    ],
+    full_en: [
+      "Until now, asking a voice assistant to do something meant waiting in silence for one thing to finish before the next. Google wants to change that.",
+      "On 14 December, Google launched the biggest upgrade yet to Gemini Live, the voice mode in the Gemini app. It's moving from an assistant that answers questions to one that gets things done.",
+      {h: "What's new"},
+      {list: [
+        "It works on several tasks while you keep talking. For example: find a restaurant, reply to an email and add a reminder, all in one chat.",
+        "Point your camera at something, and it turns it into a list in Google Sheets.",
+        "Share your screen while you compare flights or gifts, and it puts the best options in a Google Doc.",
+        "Hang up or lock your phone, and it keeps working. It sends you a message when it's done.",
+        "Voice answers are more than 30% faster."
+      ]},
+      {h: "You stay in control"},
+      {list: [
+        "It asks for your permission before it sends an email, edits a shared document or changes a calendar invite.",
+        "You can see every step it takes, live, at the top of the screen."
+      ]},
+      {h: "How to try it"},
+      {list: [
+        "Free, on Android and iPhone, in over 70 languages.",
+        "Open the Gemini app and tap Live.",
+        "To let it keep working after you hang up, turn on the Live with Gemini notifications.",
+        "It is rolling out slowly, so you may not see it yet."
+      ]},
+      {h: "What it means for us"},
+      "For busy people, this is a real helper. You can sort your day out loud while you drive or cook, and come back later to find the work done."
+    ],
+    full_he: [
+      "עד עכשיו, לבקש מעוזר קולי לעשות משהו אמר לחכות בשקט עד שדבר אחד נגמר, ורק אז לבקש את הבא. גוגל רוצה לשנות את זה.",
+      "ב 14 בדצמבר השיקה גוגל את השדרוג הגדול ביותר עד היום ל Gemini Live, מצב הדיבור באפליקציית Gemini. הוא עובר מעוזר שעונה על שאלות לעוזר שעושה דברים בשבילכם.",
+      {h: "מה חדש"},
+      {list: [
+        "הוא עובד על כמה משימות בזמן שאתם ממשיכים לדבר. למשל: למצוא מסעדה, לענות למייל ולהוסיף תזכורת, הכל בשיחה אחת.",
+        "מכוונים את המצלמה על משהו, והוא הופך את זה לרשימה ב Google Sheets.",
+        "משתפים מסך בזמן שמשווים טיסות או מתנות, והוא מכניס את האפשרויות הכי טובות ל Google Doc.",
+        "מנתקים או נועלים את הטלפון, והוא ממשיך לעבוד. הוא שולח הודעה כשהוא מסיים.",
+        "התשובות הקוליות מהירות ביותר מ 30%."
+      ]},
+      {h: "אתם נשארים בשליטה"},
+      {list: [
+        "הוא מבקש רשות לפני שהוא שולח מייל, עורך מסמך משותף או משנה הזמנה ביומן.",
+        "אפשר לראות כל צעד שהוא עושה, בזמן אמת, בראש המסך."
+      ]},
+      {h: "איך מנסים"},
+      {list: [
+        "בחינם, באנדרואיד ובאייפון, ביותר מ 70 שפות.",
+        "פותחים את אפליקציית Gemini ולוחצים על Live.",
+        "כדי שימשיך לעבוד אחרי שמנתקים, צריך להפעיל את ההתראות של Live with Gemini.",
+        "ההשקה הדרגתית, אז ייתכן שעוד לא תראו את זה."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "לאנשים עסוקים, זה עוזר אמיתי. אפשר לסדר את היום בקול בזמן נהיגה או בישול, ולחזור אחר כך לעבודה שכבר נעשתה."
+    ],
+    links: [
+      {url: "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://gemini.google.com", en: "Try it", he: "לנסות בעצמכם"}
+    ]
+  },
+  {
     id: "cma-orders-meta-whatsapp-ai",
     date: "2026-12-14",
     tag: "AI agents",
