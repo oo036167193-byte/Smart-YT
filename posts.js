@@ -24,6 +24,100 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "pm-ai-incident-weeks-away",
+    date: "2026-12-14",
+    tag: "AI in government",
+    icon: "assets/tools/cyber-alert.png",
+    image: "assets/stories/pm-ai-weeks-away.jpg",
+    title_en: "\"A dangerous AI moment could be weeks away,\" says the Prime Minister",
+    title_he: "ראש הממשלה: \"אירוע AI מסוכן עלול להיות רחוק רק שבועות\"",
+    text_en: "The heads of the biggest AI companies know better than anyone what is coming. After a private meeting with them, the UK Prime Minister came out worried.",
+    text_he: "ראשי חברות ה AI הגדולות יודעים יותר מכולם מה מגיע. אחרי פגישה סגורה איתם, ראש ממשלת בריטניה יצא מודאג.",
+    do_title_en: "The UK's 4 rules for AI",
+    do_title_he: "4 הכללים של בריטניה ל AI",
+    do_en: [
+      "People must stay in control.",
+      "Any breach must be reported straight away.",
+      "Independent experts check the technology, and AI is kept away from bad people."
+    ],
+    do_he: [
+      "בני אדם חייבים להישאר בשליטה.",
+      "על כל פריצה צריך לדווח מיד.",
+      "מומחים בלתי תלויים בודקים את הטכנולוגיה, ומרחיקים את ה AI מאנשים רעים."
+    ],
+    full_en: [
+      "The heads of the biggest AI companies know better than anyone what is coming. After a private meeting with them, the UK Prime Minister came out worried.",
+      "On Sunday 13 December, the evening before the G20 summit in Miami (where the leaders of the world's 20 biggest economies meet), Prime Minister Andy Burnham met the heads of big tech companies for 90 minutes.",
+      {h: "Who was there"},
+      {list: [
+        "Sam Altman (OpenAI, the company behind ChatGPT).",
+        "Tim Cook (Apple).",
+        "Marc Benioff (Salesforce).",
+        "Tino Cuellar from Anthropic (the company behind Claude)."
+      ]},
+      {h: "What the Prime Minister said after"},
+      {list: [
+        "\"It is clear we are potentially months, possibly weeks, away from quite a dangerous incident.\"",
+        "One AI boss told him: \"One of the most significant moments in human history will happen during your period in office\", in the first few months of next year.",
+        "According to Downing Street, all the companies agreed to help build world agreement on AI rules."
+      ]},
+      {h: "The UK's 4 rules for AI"},
+      {list: [
+        "People must stay in control.",
+        "Any breach must be reported straight away.",
+        "Independent experts check the technology.",
+        "Use AI for good, and keep it away from bad people."
+      ]},
+      {h: "What happened at the summit"},
+      {list: [
+        "Many European leaders warned AI could lead to disaster if it is not controlled.",
+        "The US doesn't want world rules for AI. President Trump said he won't rush into rules unless China does the same: \"We're leading, and we have to keep it that way.\"",
+        "The final G20 statement didn't include the UK's AI rules."
+      ]},
+      {h: "What's next"},
+      "Next year the UK leads the G20, and the summit will be in Manchester. The Prime Minister hopes world leaders will sign a \"Manchester Compact\" on AI safety there.",
+      {h: "What it means for us"},
+      "When the people building AI tell a Prime Minister to worry, it's a sign of how fast things are moving. But the world doesn't agree yet on what to do about it."
+    ],
+    full_he: [
+      "ראשי חברות ה AI הגדולות יודעים יותר מכולם מה מגיע. אחרי פגישה סגורה איתם, ראש ממשלת בריטניה יצא מודאג.",
+      "ביום ראשון, 13 בדצמבר, ערב פסגת ה G20 במיאמי (שבה נפגשים מנהיגי 20 הכלכלות הגדולות בעולם), ראש הממשלה אנדי ברנהאם נפגש למשך 90 דקות עם ראשי חברות הטכנולוגיה הגדולות.",
+      {h: "מי היה שם"},
+      {list: [
+        "סם אלטמן מ OpenAI, החברה שמאחורי ChatGPT.",
+        "טים קוק מ Apple.",
+        "מארק בניוף מ Salesforce.",
+        "טינו קואייאר מ Anthropic, החברה שמאחורי Claude."
+      ]},
+      {h: "מה אמר ראש הממשלה אחרי הפגישה"},
+      {list: [
+        "\"ברור שאנחנו אולי חודשים, ואולי שבועות, מאירוע די מסוכן\".",
+        "אחד מראשי ה AI אמר לו: \"אחד הרגעים המשמעותיים ביותר בהיסטוריה האנושית יקרה בזמן הכהונה שלך\", בחודשים הראשונים של השנה הבאה.",
+        "לפי דאונינג סטריט, כל החברות הסכימו לעזור לבנות הסכמה עולמית על כללים ל AI."
+      ]},
+      {h: "4 הכללים של בריטניה ל AI"},
+      {list: [
+        "בני אדם חייבים להישאר בשליטה.",
+        "על כל פריצה צריך לדווח מיד.",
+        "מומחים בלתי תלויים בודקים את הטכנולוגיה.",
+        "להשתמש ב AI לטובה, ולהרחיק אותו מאנשים רעים."
+      ]},
+      {h: "מה קרה בפסגה"},
+      {list: [
+        "הרבה מנהיגים באירופה הזהירו שה AI עלול להוביל לאסון אם לא ישלטו בו.",
+        "ארה\"ב לא רוצה כללים עולמיים ל AI. הנשיא טראמפ אמר שהוא לא ימהר לחוקים אם סין לא תעשה אותו דבר: \"אנחנו מובילים, וצריך שזה יישאר כך\".",
+        "ההצהרה המסכמת של ה G20 לא כללה את הכללים של בריטניה."
+      ]},
+      {h: "מה הלאה"},
+      "בשנה הבאה בריטניה עומדת בראש ה G20, והפסגה תתקיים במנצ'סטר. ראש הממשלה מקווה שמנהיגי העולם יחתמו שם על \"Manchester Compact\" לבטיחות AI.",
+      {h: "מה זה אומר לנו"},
+      "כשמי שבונים את ה AI אומרים לראש ממשלה לדאוג, זה סימן כמה מהר הדברים זזים. אבל העולם עדיין לא מסכים מה לעשות עם זה."
+    ],
+    links: [
+      {url: "https://www.itv.com/news/2026-12-14/ai-industry-leader-tells-pm-significant-moment-in-human-history-is-coming-soon", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "gpt-6-3-astra",
     date: "2026-12-11",
     tag: "ChatGPT",
