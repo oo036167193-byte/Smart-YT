@@ -24,6 +24,84 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "cma-orders-meta-whatsapp-ai",
+    date: "2026-12-14",
+    tag: "AI agents",
+    icon: "assets/apps/whatsapp.png",
+    image: "assets/stories/instinct-whatsapp-phone.jpg",
+    title_en: "The UK orders Meta: let rival AI assistants back into WhatsApp",
+    title_he: "בריטניה מורה למטא: להחזיר את עוזרי ה AI המתחרים לוואטסאפ",
+    text_en: "On 14 December, the CMA (the UK competition regulator) ordered Meta to let other companies' AI assistants keep working on WhatsApp, for as long as its investigation lasts.",
+    text_he: "ב 14 בדצמבר הורתה ה CMA (רשות התחרות הבריטית) למטא לאפשר לעוזרי AI של חברות אחרות להמשיך לעבוד בוואטסאפ, כל עוד החקירה נגדה נמשכת.",
+    do_title_en: "Is it working again?",
+    do_title_he: "זה כבר עובד שוב?",
+    do_en: [
+      "Meta has until 21 December to change its rules.",
+      "AI assistants that left WhatsApp are allowed to message their UK users to say they're back.",
+      "Instinct hasn't said yet that it's back, so check before you use it."
+    ],
+    do_he: [
+      "למטא יש עד 21 בדצמבר לשנות את הכללים שלה.",
+      "עוזרי AI שעזבו את וואטסאפ רשאים לשלוח הודעה למשתמשים בבריטניה שהם חזרו.",
+      "Instinct עוד לא הודיע שהוא חזר, אז כדאי לבדוק לפני שמשתמשים."
+    ],
+    full_en: [
+      "Just one day after Meta started blocking rival AI assistants from WhatsApp, the UK told it to stop.",
+      "On 14 December, the CMA (the UK competition regulator) ordered Meta to let other companies' AI assistants keep working on WhatsApp, for as long as its investigation lasts.",
+      {h: "What happened"},
+      {list: [
+        "On 14 December, Meta started blocking general AI assistants, like Instinct, from WhatsApp in most countries.",
+        "The same day, the CMA ordered Meta to allow them for UK WhatsApp numbers.",
+        "They must get the same terms and prices they had before the investigation started.",
+        "The order has no end date. It stays until the investigation is over."
+      ]},
+      {h: "What both sides say"},
+      {list: [
+        "The CMA's boss, Sarah Cardell: \"We're concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp.\"",
+        "Meta says there is no reason for the CMA to step in, because people can get other AI assistants from the app stores."
+      ]},
+      {h: "Is it working again?"},
+      {list: [
+        "Meta has until 21 December to change its rules.",
+        "AI assistants that left WhatsApp are allowed to message their UK users to say they're back.",
+        "Instinct hasn't said yet that it's back, so check before you use it."
+      ]},
+      {h: "What it means for us"},
+      "A regulator can move fast when it wants to. In the UK, WhatsApp is not only Meta's playground, and the choice of AI assistant stays with you.",
+      {h: "My take"},
+      "This is not fair. It's like Google removing every website from its search except its own, just because Google built the search. WhatsApp is how almost everyone here talks, so Meta shouldn't decide which AI we're allowed to use in it."
+    ],
+    full_he: [
+      "יום אחד בלבד אחרי שמטא התחילה לחסום עוזרי AI מתחרים בוואטסאפ, בריטניה אמרה לה לעצור.",
+      "ב 14 בדצמבר הורתה ה CMA (רשות התחרות הבריטית) למטא לאפשר לעוזרי AI של חברות אחרות להמשיך לעבוד בוואטסאפ, כל עוד החקירה נגדה נמשכת.",
+      {h: "מה קרה"},
+      {list: [
+        "ב 14 בדצמבר מטא התחילה לחסום עוזרי AI כלליים, כמו Instinct, בוואטסאפ ברוב המדינות.",
+        "באותו יום, ה CMA הורתה למטא לאפשר אותם למספרי וואטסאפ בריטיים.",
+        "הם צריכים לקבל את אותם תנאים ומחירים שהיו להם לפני שהחקירה התחילה.",
+        "לצו אין תאריך סיום. הוא בתוקף עד שהחקירה תסתיים."
+      ]},
+      {h: "מה אומרים שני הצדדים"},
+      {list: [
+        "ראשת ה CMA, שרה קרדל: \"אנחנו חוששים שמטא אולי מונעת מצרכנים גישה לסוכני AI מתחרים דרך וואטסאפ\".",
+        "מטא אומרת שאין סיבה שה CMA תתערב, כי אפשר להוריד עוזרי AI אחרים מחנויות האפליקציות."
+      ]},
+      {h: "זה כבר עובד שוב?"},
+      {list: [
+        "למטא יש עד 21 בדצמבר לשנות את הכללים שלה.",
+        "עוזרי AI שעזבו את וואטסאפ רשאים לשלוח הודעה למשתמשים בבריטניה שהם חזרו.",
+        "Instinct עוד לא הודיע שהוא חזר, אז כדאי לבדוק לפני שמשתמשים."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "רגולטור יכול לפעול מהר כשהוא רוצה. בבריטניה וואטסאפ הוא לא רק מגרש המשחקים של מטא, והבחירה באיזה עוזר AI להשתמש נשארת אצלכם.",
+      {h: "דעתי"},
+      "זה לא הוגן. זה כמו שגוגל הייתה מוחקת מהחיפוש את כל האתרים חוץ משלה, רק כי היא בנתה את החיפוש. וואטסאפ הוא הדרך שבה כמעט כולם כאן מדברים, ולכן מטא לא צריכה להחליט באיזה AI מותר לנו להשתמש בתוכו."
+    ],
+    links: [
+      {url: "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "pm-ai-incident-weeks-away",
     date: "2026-12-14",
     tag: "AI in government",
