@@ -24,6 +24,80 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "chatgpt-skydive-mac",
+    date: "2026-12-14",
+    tag: "ChatGPT",
+    icon: "assets/apps/chatgpt.png",
+    image: "assets/stories/skydive-mac.jpg",
+    video: "PTuBIC_1tmc",
+    videoAt: 4,
+    title_en: "Tell your Mac what to do, and ChatGPT clicks and types for you",
+    title_he: "אומרים למק מה לעשות, ו ChatGPT לוחץ ומקליד בשבילכם",
+    text_en: "Imagine just saying \"send this file to my accountant\", and watching your computer do it by itself. OpenAI says that's now possible.",
+    text_he: "תארו לעצמכם שאתם אומרים \"תשלח את הקובץ הזה לרואה החשבון\", ורואים את המחשב עושה את זה לבד. OpenAI אומרת שזה אפשרי עכשיו.",
+    do_title_en: "Who can use it",
+    do_title_he: "מי יכול להשתמש",
+    do_en: [
+      "Mac only for now.",
+      "ChatGPT Pro users, but not in the UK or Europe.",
+      "In the UK, only with a ChatGPT Business Premium seat."
+    ],
+    do_he: [
+      "כרגע רק במק.",
+      "מנויי ChatGPT Pro, אבל לא בבריטניה ובאירופה.",
+      "בבריטניה, רק עם מנוי ChatGPT Business Premium לעסקים."
+    ],
+    full_en: [
+      "Imagine just saying \"send this file to my accountant\", and watching your computer do it by itself. OpenAI says that's now possible.",
+      "On 14 December, OpenAI launched Skydive in the ChatGPT app for Mac.",
+      {h: "How it works"},
+      {list: [
+        "It sees your screen.",
+        "You speak or type what you want.",
+        "It clicks, types and moves between apps for you.",
+        "It can also show you on the screen where to click, so you learn as you go.",
+        "OpenAI says it's over 10 times faster than ChatGPT's old way of using a computer."
+      ]},
+      {h: "Who can use it"},
+      {list: [
+        "Mac only for now.",
+        "ChatGPT Pro users, but not in the UK or Europe.",
+        "In the UK, only with a ChatGPT Business Premium seat.",
+        "No date yet for Windows, or for Pro users in the UK."
+      ]},
+      {h: "Good to know"},
+      "Even listening uses up your weekly limit. To save time, mute the mic and type instead.",
+      {h: "What it means for us"},
+      "Soon, using a computer may mean talking to it instead of clicking. For now, in the UK it's mainly for businesses."
+    ],
+    full_he: [
+      "תארו לעצמכם שאתם אומרים \"תשלח את הקובץ הזה לרואה החשבון\", ורואים את המחשב עושה את זה לבד. OpenAI אומרת שזה אפשרי עכשיו.",
+      "ב 14 בדצמבר OpenAI השיקה את Skydive באפליקציית ChatGPT למק.",
+      {h: "איך זה עובד"},
+      {list: [
+        "הוא רואה את המסך.",
+        "אתם אומרים או מקלידים מה אתם רוצים.",
+        "הוא לוחץ, מקליד ועובר בין אפליקציות בשבילכם.",
+        "הוא גם יכול לסמן לכם על המסך איפה ללחוץ, כך שאתם לומדים תוך כדי.",
+        "לפי OpenAI, הוא מהיר פי 10 ויותר מהדרך הקודמת שבה ChatGPT השתמש במחשב."
+      ]},
+      {h: "מי יכול להשתמש"},
+      {list: [
+        "כרגע רק במק.",
+        "מנויי ChatGPT Pro, אבל לא בבריטניה ובאירופה.",
+        "בבריטניה, רק עם מנוי ChatGPT Business Premium לעסקים.",
+        "אין עדיין תאריך ל Windows או למנויי Pro בבריטניה."
+      ]},
+      {h: "טוב לדעת"},
+      "גם ההאזנה עצמה צורכת מהמכסה השבועית. כדי לחסוך, אפשר להשתיק את המיקרופון ולהקליד.",
+      {h: "מה זה אומר לנו"},
+      "בקרוב, להשתמש במחשב אולי יהיה לדבר איתו במקום ללחוץ. כרגע, בבריטניה זה בעיקר לעסקים."
+    ],
+    links: [
+      {url: "https://www.igeeksblog.com/openai-skydive-chatgpt-mac/", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "meta-muse-windows",
     date: "2026-12-15",
     tag: "AI agents",
