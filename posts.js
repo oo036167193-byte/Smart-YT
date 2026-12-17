@@ -31,25 +31,25 @@ var POSTS = [
     image: "assets/stories/skydive-dock.jpg",
     video: "PTuBIC_1tmc",
     videoAt: 4,
-    title_en: "Tell your Mac what to do, and ChatGPT clicks and types for you",
-    title_he: "אומרים למק מה לעשות, ו ChatGPT לוחץ ומקליד בשבילכם",
-    text_en: "Imagine just saying \"send this file to my accountant\", and watching your computer do it by itself. OpenAI says that's now possible.",
-    text_he: "תארו לעצמכם שאתם אומרים \"תשלח את הקובץ הזה לרואה החשבון\", ורואים את המחשב עושה את זה לבד. OpenAI אומרת שזה אפשרי עכשיו.",
+    title_en: "Tell your Mac what to do, and ChatGPT clicks and types for you (Mac only)",
+    title_he: "אומרים למק מה לעשות, ו ChatGPT לוחץ ומקליד בשבילכם (רק במק)",
+    text_en: "Imagine just saying \"send this file to my accountant\", and watching your computer do it by itself. OpenAI says that's now possible. It works only on Mac.",
+    text_he: "תארו לעצמכם שאתם אומרים \"תשלח את הקובץ הזה לרואה החשבון\", ורואים את המחשב עושה את זה לבד. OpenAI אומרת שזה אפשרי עכשיו. זה עובד רק במק.",
     do_title_en: "Who can use it",
     do_title_he: "מי יכול להשתמש",
     do_en: [
-      "Mac only for now.",
+      "Only on Mac, in OpenAI's ChatGPT app for Mac. Not on Windows and not on phones.",
       "ChatGPT Pro users, but not in the UK or Europe.",
       "In the UK, only with a ChatGPT Business Premium seat."
     ],
     do_he: [
-      "כרגע רק במק.",
+      "רק במק, באפליקציית ChatGPT של OpenAI למק. לא ב Windows ולא בטלפון.",
       "מנויי ChatGPT Pro, אבל לא בבריטניה ובאירופה.",
       "בבריטניה, רק עם מנוי ChatGPT Business Premium לעסקים."
     ],
     full_en: [
       "Imagine just saying \"send this file to my accountant\", and watching your computer do it by itself. OpenAI says that's now possible.",
-      "On 14 December, OpenAI launched Skydive in the ChatGPT app for Mac.",
+      "On 14 December, OpenAI launched Skydive in the ChatGPT app for Mac. It works only on Mac, not on Windows or phones.",
       {h: "How it works"},
       {list: [
         "It sees your screen.",
@@ -60,7 +60,7 @@ var POSTS = [
       ]},
       {h: "Who can use it"},
       {list: [
-        "Mac only for now.",
+        "Only on Mac, in OpenAI's ChatGPT app for Mac. Not on Windows and not on phones.",
         "ChatGPT Pro users, but not in the UK or Europe.",
         "In the UK, only with a ChatGPT Business Premium seat.",
         "No date yet for Windows, or for Pro users in the UK."
@@ -72,7 +72,7 @@ var POSTS = [
     ],
     full_he: [
       "תארו לעצמכם שאתם אומרים \"תשלח את הקובץ הזה לרואה החשבון\", ורואים את המחשב עושה את זה לבד. OpenAI אומרת שזה אפשרי עכשיו.",
-      "ב 14 בדצמבר OpenAI השיקה את Skydive באפליקציית ChatGPT למק.",
+      "ב 14 בדצמבר OpenAI השיקה את Skydive באפליקציית ChatGPT למק. זה עובד רק במק, לא ב Windows ולא בטלפון.",
       {h: "איך זה עובד"},
       {list: [
         "הוא רואה את המסך.",
@@ -83,7 +83,7 @@ var POSTS = [
       ]},
       {h: "מי יכול להשתמש"},
       {list: [
-        "כרגע רק במק.",
+        "רק במק, באפליקציית ChatGPT של OpenAI למק. לא ב Windows ולא בטלפון.",
         "מנויי ChatGPT Pro, אבל לא בבריטניה ובאירופה.",
         "בבריטניה, רק עם מנוי ChatGPT Business Premium לעסקים.",
         "אין עדיין תאריך ל Windows או למנויי Pro בבריטניה."
