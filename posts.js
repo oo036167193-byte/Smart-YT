@@ -28,7 +28,7 @@ var POSTS = [
     date: "2026-12-14",
     tag: "AI in government",
     icon: "assets/tools/cyber-alert.png",
-    image: "assets/stories/pm-ai-weeks-away.jpg",
+    image: "assets/stories/pm-g20-uk.jpg",
     title_en: "\"A dangerous AI moment could be weeks away,\" says the Prime Minister",
     title_he: "ראש הממשלה: \"אירוע AI מסוכן עלול להיות רחוק רק שבועות\"",
     text_en: "The heads of the biggest AI companies know better than anyone what is coming. After a private meeting with them, the UK Prime Minister came out worried.",
