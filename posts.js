@@ -24,6 +24,78 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "meta-muse-windows",
+    date: "2026-12-15",
+    tag: "AI agents",
+    icon: "assets/tools/muse.png",
+    image: "assets/stories/muse-windows.jpg",
+    title_en: "Meta's AI agent Muse is now on Windows, and it works in the UK",
+    title_he: "סוכן ה AI של מטא, Muse, הגיע ל Windows, והוא עובד בבריטניה",
+    text_en: "Meta's personal AI agent, Muse, used to work on phones, Mac and the web. Now it has come to Windows computers too.",
+    text_he: "הסוכן האישי של מטא, Muse, עבד עד עכשיו בטלפונים, במק ובאתר. עכשיו הוא הגיע גם למחשבי Windows.",
+    do_title_en: "What Muse can do",
+    do_title_he: "מה Muse יודע לעשות",
+    do_en: [
+      "Book things for you and keep an eye on deals.",
+      "Fill in forms and work across websites.",
+      "Keep working on a task while you do something else."
+    ],
+    do_he: [
+      "להזמין דברים בשבילכם ולעקוב אחרי מבצעים.",
+      "למלא טפסים ולעבוד בכמה אתרים.",
+      "להמשיך לעבוד על משימה בזמן שאתם עושים משהו אחר."
+    ],
+    full_en: [
+      "Meta's personal AI agent, Muse, used to work on phones, Mac and the web. Now it has come to Windows computers too.",
+      "On 15 December, Meta released a free Muse app for Windows in the Microsoft Store.",
+      {h: "What Muse can do"},
+      {list: [
+        "Book things for you and keep an eye on deals.",
+        "Fill in forms and work across websites.",
+        "Keep working on a task while you do something else.",
+        "On your computer, it can ask for permission to find and edit your files and use your apps."
+      ]},
+      {h: "You stay in control"},
+      {list: [
+        "It asks before it spends money, sends a message or shares your information."
+      ]},
+      {h: "Who can use it"},
+      {list: [
+        "Free to download, for Windows 10 and Windows 11.",
+        "It works in the UK, since Muse launched here in November.",
+        "Meta says it's free for most needs, with paid plans for heavy use."
+      ]},
+      {h: "What it means for us"},
+      "The big AI companies are racing to get onto our computers, not just our phones. Before you let any AI agent touch your files, think about what it should and shouldn't see."
+    ],
+    full_he: [
+      "הסוכן האישי של מטא, Muse, עבד עד עכשיו בטלפונים, במק ובאתר. עכשיו הוא הגיע גם למחשבי Windows.",
+      "ב 15 בדצמבר הוציאה מטא אפליקציית Muse חינמית ל Windows, בחנות של Microsoft.",
+      {h: "מה Muse יודע לעשות"},
+      {list: [
+        "להזמין דברים בשבילכם ולעקוב אחרי מבצעים.",
+        "למלא טפסים ולעבוד בכמה אתרים.",
+        "להמשיך לעבוד על משימה בזמן שאתם עושים משהו אחר.",
+        "במחשב, הוא יכול לבקש רשות למצוא ולערוך קבצים ולהשתמש באפליקציות."
+      ]},
+      {h: "אתם נשארים בשליטה"},
+      {list: [
+        "הוא מבקש אישור לפני שהוא מוציא כסף, שולח הודעה או משתף את המידע שלכם."
+      ]},
+      {h: "מי יכול להשתמש"},
+      {list: [
+        "הורדה בחינם, ל Windows 10 ו Windows 11.",
+        "עובד בבריטניה, כי Muse הושק כאן בנובמבר.",
+        "לפי מטא, הוא חינמי לרוב השימושים, ויש מנויים לשימוש כבד."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "חברות ה AI הגדולות במירוץ להיכנס למחשבים שלנו, לא רק לטלפונים. לפני שנותנים לסוכן AI לגעת בקבצים, כדאי לחשוב מה הוא צריך לראות ומה לא."
+    ],
+    links: [
+      {url: "https://sqmagazine.co.uk/meta-muse-ai-agent-windows-pc-control/", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "gemini-live-agent",
     date: "2026-12-14",
     tag: "Google",
