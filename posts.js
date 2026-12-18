@@ -24,6 +24,85 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "claude-explore",
+    date: "2026-12-09",
+    tag: "Claude",
+    icon: "assets/apps/claude.png",
+    image: "assets/stories/claude-explore.jpg",
+    title_en: "Someone already built the tool you need. Now you can copy it in Claude",
+    title_he: "מישהו כבר בנה את הכלי שאתם צריכים. עכשיו אפשר להעתיק אותו ב Claude",
+    text_en: "On 9 December, Anthropic launched Explore in Claude. It's a page where you find tools other people built and shared, and make your own version, without writing any code.",
+    text_he: "ב 9 בדצמבר השיקה Anthropic את Explore ב Claude. זה עמוד שבו מוצאים כלים שאנשים אחרים בנו ושיתפו, ומכינים מהם גרסה משלכם, בלי לכתוב קוד.",
+    do_title_en: "How it works",
+    do_title_he: "איך זה עובד",
+    do_en: [
+      "You find a tool someone shared, like a dashboard or a calculator.",
+      "Use it as it is, or click \"Make your own\".",
+      "You get a private copy, and just tell Claude in words what to change."
+    ],
+    do_he: [
+      "מוצאים כלי שמישהו שיתף, כמו דשבורד או מחשבון.",
+      "משתמשים בו כמו שהוא, או לוחצים על הכפתור Make your own.",
+      "מקבלים עותק פרטי, ופשוט אומרים ל Claude במילים מה לשנות."
+    ],
+    full_en: [
+      "Many people build small tools with AI: a price calculator, a shift table, a sales dashboard. But each person builds for themselves, and nobody knows what already exists.",
+      "On 9 December, Anthropic launched Explore in Claude. It's a page where you find tools other people built and shared, and make your own version, without writing any code.",
+      {h: "How it works"},
+      {list: [
+        "You find a tool someone shared, like a dashboard or a calculator.",
+        "Use it as it is, or click \"Make your own\".",
+        "You get a private copy, and just tell Claude in words what to change.",
+        "The original stays the same."
+      ]},
+      {h: "Who can use it"},
+      {list: [
+        "Companies on Claude Team get their own Explore page, turned on by default.",
+        "On Enterprise, the owner has to turn it on.",
+        "There is also a public page for everyone, but it is not available in the UK or Europe.",
+        "It is still in beta, on the website and the desktop app."
+      ]},
+      {h: "Good to know"},
+      {list: [
+        "The tools on the public page are not checked by Anthropic. Each public profile is marked \"not verified by Anthropic\".",
+        "Before you connect an account or your data to a tool, ask Claude what it reads, what it saves and where it sends it.",
+        "At one company, Klaviyo, teams built over 7,000 tools like this this year."
+      ]},
+      {h: "What it means for us"},
+      "You don't have to start from zero any more. One good tool can become ten, as everyone adapts it to their own needs."
+    ],
+    full_he: [
+      "הרבה אנשים בונים כלים קטנים עם AI: מחשבון מחירים, טבלת משמרות, דשבורד מכירות. אבל כל אחד בונה לעצמו, ואף אחד לא יודע מה כבר קיים.",
+      "ב 9 בדצמבר השיקה Anthropic את Explore ב Claude. זה עמוד שבו מוצאים כלים שאנשים אחרים בנו ושיתפו, ומכינים מהם גרסה משלכם, בלי לכתוב קוד.",
+      {h: "איך זה עובד"},
+      {list: [
+        "מוצאים כלי שמישהו שיתף, כמו דשבורד או מחשבון.",
+        "משתמשים בו כמו שהוא, או לוחצים על הכפתור Make your own.",
+        "מקבלים עותק פרטי, ופשוט אומרים ל Claude במילים מה לשנות.",
+        "המקור נשאר בלי שינוי."
+      ]},
+      {h: "מי יכול להשתמש"},
+      {list: [
+        "חברות במסלול Claude Team מקבלות עמוד Explore משלהן, שדולק כברירת מחדל.",
+        "ב Enterprise, הבעלים צריכים להדליק אותו.",
+        "יש גם עמוד ציבורי לכולם, אבל הוא לא זמין בבריטניה ובאירופה.",
+        "זה עדיין בבטא, באתר ובאפליקציה למחשב."
+      ]},
+      {h: "טוב לדעת"},
+      {list: [
+        "את הכלים בעמוד הציבורי Anthropic לא בודקת. על כל פרופיל ציבורי מופיע הסימון not verified by Anthropic שאומר שהוא לא נבדק.",
+        "לפני שמחברים חשבון או נתונים לכלי, כדאי לשאול את Claude מה הוא קורא, מה הוא שומר ולאן הוא שולח.",
+        "בחברה אחת, Klaviyo, הצוותים בנו השנה מעל 7,000 כלים כאלה."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "לא צריך להתחיל יותר מאפס. כלי טוב אחד יכול להפוך לעשרה, כשכל אחד מתאים אותו לצרכים שלו."
+    ],
+    links: [
+      {url: "https://claude.com/changelog/explore-is-now-in-beta", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://claude.ai/explore", en: "Try it", he: "לנסות בעצמכם"}
+    ]
+  },
+  {
     id: "chatgpt-skydive-mac",
     date: "2026-12-14",
     tag: "ChatGPT",
