@@ -24,6 +24,89 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "claude-quick-write",
+    date: "2026-12-17",
+    tag: "Claude",
+    icon: "assets/apps/claude.png",
+    image: "assets/stories/claude-quick-write.jpg",
+    clip: "assets/stories/claude-quick-write.mp4",
+    title_en: "Stop typing: now you can talk to any program on your computer with Claude",
+    title_he: "די להקליד: עכשיו אפשר לדבר לכל תוכנה במחשב עם Claude",
+    text_en: "Typing emails, messages and documents takes time. Now you can just hold one key, talk, and your words appear, in almost any program.",
+    text_he: "להקליד מיילים, הודעות ומסמכים לוקח זמן. עכשיו אפשר פשוט להחזיק מקש אחד, לדבר, והמילים מופיעות, כמעט בכל תוכנה.",
+    do_title_en: "How it works",
+    do_title_he: "איך זה עובד",
+    do_en: [
+      "Click where you want to write, in an email, WhatsApp Web, Word or any website.",
+      "Hold your shortcut key and talk.",
+      "Let go, and your words appear, cleaned up."
+    ],
+    do_he: [
+      "לוחצים איפה שרוצים לכתוב, במייל, ב WhatsApp Web, ב Word או בכל אתר.",
+      "מחזיקים את מקש הקיצור ומדברים.",
+      "עוזבים, והמילים מופיעות, מסודרות."
+    ],
+    full_en: [
+      "Typing emails, messages and documents takes time. Now you can just hold one key, talk, and your words appear, in almost any program.",
+      "On 17 December, Anthropic added Quick write to the Claude desktop app. It's in beta for now.",
+      {h: "How it works"},
+      {list: [
+        "Click where you want to write, in an email, WhatsApp Web, Word or any website.",
+        "Hold your shortcut key and talk.",
+        "Let go, and your words appear, cleaned up.",
+        "If you change your mind mid-sentence (\"at 3, actually, make it 4\"), it writes only what you meant: \"at 4\".",
+        "A second shortcut lets you ask Claude to write or fix the text for you."
+      ]},
+      {h: "How to turn it on"},
+      {list: [
+        "It works only in the Claude desktop app (Windows, Mac or Linux), not on the website.",
+        "Open Settings, then Desktop app, and turn on \"Quick write\".",
+        "Choose the shortcut key you want. You can set it yourself.",
+        "On a Mac, allow microphone and accessibility access when asked.",
+        "Free, Pro, Max and Ultra plans."
+      ]},
+      {h: "Good to know"},
+      {list: [
+        "Each recording can be up to 2 minutes.",
+        "Your voice is sent to Anthropic for a short time, and the cleaned-up text is saved."
+      ]},
+      {h: "What it means for us"},
+      "It seems all the AI companies are now racing for our voice. Google, OpenAI and now Anthropic all want us to talk to the computer instead of typing. For busy business owners, that can mean a lot of saved time."
+    ],
+    full_he: [
+      "להקליד מיילים, הודעות ומסמכים לוקח זמן. עכשיו אפשר פשוט להחזיק מקש אחד, לדבר, והמילים מופיעות, כמעט בכל תוכנה.",
+      "ב 17 בדצמבר Anthropic הוסיפה את Quick write לאפליקציית Claude למחשב. כרגע זה בבטא.",
+      {h: "איך זה עובד"},
+      {list: [
+        "לוחצים איפה שרוצים לכתוב, במייל, ב WhatsApp Web, ב Word או בכל אתר.",
+        "מחזיקים את מקש הקיצור ומדברים.",
+        "עוזבים, והמילים מופיעות, מסודרות.",
+        "אם התחרטתם באמצע (\"ב 3, בעצם ב 4\"), הוא כותב רק את מה שהתכוונתם: \"ב 4\".",
+        "קיצור שני מאפשר לבקש מ Claude לכתוב או לתקן את הטקסט בשבילכם."
+      ]},
+      {h: "איך מדליקים"},
+      {list: [
+        "זה עובד רק באפליקציית Claude למחשב, לא באתר. יש גרסה ל Windows, ל Mac ול Linux.",
+        "פותחים Settings, נכנסים ל Desktop app, ומדליקים את Quick write.",
+        "בוחרים את מקש הקיצור שרוצים. אפשר להגדיר אותו לבד.",
+        "במק, מאשרים גישה למיקרופון ול Accessibility כשמתבקשים.",
+        "בתוכניות Free, Pro, Max ו Ultra."
+      ]},
+      {h: "טוב לדעת"},
+      {list: [
+        "כל הקלטה יכולה להיות עד 2 דקות.",
+        "הקול שלכם נשלח ל Anthropic לזמן קצר, והטקסט המסודר נשמר."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "נראה שכל חברות ה AI במרדף אחרי הקול שלנו. גוגל, OpenAI ועכשיו Anthropic, כולן רוצות שנדבר עם המחשב במקום להקליד. לבעלי עסקים עסוקים, זה יכול לחסוך הרבה זמן."
+    ],
+    links: [
+      {url: "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://claude.com/resources/articles/talk-instead-of-type", en: "Anthropic's guide", he: "המדריך של Anthropic"},
+      {url: "https://claude.ai/download", en: "Download Claude", he: "להורדת Claude"}
+    ]
+  },
+  {
     id: "claude-explore",
     date: "2026-12-09",
     tag: "Claude",
