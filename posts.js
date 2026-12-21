@@ -24,6 +24,72 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "openai-codex-oversight-study",
+    date: "2026-12-18",
+    tag: "AI agents",
+    icon: "assets/apps/chatgpt.png",
+    image: "assets/stories/codex-research-decisions.jpg",
+    title_en: "Even OpenAI's own experts don't always know what their AI did",
+    title_he: "אפילו המומחים של OpenAI לא תמיד יודעים מה ה AI שלהם עשה",
+    text_en: "AI agents now do a lot of work by themselves. But do the people using them really know what the AI decided along the way? OpenAI checked its own staff, and the answer is worrying.",
+    text_he: "סוכני AI עושים היום הרבה עבודה לבד. אבל האם מי שמשתמש בהם באמת יודע מה ה AI החליט בדרך? OpenAI בדקה את העובדים שלה, והתשובה מדאיגה.",
+    do_title_en: "What they found",
+    do_title_he: "מה הם מצאו",
+    do_en: [
+      "Between April and November, Codex made 16 times more decisions in OpenAI's research.",
+      "43% of the time, the researchers said they weren't sure what their AI agent had done.",
+      "On the most important decisions, they were right only 51% of the time."
+    ],
+    do_he: [
+      "בין אפריל לנובמבר, Codex קיבל פי 16 יותר החלטות במחקר של OpenAI.",
+      "ב 43% מהמקרים החוקרים אמרו שהם לא בטוחים מה סוכן ה AI שלהם עשה.",
+      "בהחלטות הכי חשובות הם צדקו רק ב 51% מהמקרים."
+    ],
+    full_en: [
+      "AI agents now do a lot of work by themselves. But do the people using them really know what the AI decided along the way? OpenAI checked its own staff, and the answer is worrying.",
+      "On 18 December, OpenAI published a study about its own researchers and Codex, its AI agent for writing code.",
+      {h: "What they found"},
+      {list: [
+        "Between April and November, Codex made 16 times more decisions in OpenAI's research. That's twice as fast as its use grew.",
+        "OpenAI asked 94 of its researchers what their AI agent had actually done.",
+        "43% of the time, they said they weren't sure.",
+        "On the most important decisions, they were right only 51% of the time. Guessing would give 33%.",
+        "Codex told them about only 60% of its important decisions."
+      ]},
+      {h: "Why it matters"},
+      {list: [
+        "The researchers objected to only about 6% of the AI's decisions.",
+        "But OpenAI warns this may simply mean they didn't know what the AI had done.",
+        "OpenAI says more research is needed to know if human checking is enough as the AI gets better."
+      ]},
+      {h: "What it means for us"},
+      "If the experts who build AI can't always follow it, the rest of us need to be careful too. When an AI agent works for you, always ask it to explain what it did and why."
+    ],
+    full_he: [
+      "סוכני AI עושים היום הרבה עבודה לבד. אבל האם מי שמשתמש בהם באמת יודע מה ה AI החליט בדרך? OpenAI בדקה את העובדים שלה, והתשובה מדאיגה.",
+      "ב 18 בדצמבר פרסמה OpenAI מחקר על החוקרים שלה ועל Codex, סוכן ה AI שלה לכתיבת קוד.",
+      {h: "מה הם מצאו"},
+      {list: [
+        "בין אפריל לנובמבר, Codex קיבל פי 16 יותר החלטות במחקר של OpenAI. זה פי 2 מהר יותר מהגידול בשימוש בו.",
+        "OpenAI שאלה 94 מהחוקרים שלה מה סוכן ה AI שלהם עשה בפועל.",
+        "ב 43% מהמקרים הם אמרו שהם לא בטוחים.",
+        "בהחלטות הכי חשובות הם צדקו רק ב 51% מהמקרים. ניחוש היה נותן 33%.",
+        "Codex סיפר להם רק על 60% מההחלטות החשובות שלו."
+      ]},
+      {h: "למה זה חשוב"},
+      {list: [
+        "החוקרים התנגדו רק לכ 6% מההחלטות של ה AI.",
+        "אבל OpenAI מזהירה שאולי זה פשוט כי הם לא ידעו מה ה AI עשה.",
+        "OpenAI אומרת שצריך עוד מחקר כדי לדעת אם הפיקוח האנושי מספיק ככל שה AI משתפר."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "אם המומחים שבונים את ה AI לא תמיד מצליחים לעקוב אחריו, גם אנחנו צריכים להיזהר. כשסוכן AI עובד בשבילכם, תמיד תבקשו ממנו להסביר מה הוא עשה ולמה."
+    ],
+    links: [
+      {url: "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "claude-live-translation",
     date: "2026-12-17",
     tag: "Claude",
