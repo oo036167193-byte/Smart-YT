@@ -24,6 +24,73 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "claude-live-translation",
+    date: "2026-12-17",
+    tag: "Claude",
+    icon: "assets/apps/claude.png",
+    image: "assets/stories/claude-live-translation.jpg",
+    title_en: "Two languages, one phone: Claude now translates your conversation out loud",
+    title_he: "שתי שפות, טלפון אחד: Claude מתרגם עכשיו את השיחה בקול",
+    text_en: "Talking to someone who doesn't speak your language is hard, at a shop, with a supplier, or on holiday. Now Claude can stand in the middle and translate.",
+    text_he: "לדבר עם מישהו שלא מדבר את השפה שלכם זה קשה, בחנות, עם ספק או בחופשה. עכשיו Claude יכול לעמוד באמצע ולתרגם.",
+    do_title_en: "How it works",
+    do_title_he: "איך זה עובד",
+    do_en: [
+      "Ask Claude to help you talk with someone in another language.",
+      "Put the phone between you.",
+      "Each person speaks in their own language, and Claude says it out loud in the other one."
+    ],
+    do_he: [
+      "מבקשים מ Claude לעזור לדבר עם מישהו בשפה אחרת.",
+      "שמים את הטלפון ביניכם.",
+      "כל אחד מדבר בשפה שלו, ו Claude אומר את זה בקול בשפה של השני."
+    ],
+    full_en: [
+      "Talking to someone who doesn't speak your language is hard, at a shop, with a supplier, or on holiday. Now Claude can stand in the middle and translate.",
+      "On 17 December, Anthropic added live translation to the Claude app for iPhone and Android. It's in beta.",
+      {h: "How it works"},
+      {list: [
+        "Open a chat in the Claude app.",
+        "Ask Claude to help you talk with someone in another language.",
+        "Put the phone between you.",
+        "Each person speaks in their own language, and Claude says it out loud in the other one."
+      ]},
+      {h: "Who can use it"},
+      {list: [
+        "iPhone and Android.",
+        "Claude Pro, Max and Ultra plans.",
+        "50 languages."
+      ]},
+      "Also new in the same update: voice mode now works in 50 languages, up from 15, and dictation in 60 languages, up from 23.",
+      {h: "What it means for us"},
+      "Language is becoming less of a wall. For business owners who work with suppliers or customers abroad, a phone may be all you need to understand each other."
+    ],
+    full_he: [
+      "לדבר עם מישהו שלא מדבר את השפה שלכם זה קשה, בחנות, עם ספק או בחופשה. עכשיו Claude יכול לעמוד באמצע ולתרגם.",
+      "ב 17 בדצמבר הוסיפה Anthropic תרגום חי לאפליקציית Claude לאייפון ולאנדרואיד. זה בבטא.",
+      {h: "איך זה עובד"},
+      {list: [
+        "פותחים צ'אט באפליקציית Claude.",
+        "מבקשים מ Claude לעזור לדבר עם מישהו בשפה אחרת.",
+        "שמים את הטלפון ביניכם.",
+        "כל אחד מדבר בשפה שלו, ו Claude אומר את זה בקול בשפה של השני."
+      ]},
+      {h: "מי יכול להשתמש"},
+      {list: [
+        "אייפון ואנדרואיד.",
+        "בתוכניות Claude Pro, Max ו Ultra.",
+        "50 שפות."
+      ]},
+      "עוד חדש באותו עדכון: מצב הקול עובד עכשיו ב 50 שפות במקום 15, וההכתבה ב 60 שפות במקום 23.",
+      {h: "מה זה אומר לנו"},
+      "השפה הופכת לפחות חומה. לבעלי עסקים שעובדים עם ספקים או לקוחות מחו\"ל, אולי טלפון הוא כל מה שצריך כדי להבין אחד את השני."
+    ],
+    links: [
+      {url: "https://claude.com/resources/articles/talk-instead-of-type", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://claude.ai/download", en: "Download Claude", he: "להורדת Claude"}
+    ]
+  },
+  {
     id: "codex-streamer-mode",
     date: "2026-12-19",
     tag: "Security",
