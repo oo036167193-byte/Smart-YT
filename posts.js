@@ -24,6 +24,72 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "codex-streamer-mode",
+    date: "2026-12-19",
+    tag: "Security",
+    icon: "assets/tools/lock.png",
+    image: "assets/stories/codex-streamer-mode.jpg",
+    title_en: "Sharing your screen? Codex now hides your passwords",
+    title_he: "משתפים מסך? Codex מסתיר עכשיו את הסיסמאות שלכם",
+    text_en: "Many people share their screen in meetings, or stream live while they work with AI. One wrong moment, and a password or a phone number can show up for everyone to see.",
+    text_he: "הרבה אנשים משתפים מסך בפגישות, או משדרים בשידור חי בזמן שהם עובדים עם AI. רגע אחד לא נכון, וסיסמה או מספר טלפון יכולים להופיע מול כולם.",
+    do_title_en: "What it hides",
+    do_title_he: "מה הוא מסתיר",
+    do_en: [
+      "Passwords.",
+      "Email addresses and phone numbers.",
+      "IP addresses, API keys and sensitive settings."
+    ],
+    do_he: [
+      "סיסמאות.",
+      "כתובות מייל ומספרי טלפון.",
+      "כתובות IP, מפתחות API והגדרות רגישות."
+    ],
+    full_en: [
+      "Many people share their screen in meetings, or stream live while they work with AI. One wrong moment, and a password or a phone number can show up for everyone to see.",
+      "On 19 December, OpenAI turned on a new \"streamer mode\" in Codex, its AI tool for writing code.",
+      {h: "What it hides"},
+      {list: [
+        "Passwords.",
+        "Email addresses and phone numbers.",
+        "IP addresses (your computer's address on the internet).",
+        "API keys (secret codes that connect apps).",
+        "Sensitive settings."
+      ]},
+      {h: "Good to know"},
+      {list: [
+        "It may not catch everything, so still check your screen before you share it.",
+        "OpenAI didn't explain how it finds the private details.",
+        "Claude has a similar feature in beta, called Broadcast mode, in the desktop app."
+      ]},
+      {h: "What it means for us"},
+      "More and more people show their work live. AI tools are starting to protect us from small mistakes that can cost a lot."
+    ],
+    full_he: [
+      "הרבה אנשים משתפים מסך בפגישות, או משדרים בשידור חי בזמן שהם עובדים עם AI. רגע אחד לא נכון, וסיסמה או מספר טלפון יכולים להופיע מול כולם.",
+      "ב 19 בדצמבר הדליקה OpenAI מצב חדש בשם streamer mode ב Codex, כלי ה AI שלה לכתיבת קוד.",
+      {h: "מה הוא מסתיר"},
+      {list: [
+        "סיסמאות.",
+        "כתובות מייל ומספרי טלפון.",
+        "כתובות IP, כלומר הכתובת של המחשב שלכם באינטרנט.",
+        "מפתחות API, כלומר קודים סודיים שמחברים בין אפליקציות.",
+        "הגדרות רגישות."
+      ]},
+      {h: "טוב לדעת"},
+      {list: [
+        "הוא עלול לא לתפוס הכל, אז עדיין כדאי לבדוק את המסך לפני שמשתפים.",
+        "OpenAI לא הסבירה איך הוא מזהה את הפרטים הפרטיים.",
+        "גם ל Claude יש תכונה דומה בבטא באפליקציה למחשב, שנקראת Broadcast mode."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "יותר ויותר אנשים מראים את העבודה שלהם בשידור חי. כלי ה AI מתחילים להגן עלינו מטעויות קטנות שיכולות לעלות ביוקר."
+    ],
+    links: [
+      {url: "https://dev.to/alifar/openai-engineer-says-codex-streamer-mode-is-live-with-details-still-limited-5hmb", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "claude-home-screen-widgets",
     date: "2026-12-14",
     tag: "Claude",
