@@ -24,6 +24,102 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "claude-home-screen-widgets",
+    date: "2026-12-14",
+    tag: "Claude",
+    icon: "assets/apps/claude.png",
+    image: "assets/stories/claude-widgets.jpg",
+    clip: "assets/stories/claude-widgets.mp4",
+    video: "Vyf_xvsn4Os",
+    videoAt: 6,
+    title_en: "Tell Claude what you want to see, and it builds a widget for your phone",
+    title_he: "אומרים ל Claude מה רוצים לראות, והוא בונה ווידג'ט לטלפון",
+    text_en: "Widgets are the little boxes on your phone's Home Screen, like the weather or the clock. Now you can ask Claude to make your own.",
+    text_he: "ווידג'טים הם הריבועים הקטנים במסך הבית של הטלפון, כמו מזג האוויר או השעון. עכשיו אפשר לבקש מ Claude לבנות ווידג'ט משלכם.",
+    do_title_en: "Ideas from Anthropic",
+    do_title_he: "רעיונות מ Anthropic",
+    do_en: [
+      "Your next meeting, what you need to know for it, and a button to join.",
+      "A countdown to a launch, with the list of what's left to do.",
+      "Your shop's orders from a spreadsheet."
+    ],
+    do_he: [
+      "הפגישה הבאה, מה צריך לדעת לקראתה, וכפתור להצטרף.",
+      "ספירה לאחור עד השקה, עם רשימה של מה שנשאר לעשות.",
+      "ההזמנות של החנות שלכם מגיליון."
+    ],
+    full_en: [
+      "Widgets are the little boxes on your phone's Home Screen, like the weather or the clock. Until now you could only use the ones that apps come with. Now you can ask Claude to make your own.",
+      "On 14 December, Anthropic added Home Screen widgets to the Claude app for iPhone, iPad and Android. It's in beta.",
+      {h: "How it works"},
+      {list: [
+        "Tell Claude what you want to see and how it should look.",
+        "Claude can pull in information from one app you connect, like your calendar or a spreadsheet.",
+        "Want to change something? Just ask.",
+        "When you're happy, add it to your Home Screen."
+      ]},
+      {h: "Ideas from Anthropic"},
+      {list: [
+        "Your next meeting, what you need to know for it, and a button to join.",
+        "A countdown to a launch, with the list of what's left to do.",
+        "Your shop's orders from a spreadsheet. On Android you can even ask questions about them, right in the widget."
+      ]},
+      {h: "Good to know"},
+      {list: [
+        "Widgets update every 15 to 60 minutes, even when the Claude app is closed.",
+        "If you don't open the app for 7 days, the updates stop until you open it again.",
+        "Making a widget, and its updates, count towards your plan's usage limits.",
+        "You can't share widgets yet, and most health and money apps can't be connected."
+      ]},
+      {h: "Who can use it"},
+      {list: [
+        "Claude Pro, Max and Ultra plans, not the free plan.",
+        "iPhone or iPad with iOS 26.4 or later, or Android 12 or later.",
+        "Update the Claude app, then ask: \"Make me a Home Screen widget with...\""
+      ]},
+      "To add it on iPhone: touch and hold your Home Screen, tap Edit, then Add Widget, then Claude. Swipe to Widgets and tap Add Widget. Then tap Choose and pick yours.",
+      {h: "What it means for us"},
+      "Your phone can now show exactly what matters to your business, without building an app. Your orders, your meetings and your tasks, all on the Home Screen."
+    ],
+    full_he: [
+      "ווידג'טים הם הריבועים הקטנים במסך הבית של הטלפון, כמו מזג האוויר או השעון. עד עכשיו אפשר היה להשתמש רק במה שהאפליקציות מביאות. עכשיו אפשר לבקש מ Claude לבנות ווידג'ט משלכם.",
+      "ב 14 בדצמבר הוסיפה Anthropic ווידג'טים למסך הבית באפליקציית Claude לאייפון, לאייפד ולאנדרואיד. זה בבטא.",
+      {h: "איך זה עובד"},
+      {list: [
+        "אומרים ל Claude מה רוצים לראות ואיך זה צריך להיראות.",
+        "Claude יכול להביא מידע מאפליקציה אחת שמחברים, כמו היומן או גיליון.",
+        "רוצים לשנות משהו? פשוט מבקשים.",
+        "כשמרוצים, מוסיפים אותו למסך הבית."
+      ]},
+      {h: "רעיונות מ Anthropic"},
+      {list: [
+        "הפגישה הבאה, מה צריך לדעת לקראתה, וכפתור להצטרף.",
+        "ספירה לאחור עד השקה, עם רשימה של מה שנשאר לעשות.",
+        "ההזמנות של החנות שלכם מגיליון. באנדרואיד אפשר אפילו לשאול עליהן שאלות, ישר מהווידג'ט."
+      ]},
+      {h: "טוב לדעת"},
+      {list: [
+        "הווידג'טים מתעדכנים כל 15 עד 60 דקות, גם כשאפליקציית Claude סגורה.",
+        "אם לא פותחים את האפליקציה 7 ימים, העדכונים נעצרים עד שפותחים אותה שוב.",
+        "יצירת ווידג'ט, וגם העדכונים שלו, נספרים במכסת השימוש של התוכנית.",
+        "עוד אי אפשר לשתף ווידג'טים, ורוב אפליקציות הבריאות והכסף לא ניתנות לחיבור."
+      ]},
+      {h: "מי יכול להשתמש"},
+      {list: [
+        "בתוכניות Claude Pro, Max ו Ultra, לא במסלול החינמי.",
+        "אייפון או אייפד עם iOS 26.4 ומעלה, או אנדרואיד 12 ומעלה.",
+        "מעדכנים את אפליקציית Claude, ומבקשים: ⁦\"Make me a Home Screen widget with...\"⁩"
+      ]},
+      "להוספה באייפון: לוחצים לחיצה ארוכה על מסך הבית, Edit, ואז Add Widget, ואז Claude. מחליקים ל Widgets ולוחצים Add Widget. ואז Choose ובוחרים את שלכם.",
+      {h: "מה זה אומר לנו"},
+      "הטלפון יכול עכשיו להראות בדיוק את מה שחשוב לעסק שלכם, בלי לבנות אפליקציה. ההזמנות, הפגישות והמשימות, הכל במסך הבית."
+    ],
+    links: [
+      {url: "https://claude.com/resources/articles/make-widgets", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://www.youtube.com/watch?v=Vyf_xvsn4Os", en: "Watch the video", he: "לצפייה בסרטון"}
+    ]
+  },
+  {
     id: "claude-quick-write",
     date: "2026-12-17",
     tag: "Claude",
