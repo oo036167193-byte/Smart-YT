@@ -30,9 +30,9 @@ var POSTS = [
     icon: "assets/apps/gmail.png",
     image: "assets/stories/claude-multiple-google-accounts.jpg",
     title_en: "One Claude, all your Google accounts: Gmail, Calendar and Drive",
-    title_he: "Claude אחד, כל חשבונות ה Google שלכם: Gmail, יומן ו Drive",
+    title_he: "Claude אחד, כל חשבונות ה Google שלכם: Gmail, יומן וגוגל דרייב",
     text_en: "On 16 December, Anthropic made it possible to connect several Google accounts to Claude, in Gmail, Google Calendar and Google Drive.",
-    text_he: "ב 16 בדצמבר Anthropic איפשרה לחבר ל Claude כמה חשבונות Google, ב Gmail, ב Google Calendar וב Google Drive.",
+    text_he: "מ 16 בדצמבר Anthropic מאפשרת לחבר ל Claude כמה חשבונות Google, ב Gmail, ביומן גוגל ובגוגל דרייב.",
     do_title_en: "What you can do with it",
     do_title_he: "מה אפשר לעשות עם זה",
     do_en: [
@@ -43,7 +43,7 @@ var POSTS = [
     do_he: [
       "לחפש בכל תיבות המייל בצ'אט אחד.",
       "למצוא זמן פנוי בכל היומנים ביחד.",
-      "לחפש קבצים בכל ה Google Drive שלכם ביחד."
+      "לחפש קבצים בכל הגוגל דרייב שלכם ביחד."
     ],
     full_en: [
       "Most people have more than one Google account: one for home, one for work, and maybe an old one from a past business. Until now, Claude could connect to only one of them. Connecting a second one simply replaced the first.",
@@ -76,19 +76,19 @@ var POSTS = [
     ],
     full_he: [
       "לרוב האנשים יש יותר מחשבון Google אחד: אחד לבית, אחד לעבודה, ואולי עוד אחד מעסק קודם. עד עכשיו Claude ידע להתחבר רק לאחד מהם. חיבור של חשבון שני פשוט החליף את הראשון.",
-      "ב 16 בדצמבר Anthropic תיקנה את זה. עכשיו אפשר לחבר ל Claude כמה חשבונות Google, ב Gmail, ב Google Calendar וב Google Drive.",
+      "ב 16 בדצמבר Anthropic תיקנה את זה. עכשיו אפשר לחבר ל Claude כמה חשבונות Google, ב Gmail, ביומן גוגל ובגוגל דרייב.",
       {h: "מה אפשר לעשות עם זה"},
       {list: [
         "לחפש בכל תיבות המייל בצ'אט אחד.",
         "למצוא זמן פנוי בכל היומנים ביחד.",
-        "לחפש קבצים בכל ה Google Drive שלכם ביחד.",
+        "לחפש קבצים בכל הגוגל דרייב שלכם ביחד.",
         "לבקש מ Claude לבדוק תיבה ישנה שלא פתחתם הרבה זמן, ולהגיד לכם מה מחכה לתשובה.",
         "כבר לא צריך שירותים חיצוניים שישבו באמצע בין Claude לחשבונות שלכם."
       ]},
       {h: "איך עושים את זה"},
       {list: [
         "במחשב: נכנסים ל Claude, ואז Settings, ואז Plugins.",
-        "בוחרים Gmail, Google Calendar או Google Drive.",
+        "בוחרים Gmail, יומן גוגל או גוגל דרייב.",
         "מתחת לחשבון שכבר מחובר, לוחצים \u2066\"Add another account\"\u2069.",
         "מתחברים לחשבון ה Google השני ומאשרים.",
         "עושים את אותו דבר בכל כלי שרוצים. כל אחד מתווסף בנפרד.",
