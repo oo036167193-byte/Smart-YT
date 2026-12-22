@@ -24,6 +24,90 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "claude-multiple-google-accounts",
+    date: "2026-12-16",
+    tag: "Claude",
+    icon: "assets/apps/gmail.png",
+    image: "assets/stories/claude-multiple-google-accounts.jpg",
+    title_en: "One Claude, all your Google accounts: Gmail, Calendar and Drive",
+    title_he: "Claude אחד, כל חשבונות ה Google שלכם: Gmail, יומן ו Drive",
+    text_en: "On 16 December, Anthropic made it possible to connect several Google accounts to Claude, in Gmail, Google Calendar and Google Drive.",
+    text_he: "ב 16 בדצמבר Anthropic איפשרה לחבר ל Claude כמה חשבונות Google, ב Gmail, ב Google Calendar וב Google Drive.",
+    do_title_en: "What you can do with it",
+    do_title_he: "מה אפשר לעשות עם זה",
+    do_en: [
+      "Search all your inboxes in one chat.",
+      "Find a free time across all your calendars.",
+      "Search files in all your Google Drives together."
+    ],
+    do_he: [
+      "לחפש בכל תיבות המייל בצ'אט אחד.",
+      "למצוא זמן פנוי בכל היומנים ביחד.",
+      "לחפש קבצים בכל ה Google Drive שלכם ביחד."
+    ],
+    full_en: [
+      "Most people have more than one Google account: one for home, one for work, and maybe an old one from a past business. Until now, Claude could connect to only one of them. Connecting a second one simply replaced the first.",
+      "On 16 December, Anthropic fixed this. Now you can connect several Google accounts to Claude, in Gmail, Google Calendar and Google Drive.",
+      {h: "What you can do with it"},
+      {list: [
+        "Search all your inboxes in one chat.",
+        "Find a free time across all your calendars.",
+        "Search files in all your Google Drives together.",
+        "Ask Claude to check an old inbox you haven't opened for a while, and tell you what needs an answer.",
+        "No need any more for outside services that sat between Claude and your accounts."
+      ]},
+      {h: "How to do it"},
+      {list: [
+        "On the computer: open Claude, go to Settings, then Plugins.",
+        "Choose Gmail, Google Calendar or Google Drive.",
+        "Under the account that's already connected, click \"Add another account\".",
+        "Sign in to the other Google account and approve.",
+        "Do the same for each tool you want. Each one is added separately.",
+        "On the phone it's similar, through the plus button next to the text box.",
+        "Give each account a name, like \"Work\" or \"Home\", so Claude knows which is which."
+      ]},
+      {h: "Who can use it"},
+      {list: [
+        "Free, Pro and Max plans, in beta.",
+        "On the website, the desktop app, iPhone and Android."
+      ]},
+      {h: "What it means for us"},
+      "Claude is getting better fast, and every update like this replaces another outside tool people used to pay for. It's worth checking from time to time what it can already do by itself."
+    ],
+    full_he: [
+      "לרוב האנשים יש יותר מחשבון Google אחד: אחד לבית, אחד לעבודה, ואולי עוד אחד מעסק קודם. עד עכשיו Claude ידע להתחבר רק לאחד מהם. חיבור של חשבון שני פשוט החליף את הראשון.",
+      "ב 16 בדצמבר Anthropic תיקנה את זה. עכשיו אפשר לחבר ל Claude כמה חשבונות Google, ב Gmail, ב Google Calendar וב Google Drive.",
+      {h: "מה אפשר לעשות עם זה"},
+      {list: [
+        "לחפש בכל תיבות המייל בצ'אט אחד.",
+        "למצוא זמן פנוי בכל היומנים ביחד.",
+        "לחפש קבצים בכל ה Google Drive שלכם ביחד.",
+        "לבקש מ Claude לבדוק תיבה ישנה שלא פתחתם הרבה זמן, ולהגיד לכם מה מחכה לתשובה.",
+        "כבר לא צריך שירותים חיצוניים שישבו באמצע בין Claude לחשבונות שלכם."
+      ]},
+      {h: "איך עושים את זה"},
+      {list: [
+        "במחשב: נכנסים ל Claude, ואז Settings, ואז Plugins.",
+        "בוחרים Gmail, Google Calendar או Google Drive.",
+        "מתחת לחשבון שכבר מחובר, לוחצים \u2066\"Add another account\"\u2069.",
+        "מתחברים לחשבון ה Google השני ומאשרים.",
+        "עושים את אותו דבר בכל כלי שרוצים. כל אחד מתווסף בנפרד.",
+        "בטלפון זה דומה, דרך כפתור הפלוס שליד תיבת הכתיבה.",
+        "נותנים לכל חשבון שם, כמו \"עבודה\" או \"בית\", כדי ש Claude יידע מה מה."
+      ]},
+      {h: "מי יכול להשתמש"},
+      {list: [
+        "בתוכניות Free, Pro ו Max, בבטא.",
+        "באתר, באפליקציה למחשב, באייפון ובאנדרואיד."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "Claude משתפר מהר, וכל עדכון כזה מחליף עוד כלי חיצוני שאנשים שילמו עליו. כדאי לבדוק מדי פעם מה הוא כבר יודע לעשות לבד."
+    ],
+    links: [
+      {url: "https://claude.com/changelog/connect-multiple-google-accounts", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "claude-double-usage-january",
     date: "2026-12-21",
     tag: "Claude",
