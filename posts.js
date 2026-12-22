@@ -24,6 +24,102 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "claude-double-usage-january",
+    date: "2026-12-21",
+    tag: "Claude",
+    icon: "assets/apps/claude.png",
+    image: "assets/stories/claude-double-usage.jpg",
+    title_en: "Pay for Claude? Until 3 January you get twice as much for the same price",
+    title_he: "משלמים על קלוד? עד 3 בינואר מקבלים כפול באותו מחיר",
+    text_en: "Anthropic launched two new AI models, Opus 5.6 and Sonnet 5.6. On the same day it started an end of year offer for paying users.",
+    text_he: "אנתרופיק השיקה שני מודלים חדשים, Opus 5.6 ו-Sonnet 5.6. באותו יום היא פתחה גם מבצע סוף שנה למנויים בתשלום.",
+    do_title_en: "The offer",
+    do_title_he: "המבצע",
+    do_en: [
+      "Your use counts as only half towards your limits, so you can do up to twice as much.",
+      "It is automatic, and it ends on 3 January at midnight UK time.",
+      "Most people who were already paying also get one free reset. Use it before Friday 25 December at 7:59am UK time."
+    ],
+    do_he: [
+      "השימוש שלכם נספר רק בחצי, כך שאפשר לעשות עד פי 2 יותר.",
+      "הכול אוטומטי, והמבצע נגמר ב-3 בינואר בחצות, שעון לונדון.",
+      "רוב מי שכבר שילם מקבל גם איפוס אחד בחינם. צריך להשתמש בו לפני יום שישי 25 בדצמבר ב-07:59 שעון לונדון."
+    ],
+    full_en: [
+      "Many people who pay for Claude know the feeling: you are in the middle of a big job, and a message says you have reached your limit.",
+      "On 21 December, Anthropic, the company behind Claude, launched two new AI models, Opus 5.6 and Sonnet 5.6. On the same day it started an end of year offer for paying users.",
+      {h: "What is new in Opus 5.6"},
+      {list: [
+        "It is better at reading busy charts and long, crowded documents.",
+        "It is better at building 3D models.",
+        "In two coding tests published by Anthropic, it beat Fable 5.2, a model that costs developers twice as much."
+      ]},
+      {h: "The offer"},
+      {list: [
+        "Your use counts as only half towards your limits, so you can do up to twice as much.",
+        "It ends on 3 January at midnight UK time.",
+        "It covers most Pro, Max, Ultra and Team plans, and includes Claude Code, the tool for building software.",
+        "It is automatic, there is nothing to turn on.",
+        "Your account must have been opened before 21 December."
+      ]},
+      {h: "A free reset"},
+      {list: [
+        "Most people who were already paying before 21 December also get one free reset, which sets your used limits back to zero.",
+        "You will find it in Settings, under Usage.",
+        "Use it before Friday 25 December at 7:59am UK time, or it is gone."
+      ]},
+      {h: "Good to know"},
+      {list: [
+        "Opus 5.6 is for paid plans only. Sonnet 5.6 is also open to free users.",
+        "The offer does not cover extra usage credits that you buy separately.",
+        "Anthropic says it may change or end the offer early."
+      ]},
+      {h: "What it means for us"},
+      "If you already pay for Claude, this is a good time for the big jobs you put off, such as going through a long contract, sorting a large spreadsheet or building a page for your business. Always check the important numbers yourself.",
+      {h: "My take"},
+      "Start with your heaviest job. When you reach your limit, use the free reset and carry on. Just don't leave it past Thursday night."
+    ],
+    full_he: [
+      "מי שמשלם על קלוד מכיר את זה: באמצע עבודה גדולה קופצת הודעה שהמכסה נגמרה.",
+      "ב-21 בדצמבר השיקה אנתרופיק, החברה שמאחורי קלוד, שני מודלים חדשים: Opus 5.6 ו-Sonnet 5.6. באותו יום היא פתחה גם מבצע סוף שנה למנויים בתשלום.",
+      {h: "מה חדש ב-Opus 5.6"},
+      {list: [
+        "קורא טוב יותר גרפים עמוסים ומסמכים ארוכים וצפופים.",
+        "בונה טוב יותר מודלים בתלת-ממד.",
+        "בשני מבחני תכנות שאנתרופיק פרסמה הוא עקף את Fable 5.2, מודל שעולה למפתחים פי 2."
+      ]},
+      {h: "המבצע"},
+      {list: [
+        "השימוש שלכם נספר רק בחצי, כך שאפשר לעשות עד פי 2 יותר.",
+        "המבצע נגמר ב-3 בינואר בחצות, שעון לונדון.",
+        "הוא כולל את רוב מנויי Pro, Max, Ultra ו-Team, וגם את Claude Code, הכלי לבניית תוכנות.",
+        "הכול אוטומטי, לא צריך להפעיל כלום.",
+        "החשבון צריך להיות פתוח מלפני 21 בדצמבר."
+      ]},
+      {h: "איפוס אחד במתנה"},
+      {list: [
+        "רוב מי שכבר שילם לפני 21 בדצמבר מקבל גם איפוס אחד בחינם, שמחזיר את המכסה להתחלה.",
+        "הוא נמצא בהגדרות, תחת Usage.",
+        "צריך להשתמש בו לפני יום שישי 25 בדצמבר ב-07:59 שעון לונדון (09:59 שעון ישראל), אחרת הוא נעלם."
+      ]},
+      {h: "טוב לדעת"},
+      {list: [
+        "Opus 5.6 פתוח רק למנויים בתשלום. Sonnet 5.6 פתוח גם בחינם.",
+        "המבצע לא חל על קרדיטים נוספים שקונים בנפרד.",
+        "אנתרופיק אומרת שהיא יכולה לשנות או לסיים את המבצע מוקדם יותר."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "אם אתם כבר משלמים על קלוד, זה זמן טוב למשימות הגדולות שדחיתם, כמו לעבור על חוזה ארוך, לסדר טבלה גדולה או לבנות דף לעסק. את המספרים החשובים תמיד כדאי לבדוק לבד.",
+      {h: "דעתי"},
+      "תתחילו מהמשימה הכי כבדה. כשהמכסה נגמרת, תפעילו את האיפוס ותמשיכו. רק אל תדחו אותו אחרי ליל שישי."
+    ],
+    links: [
+      {url: "https://www.anthropic.com/news/claude-opus-5-6", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion", en: "Offer details", he: "פרטי המבצע"},
+      {url: "https://claude.ai", en: "Try it", he: "לנסות בעצמכם"}
+    ]
+  },
+  {
     id: "openai-codex-oversight-study",
     date: "2026-12-18",
     tag: "AI agents",
