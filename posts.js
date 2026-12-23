@@ -59,7 +59,8 @@ var POSTS = [
       {list: [
         "Free plan: Sonnet 5.6 is now the default model.",
         "Paid plans: Opus 5.6 is available on all of them.",
-        "The price didn't change."
+        "The price didn't change.",
+        "From 21 December to 3 January 2027, Anthropic gives eligible paid users up to twice their usual usage limit."
       ]},
       {h: "Which one to use?"},
       {list: [
@@ -90,7 +91,8 @@ var POSTS = [
       {list: [
         "מסלול חינמי: Sonnet 5.6 הוא עכשיו מודל ברירת המחדל.",
         "תוכניות בתשלום: Opus 5.6 זמין בכולן.",
-        "המחיר לא השתנה."
+        "המחיר לא השתנה.",
+        "מ 21 בדצמבר עד 3 בינואר 2027, Anthropic נותנת למנויים בתשלום שעומדים בתנאים עד פי 2 מהמכסה הרגילה."
       ]},
       {h: "באיזה מהם להשתמש?"},
       {list: [
