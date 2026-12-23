@@ -61,6 +61,12 @@ var POSTS = [
         "Paid plans: Opus 5.6 is available on all of them.",
         "The price didn't change."
       ]},
+      {h: "Which one to use?"},
+      {list: [
+        "Sonnet 5.6: for everyday work, like writing emails, summing up a document or checking a text. It is fast, and on office documents it does almost as well as Opus.",
+        "Opus 5.6: for long and hard jobs, like a big piece of code, a long report from data, or work across several apps. It reads more carefully and checks its own work.",
+        "Both count towards the same usage limit, but Opus fills it up faster. So start with Sonnet, and switch to Opus when the job is big."
+      ]},
       {h: "Good to know"},
       {list: [
         "Anthropic says it delayed Opus 5.6 to make its safety protections stronger.",
@@ -85,6 +91,12 @@ var POSTS = [
         "מסלול חינמי: Sonnet 5.6 הוא עכשיו מודל ברירת המחדל.",
         "תוכניות בתשלום: Opus 5.6 זמין בכולן.",
         "המחיר לא השתנה."
+      ]},
+      {h: "באיזה מהם להשתמש?"},
+      {list: [
+        "Sonnet 5.6: לעבודה יומיומית, כמו לכתוב מיילים, לסכם מסמך או לבדוק טקסט. הוא מהיר, ובמסמכים משרדיים הוא כמעט טוב כמו Opus.",
+        "Opus 5.6: לעבודות ארוכות וקשות, כמו קוד גדול, דוח ארוך מתוך נתונים או עבודה בכמה אפליקציות. הוא קורא יותר לעומק ובודק את העבודה של עצמו.",
+        "שניהם נספרים באותה מכסה, אבל Opus ממלא אותה מהר יותר. אז כדאי להתחיל עם Sonnet, ולעבור ל Opus כשהעבודה גדולה."
       ]},
       {h: "טוב לדעת"},
       {list: [
