@@ -24,6 +24,84 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "claude-opus-sonnet-5-6",
+    date: "2026-12-21",
+    tag: "Claude",
+    icon: "assets/apps/claude.png",
+    image: "assets/stories/claude-opus-sonnet-5-6.jpg",
+    title_en: "Claude gets two new brains: Opus 5.6 and Sonnet 5.6",
+    title_he: "ל Claude יש שני מוחות חדשים: Opus 5.6 ו Sonnet 5.6",
+    text_en: "On 21 December, Anthropic launched two new Claude models: Opus 5.6 and Sonnet 5.6.",
+    text_he: "ב 21 בדצמבר השיקה Anthropic שני מודלים חדשים של Claude: Opus 5.6 ו Sonnet 5.6.",
+    do_title_en: "Who gets what",
+    do_title_he: "מי מקבל מה",
+    do_en: [
+      "Free plan: Sonnet 5.6 is now the default model.",
+      "Paid plans: Opus 5.6 is available on all of them.",
+      "The price didn't change."
+    ],
+    do_he: [
+      "מסלול חינמי: Sonnet 5.6 הוא עכשיו מודל ברירת המחדל.",
+      "תוכניות בתשלום: Opus 5.6 זמין בכולן.",
+      "המחיר לא השתנה."
+    ],
+    full_en: [
+      "AI companies now release new models every few months, and each one is a little smarter than the last. This time it was Claude's turn.",
+      "On 21 December, Anthropic launched two new Claude models: Opus 5.6 and Sonnet 5.6.",
+      {h: "What's new"},
+      {list: [
+        "Anthropic says both are better at writing code, working through information and design.",
+        "Opus 5.6 is the stronger one, and checks its own work more.",
+        "Better at understanding pictures, screens and shapes.",
+        "A new feature came with them: Claude 3D Builds, which turns a request into a 3D model you can print."
+      ]},
+      {h: "Who gets what"},
+      {list: [
+        "Free plan: Sonnet 5.6 is now the default model.",
+        "Paid plans: Opus 5.6 is available on all of them.",
+        "The price didn't change."
+      ]},
+      {h: "Good to know"},
+      {list: [
+        "Anthropic says it delayed Opus 5.6 to make its safety protections stronger.",
+        "Some people complained that the new protections are too strict for certain kinds of work.",
+        "All the test results are Anthropic's own numbers."
+      ]},
+      {h: "What it means for us"},
+      "If you already use Claude, you don't need to do anything. The new models are already there, for the same price."
+    ],
+    full_he: [
+      "חברות ה AI משיקות היום מודלים חדשים כל כמה חודשים, וכל אחד קצת יותר חכם מהקודם. הפעם זה היה התור של Claude.",
+      "ב 21 בדצמבר השיקה Anthropic שני מודלים חדשים של Claude: Opus 5.6 ו Sonnet 5.6.",
+      {h: "מה חדש"},
+      {list: [
+        "Anthropic אומרת ששניהם טובים יותר בכתיבת קוד, בעבודה עם מידע ובעיצוב.",
+        "Opus 5.6 הוא החזק מביניהם, והוא בודק יותר את העבודה של עצמו.",
+        "טובים יותר בהבנת תמונות, מסכים וצורות.",
+        "יחד איתם הגיעה תכונה חדשה: Claude 3D Builds, שהופכת בקשה למודל תלת ממדי שאפשר להדפיס."
+      ]},
+      {h: "מי מקבל מה"},
+      {list: [
+        "מסלול חינמי: Sonnet 5.6 הוא עכשיו מודל ברירת המחדל.",
+        "תוכניות בתשלום: Opus 5.6 זמין בכולן.",
+        "המחיר לא השתנה."
+      ]},
+      {h: "טוב לדעת"},
+      {list: [
+        "Anthropic אומרת שהיא דחתה את Opus 5.6 כדי לחזק את מנגנוני הבטיחות.",
+        "היו שהתלוננו שההגנות החדשות נוקשות מדי לסוגים מסוימים של עבודה.",
+        "כל תוצאות המבחנים הן נתונים של Anthropic עצמה."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "אם אתם כבר משתמשים ב Claude, לא צריך לעשות כלום. המודלים החדשים כבר שם, באותו מחיר."
+    ],
+    links: [
+      {url: "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", en: "Anthropic's announcement", he: "ההודעה של Anthropic"},
+      {url: "https://claude.ai", en: "Try it", he: "לנסות בעצמכם"}
+    ]
+  },
+  {
     id: "claude-multiple-google-accounts",
     date: "2026-12-16",
     tag: "Claude",
