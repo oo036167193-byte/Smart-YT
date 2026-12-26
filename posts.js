@@ -78,6 +78,7 @@ var POSTS = [
         "If you installed a skill from skills.sh, check where it came from against JFrog's lists.",
         "On Windows, look for the files dxgibudget.exe or icmhost.exe in your AppData\\Local folder.",
         "If you find one, JFrog recommends reinstalling Windows.",
+        "If you installed a skill from skills.sh, or you are not sure what to do, ask a professional who understands computers to check yours.",
         "From another, clean device, change the passwords you saved in your browser, starting with email and bank.",
         "From now on, install skills only from sources you know and trust, like the company that made the tool."
       ]},
@@ -117,6 +118,7 @@ var POSTS = [
         "אם התקנתם סקיל מ skills.sh, תבדקו מאיפה הוא הגיע מול הרשימות של JFrog.",
         "בווינדוס, תחפשו את הקבצים dxgibudget.exe או icmhost.exe בתיקייה AppData\\Local.",
         "אם מצאתם אחד מהם, JFrog ממליצה להתקין את ווינדוס מחדש.",
+        "אם התקנתם סקיל מ skills.sh, או שאתם לא בטוחים מה לעשות, תנו לאיש מקצוע שמבין במחשבים לבדוק את המחשב שלכם.",
         "ממכשיר אחר ונקי, תחליפו את הסיסמאות ששמרתם בדפדפן, ותתחילו מהמייל ומהבנק.",
         "מעכשיו, תתקינו סקילים רק ממקורות שאתם מכירים וסומכים עליהם, כמו החברה שבנתה את הכלי."
       ]},
