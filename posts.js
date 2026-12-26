@@ -24,6 +24,70 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "uk-ai-adoption-public-worry",
+    date: "2026-12-22",
+    tag: "AI in government",
+    icon: "assets/tools/claim-check.png",
+    image: "assets/stories/uk-ai-adoption-public-worry.jpg",
+    title_en: "UK businesses are using more AI, but the public is getting more worried",
+    title_he: "עסקים בבריטניה משתמשים יותר ב AI, אבל הציבור מודאג יותר",
+    text_en: "AI is spreading fast in British businesses. At the same time, more and more people are worried about it. A new briefing for Parliament puts the two side by side.",
+    text_he: "ה AI מתפשט מהר בעסקים בבריטניה. באותו זמן, יותר ויותר אנשים מודאגים ממנו. תדריך חדש לפרלמנט שם את שני הדברים זה לצד זה.",
+    do_title_en: "The numbers",
+    do_title_he: "המספרים",
+    do_en: [
+      "32% of businesses with 5 or more staff used AI in 2026, twice as many as the year before.",
+      "38% of adults think AI brings more risks than benefits.",
+      "Just 4% would trust AI to help make government decisions."
+    ],
+    do_he: [
+      "32% מהעסקים עם 5 עובדים ומעלה השתמשו ב AI ב 2026, פי 2 מהשנה הקודמת.",
+      "38% מהמבוגרים חושבים של AI יש יותר סיכונים מתועלת.",
+      "רק 4% היו סומכים על AI שיעזור לקבל החלטות בממשלה."
+    ],
+    full_en: [
+      "AI is spreading fast in British businesses. At the same time, more and more people are worried about it. A new briefing for Parliament puts the two side by side.",
+      "On 22 December, POST, Parliament's science office, published a briefing on AI. It brings together numbers from recent government surveys.",
+      {h: "Businesses are using more AI"},
+      {list: [
+        "32% of businesses with 5 or more staff used AI in 2026, twice as many as the year before (16%).",
+        "In big companies, with 250 staff or more, it's 52%.",
+        "Fewer businesses now say AI isn't relevant to them: 38%, down from 51%.",
+        "One of the most common problems: not enough people with AI skills."
+      ]},
+      {h: "But the public is more worried"},
+      {list: [
+        "38% of adults think AI brings more risks than benefits, up from 25% in August 2024.",
+        "Only 13% think it brings more benefits than risks.",
+        "Just 4% would trust AI to help make government decisions."
+      ]},
+      {h: "What it means for us"},
+      "Businesses are moving ahead with AI, but many people still don't trust it. The businesses that use AI openly and carefully, and explain it to their customers, will be the ones people trust."
+    ],
+    full_he: [
+      "ה AI מתפשט מהר בעסקים בבריטניה. באותו זמן, יותר ויותר אנשים מודאגים ממנו. תדריך חדש לפרלמנט שם את שני הדברים זה לצד זה.",
+      "ב 22 בדצמבר פרסם POST, משרד המדע של הפרלמנט, תדריך על AI. הוא מרכז נתונים מסקרים ממשלתיים מהזמן האחרון.",
+      {h: "עסקים משתמשים יותר ב AI"},
+      {list: [
+        "32% מהעסקים עם 5 עובדים ומעלה השתמשו ב AI ב 2026, פי 2 מהשנה הקודמת (16%).",
+        "בחברות גדולות, עם 250 עובדים ומעלה, זה 52%.",
+        "פחות עסקים אומרים היום ש AI לא רלוונטי להם: 38%, במקום 51%.",
+        "אחת הבעיות הנפוצות: אין מספיק אנשים עם כישורי AI."
+      ]},
+      {h: "אבל הציבור מודאג יותר"},
+      {list: [
+        "38% מהמבוגרים חושבים של AI יש יותר סיכונים מתועלת, לעומת 25% באוגוסט 2024.",
+        "רק 13% חושבים שיש לו יותר תועלת מסיכונים.",
+        "רק 4% היו סומכים על AI שיעזור לקבל החלטות בממשלה."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "העסקים מתקדמים עם AI, אבל הרבה אנשים עדיין לא סומכים עליו. העסקים שישתמשו ב AI בגלוי ובזהירות, ויסבירו את זה ללקוחות שלהם, יהיו אלה שאנשים יסמכו עליהם."
+    ],
+    links: [
+      {url: "https://post.parliament.uk/research-briefings/post-pn-0788/", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "skills-sh-leaderboardcoup",
     date: "2026-12-21",
     tag: "Security",
