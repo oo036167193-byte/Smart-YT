@@ -24,6 +24,92 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "claude-3d-websites",
+    date: "2026-12-21",
+    tag: "Claude",
+    icon: "assets/apps/claude.png",
+    image: "assets/stories/claude-3d-websites.jpg",
+    clip: "assets/stories/claude-3d-websites.mp4",
+    title_en: "3D websites just got easier: Claude's new model is better at building them",
+    title_he: "אתרים בתלת ממד נהיו קלים יותר: המודל החדש של Claude טוב יותר בבנייה שלהם",
+    text_en: "Most websites look the same: text, pictures, buttons. A 3D website is different. Visitors can turn your product around, watch things move as they scroll, and explore the page like a real place.",
+    text_he: "רוב האתרים נראים אותו דבר: טקסט, תמונות, כפתורים. אתר בתלת ממד הוא משהו אחר. המבקרים יכולים לסובב את המוצר שלכם, לראות דברים זזים בזמן שהם גוללים, ולחקור את הדף כמו מקום אמיתי.",
+    do_title_en: "What you can build",
+    do_title_he: "מה אפשר לבנות",
+    do_en: [
+      "A product that turns around in 3D, so customers see it from every side.",
+      "A home page where things move and come alive as you scroll down.",
+      "A small 3D model of your shop, office or project."
+    ],
+    do_he: [
+      "מוצר שמסתובב בתלת ממד, כך שהלקוחות רואים אותו מכל צד.",
+      "דף בית שבו דברים זזים ומתעוררים לחיים כשגוללים למטה.",
+      "מודל תלת ממדי קטן של החנות, המשרד או הפרויקט שלכם."
+    ],
+    full_en: [
+      "Most websites look the same: text, pictures, buttons. A 3D website is different. Visitors can turn your product around, watch things move as they scroll, and explore the page like a real place.",
+      "You could already ask Claude to build 3D websites. But Claude's new model, Opus 5.6, which came out on 21 December, is better at understanding shapes and space, so the 3D results are more accurate and more detailed.",
+      {h: "What you can build"},
+      {list: [
+        "A product that turns around in 3D, so customers see it from every side.",
+        "A home page where things move and come alive as you scroll down.",
+        "A small 3D model of your shop, office or project.",
+        "Eye catching landing pages that make people stop and look."
+      ]},
+      {h: "How to try it"},
+      {list: [
+        "Open Claude and choose Opus 5.6.",
+        "Describe the website you want, and what should be in 3D.",
+        "Ask for changes until you like it.",
+        "For a bigger website, use Claude Code (the Code tab in the Claude desktop app)."
+      ]},
+      {h: "Tip"},
+      "Design your product in Claude 3D Builds, export it, and ask Claude to put it on your website as a 3D model customers can spin.",
+      {h: "Good to know"},
+      {list: [
+        "Claude 3D Builds itself doesn't build websites. It's for physical objects you print or build. The website is made in a normal Claude chat.",
+        "Opus 5.6 is on paid Claude plans.",
+        "3D websites are heavier, so check that yours loads fast on an ordinary phone.",
+        "Don't put 3D everywhere. One strong 3D part often works better than a whole 3D site."
+      ]},
+      {h: "What it means for us"},
+      "A website that once cost thousands to design can now start with a simple description. For small businesses, that's a way to stand out without a big budget."
+    ],
+    full_he: [
+      "רוב האתרים נראים אותו דבר: טקסט, תמונות, כפתורים. אתר בתלת ממד הוא משהו אחר. המבקרים יכולים לסובב את המוצר שלכם, לראות דברים זזים בזמן שהם גוללים, ולחקור את הדף כמו מקום אמיתי.",
+      "גם קודם אפשר היה לבקש מ Claude לבנות אתרים בתלת ממד. אבל המודל החדש של Claude, Opus 5.6, שיצא ב 21 בדצמבר, מבין טוב יותר צורות ומרחב, ולכן התוצאות בתלת ממד מדויקות ומפורטות יותר.",
+      {h: "מה אפשר לבנות"},
+      {list: [
+        "מוצר שמסתובב בתלת ממד, כך שהלקוחות רואים אותו מכל צד.",
+        "דף בית שבו דברים זזים ומתעוררים לחיים כשגוללים למטה.",
+        "מודל תלת ממדי קטן של החנות, המשרד או הפרויקט שלכם.",
+        "דפי נחיתה שתופסים את העין וגורמים לאנשים לעצור ולהסתכל."
+      ]},
+      {h: "איך מנסים"},
+      {list: [
+        "פותחים את Claude ובוחרים Opus 5.6.",
+        "מתארים את האתר שרוצים, ומה צריך להיות בתלת ממד.",
+        "מבקשים שינויים עד שזה מוצא חן בעיניכם.",
+        "לאתר גדול יותר, משתמשים ב Claude Code (הלשונית Code באפליקציית Claude למחשב)."
+      ]},
+      {h: "טיפ"},
+      "מעצבים את המוצר ב Claude 3D Builds, מייצאים אותו, ומבקשים מ Claude לשים אותו באתר כמודל תלת ממדי שהלקוחות יכולים לסובב.",
+      {h: "טוב לדעת"},
+      {list: [
+        "Claude 3D Builds עצמו לא בונה אתרים. הוא נועד לחפצים פיזיים שמדפיסים או בונים. את האתר בונים בצ'אט רגיל עם Claude.",
+        "Opus 5.6 נמצא בתוכניות Claude בתשלום.",
+        "אתרי תלת ממד כבדים יותר, אז כדאי לבדוק שהאתר שלכם נטען מהר גם בטלפון רגיל.",
+        "לא לשים תלת ממד בכל מקום. חלק תלת ממדי אחד חזק עובד הרבה פעמים יותר טוב מאתר שלם בתלת ממד."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "אתר שפעם עלה אלפים לעצב יכול להתחיל היום מתיאור פשוט. לעסקים קטנים, זו דרך לבלוט בלי תקציב גדול."
+    ],
+    links: [
+      {url: "https://www.aifire.co/p/build-a-3d-website-with-claude-code-no-blender-needed", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://claude.ai/", en: "Try it", he: "לנסות בעצמכם"}
+    ]
+  },
+  {
     id: "claude-opus-sonnet-5-6",
     date: "2026-12-21",
     tag: "Claude",
