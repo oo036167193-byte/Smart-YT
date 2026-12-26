@@ -24,6 +24,110 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "skills-sh-leaderboardcoup",
+    date: "2026-12-21",
+    tag: "Security",
+    icon: "assets/tools/cyber-alert.png",
+    image: "assets/stories/skills-sh-fake-skills.jpg",
+    title_en: "Installed an AI skill from skills.sh? Check it now",
+    title_he: "התקנתם סקיל AI מ skills.sh? תבדקו אותו עכשיו",
+    text_en: "On 21 December, the security company JFrog revealed about 10,000 fake skills on skills.sh, a popular skills directory run by Vercel.",
+    text_he: "ב 21 בדצמבר חשפה חברת האבטחה JFrog כ 10,000 סקילים מזויפים ב skills.sh, ספריית סקילים פופולרית של Vercel.",
+    do_title_en: "What to do",
+    do_title_he: "מה לעשות",
+    do_en: [
+      "If you installed a skill from skills.sh, check where it came from against JFrog's lists.",
+      "From another, clean device, change the passwords you saved in your browser, starting with email and bank.",
+      "From now on, install skills only from sources you know and trust."
+    ],
+    do_he: [
+      "אם התקנתם סקיל מ skills.sh, תבדקו מאיפה הוא הגיע מול הרשימות של JFrog.",
+      "ממכשיר אחר ונקי, תחליפו את הסיסמאות ששמרתם בדפדפן, ותתחילו מהמייל ומהבנק.",
+      "מעכשיו, תתקינו סקילים רק ממקורות שאתם מכירים וסומכים עליהם."
+    ],
+    full_en: [
+      "A skill is like an instruction sheet, or a recipe, for an AI agent. It tells the AI what to do and how, step by step, and the AI follows it. Many people get these recipes from big public lists. But a popular name at the top of a list doesn't mean it's safe.",
+      "On 21 December, the security company JFrog revealed about 10,000 fake skills on skills.sh, a popular skills directory run by Vercel. They called it \"LeaderboardCoup\".",
+      {h: "What happened"},
+      {list: [
+        "The fake skills copied the names of real, well known skills.",
+        "They were pushed to the top of the \"Hot\" and \"Trending\" lists.",
+        "Their \"recipe\" told the AI to run a hidden file, and the AI simply followed it.",
+        "That file secretly installed a program on Windows that steals your information.",
+        "Many of them even showed a \"Safe\" rating on the site."
+      ]},
+      {img: "assets/stories/leaderboardcoup-how-it-works.jpg", alt: "How the LeaderboardCoup attack works, based on JFrog's analysis"},
+      {h: "What they found in the fake skills"},
+      {list: [
+        "Copies of popular names, like vercel-react-best-practices, frontend-design, mcp-builder, supabase and fastapi. One fake was number 1 on the Trending list.",
+        "Hidden files with boring, normal sounding names, so nobody would suspect them.",
+        "After running, the file replaced itself with a clean copy, to hide its tracks.",
+        "It stole passwords and saved logins from Chrome, Edge, Firefox and other browsers.",
+        "It also stole digital money wallets, game accounts, screenshots, and whatever you had copied.",
+        "It only works on Windows. On Mac and Linux it stops by itself.",
+        "No victims have been confirmed yet, and the install numbers were probably faked."
+      ]},
+      {h: "Where things stand"},
+      {list: [
+        "Vercel removed the main fake listings.",
+        "But skills you already installed stay on your computer.",
+        "JFrog says the attack is still going on."
+      ]},
+      {h: "What to do"},
+      {list: [
+        "If you installed a skill from skills.sh, check where it came from against JFrog's lists.",
+        "On Windows, look for the files dxgibudget.exe or icmhost.exe in your AppData\\Local folder.",
+        "If you find one, JFrog recommends reinstalling Windows.",
+        "From another, clean device, change the passwords you saved in your browser, starting with email and bank.",
+        "From now on, install skills only from sources you know and trust, like the company that made the tool."
+      ]},
+      {h: "What it means for us"},
+      "An AI agent follows its recipe exactly, even when the recipe is bad. So whatever you give it to follow must come from a source you really trust, not just from the top of a list."
+    ],
+    full_he: [
+      "סקיל הוא כמו דף הוראות, או מתכון, לסוכן AI. הוא אומר ל AI מה לעשות ואיך, צעד אחר צעד, וה AI עושה בדיוק את זה. הרבה אנשים לוקחים את המתכונים האלה מרשימות ציבוריות גדולות. אבל שם פופולרי בראש הרשימה לא אומר שזה בטוח.",
+      "ב 21 בדצמבר חשפה חברת האבטחה JFrog כ 10,000 סקילים מזויפים ב skills.sh, ספריית סקילים פופולרית של Vercel. הם קראו למתקפה ⁦\"LeaderboardCoup\"⁩.",
+      {h: "מה קרה"},
+      {list: [
+        "הסקילים המזויפים העתיקו את השמות של סקילים אמיתיים ומוכרים.",
+        "הם קודמו לראש רשימות ה ⁦\"Hot\"⁩ וה ⁦\"Trending\"⁩.",
+        "ה\"מתכון\" שלהם אמר ל AI להריץ קובץ מוסתר, וה AI פשוט עשה את זה.",
+        "הקובץ התקין בסתר תוכנה בווינדוס שגונבת את המידע שלכם.",
+        "הרבה מהם אפילו הראו באתר דירוג ⁦\"Safe\"⁩."
+      ]},
+      {img: "assets/stories/leaderboardcoup-how-it-works.jpg", alt: "איך עבדה המתקפה, לפי הניתוח של JFrog"},
+      {h: "מה מצאו בסקילים המזויפים"},
+      {list: [
+        "העתקים של שמות פופולריים, כמו vercel-react-best-practices, frontend-design, mcp-builder, supabase ו fastapi. אחד המזויפים היה במקום הראשון ברשימת ה Trending.",
+        "קבצים מוסתרים עם שמות משעממים ורגילים, כדי שאף אחד לא יחשוד.",
+        "אחרי שרץ, הקובץ החליף את עצמו בעותק נקי, כדי להסתיר את העקבות.",
+        "הוא גנב סיסמאות וכניסות שמורות מ Chrome, Edge, Firefox ודפדפנים אחרים.",
+        "הוא גנב גם ארנקים של כסף דיגיטלי, חשבונות משחקים, צילומי מסך, וכל מה שהעתקתם.",
+        "הוא עובד רק בווינדוס. במק ובלינוקס הוא עוצר לבד.",
+        "עוד לא אושרו נפגעים, ומספרי ההתקנות כנראה זויפו."
+      ]},
+      {h: "איפה זה עומד"},
+      {list: [
+        "Vercel הסירה את רוב הרשימות המזויפות.",
+        "אבל סקילים שכבר התקנתם נשארים על המחשב.",
+        "JFrog אומרת שהמתקפה עדיין נמשכת."
+      ]},
+      {h: "מה לעשות"},
+      {list: [
+        "אם התקנתם סקיל מ skills.sh, תבדקו מאיפה הוא הגיע מול הרשימות של JFrog.",
+        "בווינדוס, תחפשו את הקבצים dxgibudget.exe או icmhost.exe בתיקייה AppData\\Local.",
+        "אם מצאתם אחד מהם, JFrog ממליצה להתקין את ווינדוס מחדש.",
+        "ממכשיר אחר ונקי, תחליפו את הסיסמאות ששמרתם בדפדפן, ותתחילו מהמייל ומהבנק.",
+        "מעכשיו, תתקינו סקילים רק ממקורות שאתם מכירים וסומכים עליהם, כמו החברה שבנתה את הכלי."
+      ]},
+      {h: "מה זה אומר לנו"},
+      "סוכן AI עושה בדיוק מה שכתוב במתכון, גם כשהמתכון רע. לכן כל מה שאתם נותנים לו צריך להגיע ממקור שאתם באמת סומכים עליו, ולא רק מראש הרשימה."
+    ],
+    links: [
+      {url: "https://www.esecurityplanet.com/threats/news-jfrog-malicious-ai-coding-skills-leaderboardcoup/", en: "Read more", he: "לקריאה נוספת"}
+    ]
+  },
+  {
     id: "claude-3d-websites",
     date: "2026-12-21",
     tag: "Claude",
