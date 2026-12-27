@@ -24,6 +24,47 @@ var ISSUE = "2026-11-09";
 
 var POSTS = [
   {
+    id: "chatgpt-sound-generation",
+    date: "2026-12-23",
+    tag: "ChatGPT",
+    icon: "assets/apps/chatgpt.png",
+    image: "assets/stories/chatgpt-sound-generation.jpg",
+    title_en: "Now ChatGPT can make the sounds too: effects, music and voice",
+    title_he: "עכשיו ChatGPT עושה גם את הצלילים: אפקטים, מוזיקה וקול",
+    text_en: "On 23 December, OpenAI added sound generation to ChatGPT and Codex. Just describe what you want to hear, and when, and ChatGPT creates it.",
+    text_he: "ב 23 בדצמבר הוסיפה OpenAI יצירת סאונד ל ChatGPT ול Codex. פשוט מתארים מה רוצים לשמוע, ומתי, ו ChatGPT יוצר את זה.",
+    do_en: ["Add sound and music to a short video advert.", "A voice that explains your product in a video.", "Sound for an animation or a simple game."],
+    do_he: ["להוסיף סאונד ומוזיקה לסרטון פרסומת קצר.", "קול שמסביר את המוצר שלכם בסרטון.", "סאונד לאנימציה או למשחק פשוט."],
+    full_en: [
+      "A good video needs good sound: a door closing, rain in the background, music, a voice explaining. Until now you had to find these sounds somewhere else, or pay someone to make them.",
+      "On 23 December, OpenAI added sound generation to ChatGPT and Codex. Just describe what you want to hear, and when, and ChatGPT creates it.",
+      {h: "What it can make"},
+      {list: ["Sound effects, like a door, a car, footsteps or a \"ding\".", "Background sounds, like rain, a busy street or a quiet office.", "Music without words.", "Speech, for a voice that explains or tells a story.", "It can put several sounds together, and set exactly when each one plays."]},
+      {h: "What you could use it for"},
+      {list: ["Adding sound and music to a short video advert.", "A voice that explains your product in a video.", "Sound for an animation or a simple game."]},
+      {h: "Who can use it"},
+      {list: ["All paid ChatGPT plans, starting with ChatGPT Go.", "On the website and the desktop app.", "It works in Work mode, with a higher thinking level.", "It's rolling out slowly, so you may not see it yet."]},
+      {h: "What it means for us"},
+      "You can now make a whole short video with AI, with pictures, movement and sound, without a studio. For small businesses, that means adverts that once needed a team."
+    ],
+    full_he: [
+      "לסרטון טוב צריך סאונד טוב: דלת שנסגרת, גשם ברקע, מוזיקה, קול שמסביר. עד עכשיו היה צריך למצוא את הצלילים האלה במקום אחר, או לשלם למישהו שיכין אותם.",
+      "ב 23 בדצמבר הוסיפה OpenAI יצירת סאונד ל ChatGPT ול Codex. פשוט מתארים מה רוצים לשמוע, ומתי, ו ChatGPT יוצר את זה.",
+      {h: "מה הוא יודע ליצור"},
+      {list: ["אפקטים קוליים, כמו דלת, מכונית, צעדים או \"דינג\".", "צלילי רקע, כמו גשם, רחוב הומה או משרד שקט.", "מוזיקה בלי מילים.", "דיבור, לקול שמסביר או מספר סיפור.", "הוא יכול לחבר כמה צלילים ביחד, ולקבוע בדיוק מתי כל אחד מתנגן."]},
+      {h: "בשביל מה אפשר להשתמש"},
+      {list: ["להוסיף סאונד ומוזיקה לסרטון פרסומת קצר.", "קול שמסביר את המוצר שלכם בסרטון.", "סאונד לאנימציה או למשחק פשוט."]},
+      {h: "מי יכול להשתמש"},
+      {list: ["כל תוכניות ChatGPT בתשלום, החל מ ChatGPT Go ומעלה.", "באתר ובאפליקציה למחשב.", "זה עובד במצב Work, עם רמת חשיבה גבוהה יותר.", "ההשקה הדרגתית, אז ייתכן שעוד לא תראו את זה."]},
+      {h: "מה זה אומר לנו"},
+      "אפשר עכשיו לעשות סרטון קצר שלם עם AI, עם תמונות, תנועה וסאונד, בלי אולפן. לעסקים קטנים, זה אומר פרסומות שפעם היו צריכות צוות שלם."
+    ],
+    links: [
+      {url: "https://www.notebookcheck.net/ChatGPT-now-makes-sound-effects-and-music-What-paid-plans-get.1488341.0.html", en: "Read more", he: "לקריאה נוספת"},
+      {url: "https://chatgpt.com", en: "Try it", he: "לנסות"}
+    ]
+  },
+  {
     id: "uk-ai-adoption-public-worry",
     date: "2026-12-22",
     tag: "AI in government",
