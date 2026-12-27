@@ -226,6 +226,7 @@ var POSTS = [
         "A small 3D model of your shop, office or project.",
         "Eye catching landing pages that make people stop and look."
       ]},
+      {vid: "assets/stories/coffee-3d-example.mp4"},
       {h: "How to try it"},
       {list: [
         "Open Claude and choose Opus 5.6.",
@@ -255,6 +256,7 @@ var POSTS = [
         "מודל תלת ממדי קטן של החנות, המשרד או הפרויקט שלכם.",
         "דפי נחיתה שתופסים את העין וגורמים לאנשים לעצור ולהסתכל."
       ]},
+      {vid: "assets/stories/coffee-3d-example.mp4"},
       {h: "איך מנסים"},
       {list: [
         "פותחים את Claude ובוחרים Opus 5.6.",
